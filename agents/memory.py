@@ -2,7 +2,7 @@
 文件型记忆系统。
 
 核心思路：
-1. 每个项目有独立的 memory 目录，目录名由当前工作目录 hash 得到。
+1. 项目记忆保存在当前工作目录的 .bear/user-state/memory 下。
 2. 每条记忆都是一个 Markdown 文件，文件头部用 YAML frontmatter 保存元信息。
 3. MEMORY.md 是自动生成的索引，给 system prompt 快速展示已有记忆。
 4. 对话时先轻量扫描记忆文件头，再用 side query 让模型挑出相关记忆。
@@ -16,6 +16,7 @@ import codecs
 import hashlib
 import json
 import logging
+import os
 import re
 import time
 from datetime import datetime, timezone
@@ -49,15 +50,35 @@ class MemoryEntry:
 
 
 
-def _project_hash() -> str:
-    """用当前工作目录生成稳定 hash，让不同项目的记忆互相隔离。"""
-    return hashlib.sha256(str(Path.cwd()).encode()).hexdigest()[:16]
+def project_memory_path() -> Path:
+    return Path.cwd() / ".bear" / "user-state" / "memory"
 
 
 def get_memory_dir() -> Path:
     """返回当前项目的 memory 目录，不存在时自动创建。"""
-    d = Path.home() / ".BearCode" / "projects" / _project_hash() / "memory"
+    d = project_memory_path()
     d.mkdir(parents=True, exist_ok=True)
+    project_hash = hashlib.sha256(str(Path.cwd()).encode()).hexdigest()[:16]
+    legacy = Path.home() / ".BearCode" / "projects" / project_hash / "memory"
+    marker = d / ".legacy-imported"
+    if not marker.exists() and legacy.is_dir():
+        with state_lock(d / "MEMORY.md"):
+            if not marker.exists():
+                for source in sorted(legacy.glob("*.md")):
+                    target = d / source.name
+                    if (source.name == "MEMORY.md" or target.exists() or source.is_symlink()
+                            or not source.is_file()):
+                        continue
+                    stat = source.stat()
+                    try:
+                        content = source.read_text(encoding="utf-8")
+                    except UnicodeError:
+                        _logger.warning("Skipping non-UTF-8 legacy memory %s", source)
+                        continue
+                    atomic_write_text(target, content)
+                    os.utime(target, ns=(stat.st_atime_ns, stat.st_mtime_ns))
+                _write_memory_index(d)
+                atomic_write_text(marker, "Imported\n")
     return d
 
 
@@ -80,7 +101,10 @@ def _slugify(text: str) -> str:
 
 def list_memories() -> list[MemoryEntry]:
     """读取当前项目所有 memory 文件，并按修改时间倒序返回。"""
-    d = get_memory_dir()
+    return _list_memories(get_memory_dir())
+
+
+def _list_memories(d: Path) -> list[MemoryEntry]:
     entries: list[tuple[float, MemoryEntry]] = []
     for f in sorted(d.glob("*.md")):
         # MEMORY.md 是索引，不是一条真实记忆。
@@ -119,7 +143,7 @@ def save_memory(name: str, description: str, type: str, content: str) -> str:
     text = format_frontmatter({"name": name, "description": description, "type": type}, content)
     with state_lock(d / "MEMORY.md"):
         atomic_write_text(d / filename, text)
-        _update_memory_index()
+        _write_memory_index(d)
     return filename
 
 
@@ -133,19 +157,25 @@ def delete_memory(filename: str) -> bool:
         if not filepath.exists():
             return False
         filepath.unlink()
-        _update_memory_index()
+        _write_memory_index(directory)
     return True
 
 
 
 
-def _update_memory_index() -> None:
+def refresh_memory_index() -> None:
+    directory = get_memory_dir()
+    with state_lock(directory / "MEMORY.md"):
+        _write_memory_index(directory)
+
+
+def _write_memory_index(directory: Path) -> None:
     """根据当前 memory 文件重新生成 MEMORY.md。"""
-    memories = list_memories()
+    memories = _list_memories(directory)
     lines = ["# Memory Index", ""]
     for m in memories:
         lines.append(f"- **[{m.name}]({m.filename})** ({m.type}) — {m.description}")
-    atomic_write_text(_get_index_path(), "\n".join(lines))
+    atomic_write_text(directory / "MEMORY.md", "\n".join(lines))
 
 
 def load_memory_index() -> str:
@@ -153,7 +183,7 @@ def load_memory_index() -> str:
     index_path = _get_index_path()
     if not index_path.exists():
         return ""
-    content = index_path.read_text()
+    content = index_path.read_text(encoding="utf-8")
     lines = content.split("\n")
     if len(lines) > MAX_INDEX_LINES:
         content = "\n".join(lines[:MAX_INDEX_LINES]) + "\n\n[... truncated, too many memory entries ...]"
@@ -487,4 +517,5 @@ The MEMORY.md index is auto-updated when you write to the memory directory — d
 
 ## When to Recall
 When the user asks you to remember or recall, or when prior context seems relevant.
+If a matching index entry is available but its body is missing from the conversation, use read_file to read that filename under `{memory_dir}` before answering.
 {chr(10) + "## Current Memory Index" + chr(10) + index if index else chr(10) + "(No memories saved yet.)"}"""

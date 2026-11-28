@@ -14,7 +14,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Callable, Literal
 
-from agents.memory import get_memory_dir
+from agents.memory import project_memory_path, refresh_memory_index
 from agents.tool_schemas import ToolDef, tool_definitions
 from .tool_status import ToolResult
 
@@ -184,30 +184,14 @@ def _write_file(inp: ToolInput, expected_version=_UNTRACKED) -> str:
     except Exception as e:
         return f"Error writing file: {e}"
 
-def _auto_update_memory_index(file_path:str) -> None:
-    try:
-        mem_dir = str(get_memory_dir())
-        if file_path.startswith(mem_dir) and file_path.endswith(".md") and not file_path.endswith("MEMORY.md"):
-            mem_path = Path(mem_dir)
-            lines = ["# Memory Index", ""]
-            for f in sorted(mem_path.glob("*.md")):
-                if f.name == "MEMORY.md":
-                    continue
-                try:
-                    raw = f.read_text()
-                    name_match = re.search(r"^name:\s*(.+)$", raw, re.MULTILINE)
-                    type_match = re.search(r"^type:\s*(.+)$", raw, re.MULTILINE)
-                    desc_match = re.search(r"^description:\s*(.+)$", raw, re.MULTILINE)
-                    if name_match and type_match:
-                        n = name_match.group(1).strip()
-                        t = type_match.group(1).strip()
-                        d = desc_match.group(1).strip()
-                        lines.append(f"- **[{n}]({f.name})** ({t}) — {d}")
-                except Exception:
-                    pass
-            (mem_path / "MEMORY.md").write_text("\n".join(lines))
-    except Exception:
-        pass
+def _is_memory_entry(path: Path) -> bool:
+    return (path.suffix == ".md" and path.name != "MEMORY.md"
+            and path.parent == project_memory_path().resolve())
+
+
+def _auto_update_memory_index(file_path: str) -> None:
+    if _is_memory_entry(Path(file_path)):
+        refresh_memory_index()
 
 #-------------------------编辑助手，符号规范化+差异化------------------------
 
@@ -248,7 +232,8 @@ def _edit_file(inp: ToolInput, expected_version=_UNTRACKED) -> str:
         path = _resolve_tool_path(inp["file_path"]).resolve()
         if expected_version is _UNTRACKED:
             expected_version = _file_version(path)
-        content = path.read_text(errors="replace")
+        content = (path.read_text(encoding="utf-8") if _is_memory_entry(path)
+                   else path.read_text(errors="replace"))
 
         actual = _find_actual_string(content, inp["old_string"])
         if not actual:
@@ -263,6 +248,7 @@ def _edit_file(inp: ToolInput, expected_version=_UNTRACKED) -> str:
 
         new_content = content.replace(actual, inp["new_string"], 1)
         version = _replace_file(path, new_content, expected_version)
+        _auto_update_memory_index(str(path))
 
         diff = _generate_diff(content, actual, inp["new_string"])
 

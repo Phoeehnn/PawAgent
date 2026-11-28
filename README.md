@@ -200,7 +200,7 @@ python -m agents.main --help
 - **OpenAI / Anthropic 双协议**：支持 OpenAI-compatible 和 Anthropic-compatible 接口。
 - **工具系统与权限控制**：支持读写文件、精确编辑、搜索、Shell、Skill 调用、子 Agent 和 MCP 工具；Plan Mode 下阻断写操作和 Shell。
 - **Skills 体系**：通过项目级和用户级 `SKILL.md` 保存可复用方法，支持检索、调用、inline / fork 执行和版本化演化。
-- **长期 Memory**：按项目路径 hash 隔离记忆，保存用户偏好、项目背景、历史决策和参考资料。
+- **长期 Memory**：每个项目在 `.bear/user-state/memory/` 中保存用户偏好、项目背景、历史决策和参考资料，条目及 `MEMORY.md` 索引使用 UTF-8。首次访问时会从当前工作目录对应的旧记忆库导入条目，保留旧文件和项目中已有的同名条目。可在网页「记忆」或 CLI 的 `/memory` 中查看。
 - **Skills 自进化**：从用户反馈中抽取可复用规则，保存隔离候选，经评测或人工审核后发布到 `SKILL.md`。
 - **MCP 外部工具扩展**：基于上游实现的 stdio JSON-RPC MCP Client，把外部 MCP Server 工具包装为 `mcp__server__tool`。
 - **子 Agent**：支持 `explore`、`plan`、`general` 以及自定义子 Agent。

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import io
 import json
 import os
@@ -8,7 +9,7 @@ import tempfile
 import unittest
 from unittest.mock import AsyncMock, patch
 
-from agents import memory
+from agents import memory, tools
 
 
 class CountingReader(io.BytesIO):
@@ -25,6 +26,49 @@ class CountingReader(io.BytesIO):
         result = super().readline(size)
         self.bytes_read += len(result)
         return result
+
+
+class ProjectMemoryTests(unittest.TestCase):
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name).resolve()
+        self.project = self.root / "project"
+        self.project.mkdir()
+        self.enterContext(patch.object(Path, "cwd", return_value=self.project))
+        self.enterContext(patch.object(Path, "home", return_value=self.root / "user"))
+
+    def test_chinese_index_tracks_tool_writes_and_edits(self):
+        directory = memory.get_memory_dir()
+        self.assertEqual(directory, self.project / ".bear/user-state/memory")
+        path = directory / "project_release.md"
+        content = "---\nname: 发布约定\ndescription: 发布前的偏好\ntype: project\n---\n使用蓝色标签"
+        result = tools._write_file({"file_path": str(path), "content": content})
+        self.assertTrue(result.startswith("Successfully wrote"), result)
+        self.assertIn("发布前的偏好", memory.load_memory_index())
+        result = tools._edit_file({"file_path": str(path), "old_string": "发布约定", "new_string": "标签约定"})
+        self.assertTrue(result.startswith("Successfully edited"), result)
+        self.assertIn("标签约定", (directory / "MEMORY.md").read_text(encoding="utf-8"))
+        self.assertNotIn("发布约定", memory.build_memory_prompt_section())
+        self.assertIn("使用蓝色标签", memory.list_memories()[0].content)
+
+    def test_legacy_import_rebuilds_index_and_preserves_local_changes(self):
+        project_hash = hashlib.sha256(str(self.project).encode()).hexdigest()[:16]
+        legacy = Path.home() / ".BearCode/projects" / project_hash / "memory"
+        legacy.mkdir(parents=True)
+        entry = "---\nname: 中文偏好\ntype: user\n---\n简体中文"
+        (legacy / "old.md").write_text(entry, encoding="utf-8")
+        (legacy / "existing.md").write_text(entry, encoding="utf-8")
+        (legacy / "MEMORY.md").write_bytes(b"legacy index")
+        destination = self.project / ".bear/user-state/memory"
+        destination.mkdir(parents=True)
+        existing = destination / "existing.md"
+        existing.write_text(entry.replace("中文偏好", "本地偏好"), encoding="utf-8")
+        self.assertIn("中文偏好", memory.load_memory_index())
+        self.assertIn("本地偏好", memory.load_memory_index())
+        self.assertTrue(memory.delete_memory("old.md"))
+        self.assertNotIn("中文偏好", memory.load_memory_index())
+        self.assertEqual((legacy / "old.md").read_text(encoding="utf-8"), entry)
 
 
 class MemoryIOTests(unittest.IsolatedAsyncioTestCase):
