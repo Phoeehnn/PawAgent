@@ -486,7 +486,7 @@ PawAgent 是我用 Python 实现的自进化命令行 Coding Agent Runtime。它
 
 ```text
 README.md
-  -> intro/PawAgent项目文档总览与完善版.md
+  -> wiki/PawAgent项目文档总览与完善版.md
   -> wiki/架构设计.md
   -> agents/main.py
   -> agents/agent.py::Agent.chat()

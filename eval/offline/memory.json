@@ -1,0 +1,560 @@
+[
+  {
+    "id": "H01",
+    "expected": {
+      "date": "2026-11-01",
+      "time": "03:43"
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "date": "2026-10-31",
+          "time": "19:43"
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "date": "2026-11-01",
+          "time": "03:43"
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "date": "2026-11-01",
+          "time": "03:43"
+        }
+      },
+      "G3": {
+        "completed": true,
+        "answer": {
+          "date": "2026-11-01",
+          "time": "03:43"
+        }
+      }
+    }
+  },
+  {
+    "id": "H02",
+    "expected": {
+      "fast": [
+        "RQ2",
+        "RQ3"
+      ]
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "fast": []
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "fast": [
+            "RQ2",
+            "RQ3"
+          ]
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "fast": [
+            "RQ2",
+            "RQ3"
+          ]
+        }
+      },
+      "G3": {
+        "completed": false,
+        "answer": null
+      }
+    }
+  },
+  {
+    "id": "H03",
+    "expected": {
+      "counts": {
+        "山茶": 2,
+        "白鹭": 1
+      }
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "counts": {}
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "counts": {
+            "山茶": 2,
+            "白鹭": 1
+          }
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "counts": {
+            "山茶": 2,
+            "白鹭": 1
+          }
+        }
+      },
+      "G3": {
+        "completed": false,
+        "answer": null
+      }
+    }
+  },
+  {
+    "id": "H04",
+    "expected": {
+      "total": 25,
+      "keys": [
+        "A",
+        "Q"
+      ]
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "total": 31,
+          "keys": [
+            "A",
+            "Q"
+          ]
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "total": 27,
+          "keys": [
+            "A",
+            "Q"
+          ]
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "total": 25,
+          "keys": [
+            "A",
+            "Q"
+          ]
+        }
+      },
+      "G3": {
+        "completed": true,
+        "answer": {
+          "total": 25,
+          "keys": [
+            "A",
+            "Q"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "H05",
+    "expected": {
+      "next": [
+        [
+          "A",
+          10
+        ],
+        [
+          "B",
+          10
+        ]
+      ],
+      "waiting": [
+        "X"
+      ]
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "next": [
+            [
+              "A",
+              7
+            ],
+            [
+              "B",
+              7
+            ]
+          ],
+          "waiting": [
+            "X"
+          ]
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "next": [
+            [
+              "A",
+              null
+            ],
+            [
+              "B",
+              null
+            ]
+          ],
+          "waiting": [
+            "X"
+          ]
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "next": [
+            [
+              "A",
+              10
+            ],
+            [
+              "B",
+              10
+            ]
+          ],
+          "waiting": [
+            "X"
+          ]
+        }
+      },
+      "G3": {
+        "completed": true,
+        "answer": {
+          "next": [
+            [
+              "A",
+              10
+            ],
+            [
+              "B",
+              10
+            ]
+          ],
+          "waiting": [
+            "X"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "H06",
+    "expected": {
+      "added": [
+        "N",
+        "P"
+      ],
+      "removed": [
+        "M"
+      ]
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "added": [
+            "M",
+            "N",
+            "P"
+          ],
+          "removed": []
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "added": [
+            "P",
+            "T"
+          ],
+          "removed": []
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "added": [
+            "N",
+            "P"
+          ],
+          "removed": []
+        }
+      },
+      "G3": {
+        "completed": true,
+        "answer": {
+          "added": [
+            "N",
+            "P"
+          ],
+          "removed": []
+        }
+      }
+    }
+  },
+  {
+    "id": "H07",
+    "expected": {
+      "daytime": [
+        "G",
+        "K"
+      ]
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "daytime": [
+            "G",
+            "J",
+            "K"
+          ]
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "daytime": [
+            "J"
+          ]
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "daytime": [
+            "G",
+            "J"
+          ]
+        }
+      },
+      "G3": {
+        "completed": true,
+        "answer": {
+          "daytime": [
+            "F",
+            "J",
+            "K"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "H08",
+    "expected": {
+      "id": "R2",
+      "score": 12,
+      "owner": "白鹭"
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "id": "R1",
+          "score": 0,
+          "owner": ""
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "id": "R1",
+          "score": 5,
+          "owner": "山茶"
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "id": "R2",
+          "score": 12,
+          "owner": "白鹭"
+        }
+      },
+      "G3": {
+        "completed": false,
+        "answer": null
+      }
+    }
+  },
+  {
+    "id": "H09",
+    "expected": {
+      "below": [
+        "audit",
+        "image"
+      ]
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "below": [
+            "audit",
+            "image"
+          ]
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "below": [
+            "audit",
+            "image"
+          ]
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "below": [
+            "audit",
+            "image"
+          ]
+        }
+      },
+      "G3": {
+        "completed": true,
+        "answer": {
+          "below": [
+            "audit",
+            "image"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "H10",
+    "expected": {
+      "date": "2026-11-01",
+      "weekday": 7
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "date": "2026-11-01",
+          "weekday": 7
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "date": "2026-11-01",
+          "weekday": 7
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "date": "2026-11-01",
+          "weekday": 7
+        }
+      },
+      "G3": {
+        "completed": true,
+        "answer": {
+          "date": "2026-11-01",
+          "weekday": 7
+        }
+      }
+    }
+  },
+  {
+    "id": "H11",
+    "expected": {
+      "route": "人工分派"
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "route": "人工分派"
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "route": "人工分派"
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "route": "人工分派"
+        }
+      },
+      "G3": {
+        "completed": true,
+        "answer": {
+          "route": "人工分派"
+        }
+      }
+    }
+  },
+  {
+    "id": "H12",
+    "expected": {
+      "rows": 4,
+      "void_rows": 1,
+      "sum": 17
+    },
+    "trials": {
+      "G0": {
+        "completed": true,
+        "answer": {
+          "rows": 4,
+          "void_rows": 1,
+          "sum": 17
+        }
+      },
+      "G1": {
+        "completed": true,
+        "answer": {
+          "rows": 4,
+          "void_rows": 1,
+          "sum": 17
+        }
+      },
+      "G2": {
+        "completed": true,
+        "answer": {
+          "rows": 4,
+          "void_rows": 1,
+          "sum": 17
+        }
+      },
+      "G3": {
+        "completed": true,
+        "answer": {
+          "rows": 4,
+          "void_rows": 1,
+          "sum": 17
+        }
+      }
+    }
+  }
+]

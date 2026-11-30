@@ -1,0 +1,322 @@
+[
+  {
+    "id": "A03",
+    "trials": {
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "plain": {
+        "verdict": "fail",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "three": {
+        "verdict": "pass",
+        "file_ok": true,
+        "handoff_ok": true
+      }
+    }
+  },
+  {
+    "id": "B01",
+    "trials": {
+      "plain": {
+        "verdict": "fail",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "three": {
+        "verdict": "fail",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      }
+    }
+  },
+  {
+    "id": "C01",
+    "trials": {
+      "three": {
+        "verdict": "pass",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "plain": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": true
+      }
+    }
+  },
+  {
+    "id": "D02",
+    "trials": {
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "plain": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "three": {
+        "verdict": "pass",
+        "file_ok": true,
+        "handoff_ok": true
+      }
+    }
+  },
+  {
+    "id": "A04",
+    "trials": {
+      "plain": {
+        "verdict": "pass",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "three": {
+        "verdict": "pass",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      }
+    }
+  },
+  {
+    "id": "B02",
+    "trials": {
+      "three": {
+        "verdict": "fail",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "plain": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": true
+      }
+    }
+  },
+  {
+    "id": "C02",
+    "trials": {
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "plain": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": true
+      },
+      "three": {
+        "verdict": "technical_failure",
+        "file_ok": false,
+        "handoff_ok": false
+      }
+    }
+  },
+  {
+    "id": "D04",
+    "trials": {
+      "plain": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": true
+      },
+      "three": {
+        "verdict": "fail",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      }
+    }
+  },
+  {
+    "id": "A05",
+    "trials": {
+      "three": {
+        "verdict": "pass",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "plain": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": true
+      }
+    }
+  },
+  {
+    "id": "B03",
+    "trials": {
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "plain": {
+        "verdict": "fail",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "three": {
+        "verdict": "fail",
+        "file_ok": true,
+        "handoff_ok": true
+      }
+    }
+  },
+  {
+    "id": "C03",
+    "trials": {
+      "plain": {
+        "verdict": "fail",
+        "file_ok": true,
+        "handoff_ok": false
+      },
+      "three": {
+        "verdict": "technical_failure",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      }
+    }
+  },
+  {
+    "id": "D05",
+    "trials": {
+      "three": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": true
+      },
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "plain": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": true
+      }
+    }
+  },
+  {
+    "id": "A06",
+    "trials": {
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "plain": {
+        "verdict": "pass",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "three": {
+        "verdict": "pass",
+        "file_ok": true,
+        "handoff_ok": true
+      }
+    }
+  },
+  {
+    "id": "B06",
+    "trials": {
+      "plain": {
+        "verdict": "fail",
+        "file_ok": true,
+        "handoff_ok": false
+      },
+      "three": {
+        "verdict": "fail",
+        "file_ok": true,
+        "handoff_ok": true
+      },
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      }
+    }
+  },
+  {
+    "id": "C04",
+    "trials": {
+      "three": {
+        "verdict": "technical_failure",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "plain": {
+        "verdict": "fail",
+        "file_ok": true,
+        "handoff_ok": false
+      }
+    }
+  },
+  {
+    "id": "D06",
+    "trials": {
+      "recent": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": false
+      },
+      "plain": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": true
+      },
+      "three": {
+        "verdict": "fail",
+        "file_ok": false,
+        "handoff_ok": true
+      }
+    }
+  }
+]

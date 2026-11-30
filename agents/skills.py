@@ -126,7 +126,7 @@ def _load_skills_from_dir( base_dir: Path, source: str, skills:dict[str, SkillDe
 def _parse_skill_file(file_path: Path, source: str, skill_dir: str) -> SkillDefinition:
     try:
         # SKILL.md = frontmatter 配置 + markdown 正文。
-        raw = file_path.read_text()
+        raw = file_path.read_text(encoding="utf-8")
         result = parse_frontmatter(raw)
         meta = result.meta
 
@@ -150,7 +150,7 @@ def _parse_skill_file(file_path: Path, source: str, skill_dir: str) -> SkillDefi
         return SkillDefinition(
             name=name,
             description=meta.get("description", ""),
-            when_to_use=meta.get("when_to_use") or meta.get("when-to-use"),
+            when_to_use=meta.get("when-to-use") or meta.get("when_to_use"),
             allowed_tools=allowed_tools,
             user_invocable=user_invocable,
             context=context,

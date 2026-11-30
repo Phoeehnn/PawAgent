@@ -208,7 +208,7 @@ python -m agents.main --help
 
 ## 项目架构
 
-![PawAgent 总体架构](intro/assets/architecture/01-overall-architecture.svg)
+![PawAgent 总体架构](wiki/assets/architecture/01-overall-architecture.svg)
 
 核心运行链路：
 
@@ -264,7 +264,7 @@ PawAgent/
 │   └── skill-evolution/           # Skills 自进化审计产物
 ├── docs/                          # Web 使用与运行可靠性说明
 ├── tests/                         # Python 回归测试
-├── intro/                          # 项目文档中心
+├── wiki/                          # 项目文档中心
 ├── Dockerfile
 ├── .env.example                  # 模型配置模板
 ├── requirements.lock             # 固定版本依赖，安装时使用
@@ -430,7 +430,9 @@ python -m agents.eval_folding --cases data/folding_eval_smoke.jsonl --output .be
 
 为避免单次模型回复过长，评测默认将主模型每次回复限制为 2048 token，可用 `--max-output-tokens` 调整；`--max-cost` 是回复完成后的估算检查，不能代替单次输出上限。
 
-样例仅用于确认评测链路；论文数字的出处、自行评测方式和结果口径见 [评测部分](intro/评测部分.md)。
+已有中文工单的首次交付可在本地用标准库复算，命令为 `python eval/offline/score.py`。[离线样例、指标与历轮结果索引](eval/offline/README.md)。
+
+论文数字的出处和公开基准的评测口径见 [评测部分](wiki/评测部分.md)。
 
 ## 开发验证
 
@@ -460,11 +462,11 @@ node --test web/tests/*.test.mjs
 
 - [Web 工作台：界面功能、启动与运行边界](docs/web-workspace.md)
 - [运行可靠性与 Skills 发布流程](docs/runtime-hardening.md)
-- [从 0 到 1 学习了解项目](intro/从0到1学习了解项目.md)
-- [架构设计](intro/架构设计.md)
-- [核心源码阅读指南](intro/核心源码阅读指南.md)
-- [技术亮点](intro/技术亮点.md)
-- [Skills 自进化逻辑与实现思路](intro/Skills自进化逻辑与实现思路.md)
+- [从 0 到 1 学习了解项目](wiki/从0到1学习了解项目.md)
+- [架构设计](wiki/架构设计.md)
+- [核心源码阅读指南](wiki/核心源码阅读指南.md)
+- [技术亮点](wiki/技术亮点.md)
+- [Skills 自进化逻辑与实现思路](wiki/Skills自进化逻辑与实现思路.md)
 
 ## 来源与许可
 

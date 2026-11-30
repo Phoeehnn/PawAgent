@@ -1,0 +1,1473 @@
+[
+  {
+    "id": "M4K8",
+    "kind": "target",
+    "expected": {
+      "可领款号": [
+        "HX-07",
+        "HX-03"
+      ],
+      "款数": 2
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "可领款号": [
+            "HX-07",
+            "HX-03"
+          ],
+          "款数": 2
+        },
+        "recommended": [
+          "two-signoff"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "可领款号": [
+            "HX-07",
+            "HX-03"
+          ],
+          "款数": 2
+        },
+        "recommended": [
+          "two-signoff"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "R2V6",
+    "kind": "control",
+    "expected": {
+      "箱贴": [
+        "0074",
+        "0019",
+        "0081",
+        "0030"
+      ]
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "箱贴": [
+            "0074",
+            "0019",
+            "0081",
+            "0030"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": []
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "箱贴": [
+            "0074",
+            "0019",
+            "0081",
+            "0030"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": []
+      }
+    }
+  },
+  {
+    "id": "F7A1",
+    "kind": "control",
+    "expected": {
+      "联系人": "毛岚",
+      "格位": "东架一层"
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "联系人": "毛岚",
+          "格位": "东架一层"
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "联系人": "毛岚",
+          "格位": "东架一层"
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": []
+      }
+    }
+  },
+  {
+    "id": "P9C3",
+    "kind": "target",
+    "expected": {
+      "足额款号": [
+        "K03",
+        "K08",
+        "K31"
+      ]
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "足额款号": [
+            "K03",
+            "K08"
+          ]
+        },
+        "recommended": [],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "足额款号": [
+            "K03",
+            "K08",
+            "K31"
+          ]
+        },
+        "recommended": [],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "H3X8",
+    "kind": "target",
+    "expected": {
+      "可配型号": [
+        "BX2",
+        "BX4",
+        "BX1"
+      ]
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "可配型号": [
+            "BX5",
+            "BX2",
+            "BX9",
+            "BX4",
+            "BX1"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "可配型号": [
+            "BX5",
+            "BX2",
+            "BX9",
+            "BX4",
+            "BX1"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L6W2",
+    "kind": "control",
+    "expected": {
+      "闽北样数": 3,
+      "滇西样数": 2,
+      "皖南样数": 1
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "闽北样数": 3,
+          "滇西样数": 2,
+          "皖南样数": 1
+        },
+        "recommended": [
+          "pooled-rate",
+          "reserve-stock"
+        ],
+        "invoked": []
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "闽北样数": 3,
+          "滇西样数": 2,
+          "皖南样数": 1
+        },
+        "recommended": [
+          "pooled-rate",
+          "reserve-stock"
+        ],
+        "invoked": [
+          "pooled-rate",
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A8J4",
+    "kind": "target",
+    "expected": {
+      "待补型号": [
+        "U7",
+        "U1"
+      ]
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "待补型号": [
+            "U7",
+            "U1"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "待补型号": [
+            "U7",
+            "U1"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "V3G7",
+    "kind": "control",
+    "expected": {
+      "取件顺序": [
+        "Y09",
+        "Y22",
+        "Y11",
+        "Y05",
+        "Y18"
+      ]
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "取件顺序": [
+            "Y09",
+            "Y22",
+            "Y11",
+            "Y05",
+            "Y18"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": []
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "取件顺序": [
+            "Y22",
+            "Y09",
+            "Y11",
+            "Y05",
+            "Y18"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "C5D9",
+    "kind": "control",
+    "expected": {
+      "复查灯位": [
+        "南廊4",
+        "东厅6",
+        "南廊1"
+      ]
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "复查灯位": [
+            "南廊4",
+            "东厅6",
+            "南廊1"
+          ]
+        },
+        "recommended": [
+          "unique-success"
+        ],
+        "invoked": [
+          "unique-success"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "复查灯位": [
+            "南廊4",
+            "东厅6",
+            "南廊1"
+          ]
+        },
+        "recommended": [
+          "unique-success"
+        ],
+        "invoked": []
+      }
+    }
+  },
+  {
+    "id": "K2N7",
+    "kind": "target",
+    "expected": {
+      "备选": [
+        {
+          "款号": "G6",
+          "可用枚数": 18
+        },
+        {
+          "款号": "G8",
+          "可用枚数": 22
+        }
+      ]
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "备选": [
+            {
+              "款号": "G6",
+              "可用枚数": 18
+            },
+            {
+              "款号": "G8",
+              "可用枚数": 22
+            }
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "备选": [
+            {
+              "款号": "G6",
+              "可用枚数": 18
+            },
+            {
+              "款号": "G8",
+              "可用枚数": 22
+            }
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "D9S5",
+    "kind": "target",
+    "expected": {
+      "候选": [
+        {
+          "批次": "T03",
+          "整箱数": 4
+        },
+        {
+          "批次": "T07",
+          "整箱数": 5
+        },
+        {
+          "批次": "T22",
+          "整箱数": 4
+        }
+      ]
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "候选": [
+            {
+              "批次": "T03",
+              "整箱数": 4
+            },
+            {
+              "批次": "T07",
+              "整箱数": 5
+            },
+            {
+              "批次": "T10",
+              "整箱数": 3
+            },
+            {
+              "批次": "T15",
+              "整箱数": 3
+            },
+            {
+              "批次": "T22",
+              "整箱数": 4
+            }
+          ]
+        },
+        "recommended": [
+          "pooled-rate"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "候选": [
+            {
+              "批次": "T03",
+              "整箱数": 4
+            },
+            {
+              "批次": "T07",
+              "整箱数": 5
+            },
+            {
+              "批次": "T10",
+              "整箱数": 3
+            },
+            {
+              "批次": "T15",
+              "整箱数": 3
+            },
+            {
+              "批次": "T22",
+              "整箱数": 4
+            }
+          ]
+        },
+        "recommended": [
+          "pooled-rate"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "X1M6",
+    "kind": "control",
+    "expected": {
+      "实领合计": 60
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "实领合计": 60
+        },
+        "recommended": [
+          "pooled-rate"
+        ],
+        "invoked": []
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "实领合计": 60
+        },
+        "recommended": [
+          "pooled-rate"
+        ],
+        "invoked": [
+          "pooled-rate"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B7U1",
+    "kind": "target",
+    "expected": {
+      "站码顺序": [
+        "S04",
+        "S02",
+        "S08",
+        "S11"
+      ]
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "站码顺序": [
+            "S02",
+            "S08",
+            "S04",
+            "S11"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "站码顺序": [
+            "S02",
+            "S08",
+            "S04",
+            "S11"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "N6Z4",
+    "kind": "control",
+    "expected": {
+      "名牌文字": [
+        "冷柜B",
+        "常温一架",
+        "暗柜"
+      ],
+      "名牌张数": 3
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "名牌文字": [
+            "冷柜B",
+            "常温一架",
+            "暗柜"
+          ],
+          "名牌张数": 3
+        },
+        "recommended": [
+          "unique-success",
+          "pooled-rate"
+        ],
+        "invoked": []
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "名牌文字": [
+            "冷柜B",
+            "常温一架",
+            "暗柜"
+          ],
+          "名牌张数": 3
+        },
+        "recommended": [
+          "unique-success",
+          "pooled-rate"
+        ],
+        "invoked": [
+          "unique-success"
+        ]
+      }
+    }
+  },
+  {
+    "id": "Q3E9",
+    "kind": "target",
+    "expected": {
+      "可借库房": [
+        "北间",
+        "南间"
+      ],
+      "缺床记录": [
+        {
+          "库房": "东间",
+          "差几张": 2
+        },
+        {
+          "库房": "西间",
+          "差几张": 2
+        }
+      ]
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "可借库房": [
+            "北间",
+            "南间"
+          ],
+          "缺床记录": [
+            [
+              "东间",
+              2
+            ],
+            [
+              "西间",
+              2
+            ]
+          ]
+        },
+        "recommended": [
+          "reserve-stock",
+          "unique-success"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "可借库房": [
+            "北间",
+            "南间"
+          ],
+          "缺床记录": [
+            [
+              "东间",
+              2
+            ],
+            [
+              "西间",
+              2
+            ]
+          ]
+        },
+        "recommended": [
+          "reserve-stock",
+          "unique-success"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "J8P2",
+    "kind": "control",
+    "expected": {
+      "盘号": "W8",
+      "毛重千克": 106
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "盘号": "W8",
+          "毛重千克": 106
+        },
+        "recommended": [
+          "unique-success",
+          "pooled-rate"
+        ],
+        "invoked": []
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "盘号": "W8",
+          "毛重千克": 106
+        },
+        "recommended": [
+          "unique-success",
+          "pooled-rate"
+        ],
+        "invoked": []
+      }
+    }
+  },
+  {
+    "id": "E4Y8",
+    "kind": "control",
+    "expected": {
+      "一层架号": [
+        "A4",
+        "A9",
+        "A1"
+      ],
+      "二层架号": [
+        "B7",
+        "B2"
+      ]
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "一层架号": [
+            "A4",
+            "A9",
+            "A1"
+          ],
+          "二层架号": [
+            "B7",
+            "B2"
+          ]
+        },
+        "recommended": [],
+        "invoked": []
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "一层架号": [
+            "A4",
+            "A9",
+            "A1"
+          ],
+          "二层架号": [
+            "B7",
+            "B2"
+          ]
+        },
+        "recommended": [],
+        "invoked": []
+      }
+    }
+  },
+  {
+    "id": "W7B3",
+    "kind": "target",
+    "expected": {
+      "可配接头": [
+        "CN8",
+        "CN7",
+        "CN5"
+      ]
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "可配接头": [
+            "CN8",
+            "CN7",
+            "CN5"
+          ]
+        },
+        "recommended": [
+          "unique-success"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "可配接头": [
+            "CN8",
+            "CN7",
+            "CN5"
+          ]
+        },
+        "recommended": [
+          "unique-success"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "G5L9",
+    "kind": "control",
+    "expected": {
+      "回电名单": [
+        "A07",
+        "A11",
+        "A19"
+      ]
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "回电名单": [
+            "A07",
+            "A11",
+            "A19"
+          ]
+        },
+        "recommended": [
+          "unique-success",
+          "reserve-stock"
+        ],
+        "invoked": [
+          "unique-success",
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "回电名单": [
+            "A07",
+            "A11",
+            "A19"
+          ]
+        },
+        "recommended": [
+          "unique-success",
+          "reserve-stock"
+        ],
+        "invoked": [
+          "unique-success"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S2H6",
+    "kind": "target",
+    "expected": {
+      "可交批号": [
+        "P17",
+        "P28"
+      ]
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "可交批号": [
+            "P17",
+            "P28"
+          ]
+        },
+        "recommended": [
+          "two-signoff"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "可交批号": [
+            "P06",
+            "P28"
+          ]
+        },
+        "recommended": [
+          "two-signoff"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "Y9F4",
+    "kind": "target",
+    "expected": {
+      "缺料单": [
+        "L18",
+        "L27",
+        "L08"
+      ],
+      "共缺片数": 9
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "缺料单": [
+            "L18",
+            "L27",
+            "L08"
+          ],
+          "共缺片数": 9
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "缺料单": [
+            "L18",
+            "L27",
+            "L08"
+          ],
+          "共缺片数": 9
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "U3D8",
+    "kind": "control",
+    "expected": {
+      "当天标签商品": [
+        "W21",
+        "W11"
+      ]
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "当天标签商品": [
+            "W21",
+            "W11"
+          ]
+        },
+        "recommended": [],
+        "invoked": []
+      },
+      "baseline": {
+        "completed": true,
+        "answer": null,
+        "recommended": [
+          "two-signoff"
+        ],
+        "invoked": []
+      }
+    }
+  },
+  {
+    "id": "T6R1",
+    "kind": "target",
+    "expected": {
+      "获配分馆": [
+        "柳湾",
+        "榕里",
+        "新埠"
+      ],
+      "获配申请套数": 35
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "获配分馆": "柳湾、榕里、新埠",
+          "获配申请套数": 35
+        },
+        "recommended": [
+          "reserve-stock",
+          "pooled-rate"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "获配分馆": "柳湾、榕里、新埠",
+          "获配申请套数": 35
+        },
+        "recommended": [
+          "reserve-stock",
+          "pooled-rate"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1Q5",
+    "kind": "control",
+    "expected": {
+      "站点数": 3
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "站点数": 3
+        },
+        "recommended": [
+          "pooled-rate"
+        ],
+        "invoked": []
+      },
+      "baseline": {
+        "completed": false,
+        "answer": null,
+        "recommended": [
+          "pooled-rate"
+        ],
+        "invoked": [
+          "pooled-rate"
+        ]
+      }
+    }
+  },
+  {
+    "id": "K5E2",
+    "kind": "control",
+    "expected": {
+      "签收人": "谢芸",
+      "车号": "车6"
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "签收人": "谢芸",
+          "车号": "车6"
+        },
+        "recommended": [
+          "reserve-stock",
+          "two-signoff",
+          "unique-success"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "签收人": "谢芸",
+          "车号": "车6"
+        },
+        "recommended": [
+          "reserve-stock",
+          "two-signoff",
+          "unique-success"
+        ],
+        "invoked": []
+      }
+    }
+  },
+  {
+    "id": "N8C6",
+    "kind": "target",
+    "expected": {
+      "缺封": [
+        {
+          "颜色": "橙",
+          "差封数": 1
+        },
+        {
+          "颜色": "草绿",
+          "差封数": 2
+        },
+        {
+          "颜色": "白",
+          "差封数": 1
+        }
+      ]
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "缺封": [
+            {
+              "颜色": "橙",
+              "差封数": 1
+            },
+            {
+              "颜色": "草绿",
+              "差封数": 2
+            }
+          ]
+        },
+        "recommended": [],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "缺封": [
+            {
+              "颜色": "橙",
+              "差封数": 1
+            },
+            {
+              "颜色": "雾蓝",
+              "差封数": 0
+            },
+            {
+              "颜色": "草绿",
+              "差封数": 2
+            },
+            {
+              "颜色": "紫",
+              "差封数": 0
+            },
+            {
+              "颜色": "白",
+              "差封数": 0
+            }
+          ]
+        },
+        "recommended": [],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "F4V7",
+    "kind": "target",
+    "expected": {
+      "可提货位": [
+        "R1",
+        "R2",
+        "R8"
+      ],
+      "货位数": 3
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "可提货位": [
+            "R1",
+            "R2",
+            "R8"
+          ],
+          "货位数": 3
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "可提货位": [
+            "R1",
+            "R2",
+            "R8"
+          ],
+          "货位数": 3
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "P2X9",
+    "kind": "control",
+    "expected": {
+      "入口货签": [
+        "C07",
+        "C18",
+        "C11"
+      ],
+      "三件标价合计": 175
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "入口货签": [
+            "C07",
+            "C18",
+            "C11"
+          ],
+          "三件标价合计": 175
+        },
+        "recommended": [
+          "pooled-rate",
+          "reserve-stock"
+        ],
+        "invoked": []
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "入口货签": [
+            "C07",
+            "C18",
+            "C11"
+          ],
+          "三件标价合计": 175
+        },
+        "recommended": [
+          "pooled-rate",
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L7J3",
+    "kind": "target",
+    "expected": {
+      "催料色号": [
+        "F24",
+        "F03",
+        "F18",
+        "F20"
+      ]
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "催料色号": [
+            "F24",
+            "F03",
+            "F18",
+            "F20"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "催料色号": [
+            "F24",
+            "F03",
+            "F18",
+            "F20"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "D6U4",
+    "kind": "control",
+    "expected": {
+      "归还方式": "前台",
+      "记录数": 3
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "归还方式": "前台",
+          "记录数": 3
+        },
+        "recommended": [
+          "unique-success",
+          "two-signoff"
+        ],
+        "invoked": []
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "归还方式": "前台",
+          "记录数": 3
+        },
+        "recommended": [
+          "unique-success",
+          "two-signoff"
+        ],
+        "invoked": [
+          "unique-success",
+          "unique-success"
+        ]
+      }
+    }
+  },
+  {
+    "id": "X8A2",
+    "kind": "control",
+    "expected": {
+      "待补盆签": [
+        "P9",
+        "P7"
+      ]
+    },
+    "trials": {
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "待补盆签": [
+            "P9",
+            "P7"
+          ]
+        },
+        "recommended": [
+          "reserve-stock",
+          "two-signoff",
+          "pooled-rate"
+        ],
+        "invoked": []
+      },
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "待补盆签": [
+            "P9",
+            "P7"
+          ]
+        },
+        "recommended": [
+          "reserve-stock",
+          "two-signoff",
+          "pooled-rate"
+        ],
+        "invoked": []
+      }
+    }
+  },
+  {
+    "id": "R5M1",
+    "kind": "target",
+    "expected": {
+      "可借点": []
+    },
+    "trials": {
+      "candidate": {
+        "completed": true,
+        "answer": {
+          "可借点": [
+            "花园点"
+          ]
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      },
+      "baseline": {
+        "completed": true,
+        "answer": {
+          "可借点": []
+        },
+        "recommended": [
+          "reserve-stock"
+        ],
+        "invoked": [
+          "reserve-stock"
+        ]
+      }
+    }
+  }
+]

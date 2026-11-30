@@ -414,6 +414,7 @@ def evolve_skill_file(
         if description.strip():
             meta["description"] = re.sub(r"\s+", " ", description.strip())
         if when_to_use.strip():
+            meta.pop("when_to_use", None)
             meta["when-to-use"] = re.sub(r"\s+", " ", when_to_use.strip())
         if tags:
             existing_tags = [part.strip() for part in str(meta.get("tags") or "").split(",") if part.strip()]

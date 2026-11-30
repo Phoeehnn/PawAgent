@@ -232,6 +232,8 @@ async def main():
             os._exit(17)
         return result
     agent._run_checked_tool = checked
+    print("CRASH_WORKER_READY", flush=True)
+    sys.stdin.buffer.readline()
     with patch("agents.tools._check_permission_rules", return_value=None):
         await agent.chat("write three files")
 asyncio.run(main())
@@ -242,9 +244,19 @@ class CrashRecoveryTests(unittest.IsolatedAsyncioTestCase):
     async def test_real_file_side_effects_recover_without_automatic_reexecution(self):
         for protocol in ("openai", "anthropic"):
             with self.subTest(protocol=protocol), tempfile.TemporaryDirectory() as tmp, redirect_stdout(io.StringIO()):
-                result = await asyncio.to_thread(subprocess.run, [sys.executable, "-c", CRASH_WORKER, tmp, protocol],
-                                                capture_output=True, timeout=15)
-                self.assertEqual(result.returncode, 17, result.stderr.decode())
+                process = await asyncio.create_subprocess_exec(
+                    sys.executable, "-c", CRASH_WORKER, tmp, protocol,
+                    stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                )
+                try:
+                    # A cold SDK import can take longer than the crash scenario itself.
+                    await asyncio.wait_for(process.stdout.readuntil(b"CRASH_WORKER_READY"), timeout=120)
+                    _, stderr = await asyncio.wait_for(process.communicate(b"\n"), timeout=15)
+                    self.assertEqual(process.returncode, 17, stderr.decode(errors="replace"))
+                finally:
+                    if process.returncode is None:
+                        process.kill()
+                        await process.communicate()
                 root = Path(tmp)
                 stored = json.loads((root / "sessions" / "crash-case.json").read_text())
                 self.assertEqual([stored["runtimeState"]["toolCheckpoints"][str(i)]["status"] for i in range(3)],

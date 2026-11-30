@@ -12,7 +12,7 @@ class FrontmatterResult:
 
 def parse_frontmatter(content: str) -> FrontmatterResult:
     lines = content.split("\n")
-    if not lines or lines[0].strip() != "---":
+    if not lines or lines[0].removeprefix("\ufeff").strip() != "---":
         return FrontmatterResult(body=content)
 
     end_idx = -1
