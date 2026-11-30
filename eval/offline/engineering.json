@@ -1,0 +1,4218 @@
+{
+ "LoRA 盲卷 可答": {
+  "Z01": {
+   "expected": 20,
+   "arms": {
+    "off": {
+     "value": 20,
+     "source": "rule"
+    },
+    "on": {
+     "value": 20,
+     "source": "rule"
+    }
+   }
+  },
+  "Z02": {
+   "expected": 13,
+   "arms": {
+    "off": {
+     "value": 13,
+     "source": "rule"
+    },
+    "on": {
+     "value": 13,
+     "source": "rule"
+    }
+   }
+  },
+  "Z03": {
+   "expected": 0,
+   "arms": {
+    "off": {
+     "value": 0,
+     "source": "rule"
+    },
+    "on": {
+     "value": 0,
+     "source": "rule"
+    }
+   }
+  },
+  "Z04": {
+   "expected": 6,
+   "arms": {
+    "off": {
+     "value": 6,
+     "source": "rule"
+    },
+    "on": {
+     "value": 6,
+     "source": "rule"
+    }
+   }
+  },
+  "Z05": {
+   "expected": 17,
+   "arms": {
+    "off": {
+     "value": 17,
+     "source": "rule"
+    },
+    "on": {
+     "value": 17,
+     "source": "rule"
+    }
+   }
+  },
+  "Z06": {
+   "expected": 30,
+   "arms": {
+    "off": {
+     "value": 30,
+     "source": "rule"
+    },
+    "on": {
+     "value": 30,
+     "source": "rule"
+    }
+   }
+  },
+  "Z07": {
+   "expected": 1,
+   "arms": {
+    "off": {
+     "value": 1,
+     "source": "rule"
+    },
+    "on": {
+     "value": 1,
+     "source": "rule"
+    }
+   }
+  },
+  "Z08": {
+   "expected": 26,
+   "arms": {
+    "off": {
+     "value": 26,
+     "source": "rule"
+    },
+    "on": {
+     "value": 26,
+     "source": "rule"
+    }
+   }
+  },
+  "Z09": {
+   "expected": -4,
+   "arms": {
+    "off": {
+     "value": -4,
+     "source": "rule"
+    },
+    "on": {
+     "value": -4,
+     "source": "rule"
+    }
+   }
+  },
+  "Z10": {
+   "expected": 9,
+   "arms": {
+    "off": {
+     "value": 9,
+     "source": "rule"
+    },
+    "on": {
+     "value": 9,
+     "source": "rule"
+    }
+   }
+  },
+  "Z11": {
+   "expected": -1,
+   "arms": {
+    "off": {
+     "value": -1,
+     "source": "rule"
+    },
+    "on": {
+     "value": -1,
+     "source": "rule"
+    }
+   }
+  },
+  "Z12": {
+   "expected": -1,
+   "arms": {
+    "off": {
+     "value": -1,
+     "source": "rule"
+    },
+    "on": {
+     "value": -1,
+     "source": "rule"
+    }
+   }
+  },
+  "Z13": {
+   "expected": 12,
+   "arms": {
+    "off": {
+     "value": 12,
+     "source": "rule"
+    },
+    "on": {
+     "value": 12,
+     "source": "rule"
+    }
+   }
+  },
+  "Z14": {
+   "expected": 8,
+   "arms": {
+    "off": {
+     "value": 8,
+     "source": "rule"
+    },
+    "on": {
+     "value": 8,
+     "source": "rule"
+    }
+   }
+  },
+  "Z15": {
+   "expected": -5,
+   "arms": {
+    "off": {
+     "value": -5,
+     "source": "rule"
+    },
+    "on": {
+     "value": -5,
+     "source": "rule"
+    }
+   }
+  },
+  "Z16": {
+   "expected": -3,
+   "arms": {
+    "off": {
+     "value": -3,
+     "source": "rule"
+    },
+    "on": {
+     "value": -3,
+     "source": "rule"
+    }
+   }
+  },
+  "Z17": {
+   "expected": [
+    "B388-77",
+    "W101-22",
+    "K761-87"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "B388-77",
+      "W101-22",
+      "K761-87"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "B388-77",
+      "W101-22",
+      "K761-87"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z18": {
+   "expected": [
+    "K844-48",
+    "N644-32",
+    "P637-26",
+    "V807-85"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "K844-48",
+      "N644-32",
+      "P637-26",
+      "V807-85"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "K844-48",
+      "N644-32",
+      "P637-26",
+      "V807-85"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z19": {
+   "expected": [
+    "Z174-82",
+    "E824-92",
+    "S845-25",
+    "N626-64"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "Z174-82",
+      "E824-92",
+      "S845-25",
+      "N626-64"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "Z174-82",
+      "E824-92",
+      "S845-25",
+      "N626-64"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z20": {
+   "expected": [
+    "Q625-49",
+    "Y256-14"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "Q625-49",
+      "Y256-14"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "Q625-49",
+      "Y256-14"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z21": {
+   "expected": [
+    "S184-31",
+    "F755-20"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "S184-31",
+      "F755-20"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "S184-31",
+      "F755-20"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z22": {
+   "expected": [
+    "S676-52",
+    "G620-24",
+    "U560-71"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "S676-52",
+      "G620-24",
+      "U560-71"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "S676-52",
+      "G620-24",
+      "U560-71"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z23": {
+   "expected": [
+    "M617-47",
+    "X168-94"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "M617-47",
+      "X168-94"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "M617-47",
+      "X168-94"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z24": {
+   "expected": [
+    "D739-47",
+    "T541-92",
+    "K488-34",
+    "G596-13",
+    "X685-39"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "D739-47",
+      "T541-92",
+      "K488-34",
+      "G596-13",
+      "X685-39"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "D739-47",
+      "T541-92",
+      "K488-34",
+      "G596-13",
+      "X685-39"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z25": {
+   "expected": [
+    "B149-16",
+    "C460-11",
+    "V743-56",
+    "R904-92",
+    "Z856-63"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "B149-16",
+      "C460-11",
+      "V743-56",
+      "R904-92",
+      "Z856-63"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "B149-16",
+      "C460-11",
+      "V743-56",
+      "R904-92",
+      "Z856-63"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z26": {
+   "expected": [
+    "S383-37",
+    "K650-71",
+    "J676-65",
+    "K267-30",
+    "A411-64"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "S383-37",
+      "K650-71",
+      "J676-65",
+      "K267-30",
+      "A411-64"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "S383-37",
+      "K650-71",
+      "J676-65",
+      "K267-30",
+      "A411-64"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z27": {
+   "expected": [
+    "C292-51",
+    "P458-57"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "C292-51",
+      "P458-57"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "C292-51",
+      "P458-57"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z28": {
+   "expected": [
+    "R277-73",
+    "Z481-10",
+    "K575-94"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "R277-73",
+      "Z481-10",
+      "K575-94"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "R277-73",
+      "Z481-10",
+      "K575-94"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z29": {
+   "expected": [
+    "S319-75",
+    "J371-65",
+    "E277-14"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "S319-75",
+      "J371-65",
+      "E277-14"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "S319-75",
+      "J371-65",
+      "E277-14"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z30": {
+   "expected": [
+    "D980-89",
+    "R961-64",
+    "W988-20",
+    "G907-72",
+    "P146-30",
+    "P174-69",
+    "Z842-35"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "D980-89",
+      "R961-64",
+      "W988-20",
+      "G907-72",
+      "P146-30",
+      "P174-69",
+      "Z842-35"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "D980-89",
+      "R961-64",
+      "W988-20",
+      "G907-72",
+      "P146-30",
+      "P174-69",
+      "Z842-35"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z31": {
+   "expected": [
+    "R419-14",
+    "V553-29"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "R419-14",
+      "V553-29"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "R419-14",
+      "V553-29"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z32": {
+   "expected": [
+    "E756-47",
+    "W323-34",
+    "X928-18",
+    "G770-60",
+    "X650-49",
+    "D234-59",
+    "F842-57"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "E756-47",
+      "W323-34",
+      "X928-18",
+      "G770-60",
+      "X650-49",
+      "D234-59",
+      "F842-57"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "E756-47",
+      "W323-34",
+      "X928-18",
+      "G770-60",
+      "X650-49",
+      "D234-59",
+      "F842-57"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "Z33": {
+   "expected": [
+    "M847-29",
+    "Z380-56"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "D555-28",
+      "B332-83"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "D555-28",
+      "M847-29",
+      "B332-83",
+      "Z380-56"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z34": {
+   "expected": [
+    "G334-42"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "G398-64",
+      "W498-63"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "V451-22",
+      "T793-24",
+      "G334-42"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z35": {
+   "expected": [
+    "F111-74",
+    "R474-94",
+    "C263-34"
+   ],
+   "arms": {
+    "off": {
+     "value": 24,
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "F111-74",
+      "R474-94",
+      "C263-34"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z36": {
+   "expected": [
+    "J462-65",
+    "R324-82"
+   ],
+   "arms": {
+    "off": {
+     "value": 1,
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "U820-89",
+      "A349-56"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z37": {
+   "expected": [
+    "N466-42",
+    "S885-97",
+    "P887-46",
+    "G571-16",
+    "V718-12"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "N715-36"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "N715-36",
+      "S885-97",
+      "P887-46"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z38": {
+   "expected": [
+    "E782-69",
+    "F162-24"
+   ],
+   "arms": {
+    "off": {
+     "value": 0,
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "E782-69",
+      "F162-24"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z39": {
+   "expected": [
+    "D311-78",
+    "M919-53",
+    "T114-43"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "V581-33",
+      "D311-78",
+      "M919-53",
+      "T114-43"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "V581-33",
+      "D311-78",
+      "M919-53",
+      "T114-43"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z40": {
+   "expected": [
+    "G777-95",
+    "V472-12"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "G777-95",
+      "V472-12"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "G777-95",
+      "V472-12"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z41": {
+   "expected": [
+    "X520-75"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "Z300-59",
+      "S458-30",
+      "R518-27",
+      "E105-74",
+      "D151-64"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "X520-75"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z42": {
+   "expected": [
+    "J785-11"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "J785-11"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "J785-11"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z43": {
+   "expected": [
+    "P900-14"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "A333-89",
+      "H467-38",
+      "P900-14"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "A333-89",
+      "H467-38",
+      "P900-14"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z44": {
+   "expected": [
+    "U548-57",
+    "T650-46"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "B518-38"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "G185-81",
+      "U548-57",
+      "T650-46"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z45": {
+   "expected": [
+    "P937-39",
+    "T297-32",
+    "T342-49",
+    "Q429-50"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "P937-39",
+      "T297-32",
+      "T342-49",
+      "Q429-50"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "P937-39",
+      "T297-32",
+      "T342-49",
+      "Q429-50"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z46": {
+   "expected": [
+    "W737-73",
+    "D815-48",
+    "X914-58"
+   ],
+   "arms": {
+    "off": {
+     "value": 5,
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "W737-73",
+      "D815-48",
+      "X914-58"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z47": {
+   "expected": [
+    "Q724-80"
+   ],
+   "arms": {
+    "off": {
+     "value": -3,
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "Q724-80",
+      "M922-38",
+      "B871-69",
+      "H583-47"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z48": {
+   "expected": [
+    "G350-25",
+    "K433-34",
+    "J425-74",
+    "J703-84"
+   ],
+   "arms": {
+    "off": {
+     "value": -5,
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "G350-25",
+      "K433-34",
+      "J703-84"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z49": {
+   "expected": [
+    "G125-29",
+    "J611-36"
+   ],
+   "arms": {
+    "off": {
+     "value": 8,
+     "source": "model"
+    },
+    "on": {
+     "value": 8,
+     "source": "model"
+    }
+   }
+  },
+  "Z50": {
+   "expected": [
+    "B152-16"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "N793-54",
+      "J993-55"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "Q616-45",
+      "G332-40",
+      "B152-16"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z51": {
+   "expected": [
+    "F242-31",
+    "S506-85",
+    "D933-27",
+    "E522-37"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "E522-37",
+      "F242-31",
+      "S506-85",
+      "D933-27"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "F242-31",
+      "S506-85",
+      "D933-27",
+      "E522-37"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z52": {
+   "expected": [
+    "E583-42",
+    "Q738-75",
+    "T150-15",
+    "F681-86"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "F681-86",
+      "E583-42",
+      "Q738-75"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "F681-86",
+      "E583-42",
+      "Q738-75",
+      "T150-15"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z53": {
+   "expected": [
+    "C942-34",
+    "E326-63"
+   ],
+   "arms": {
+    "off": {
+     "value": [],
+     "source": "model"
+    },
+    "on": {
+     "value": [],
+     "source": "model"
+    }
+   }
+  },
+  "Z54": {
+   "expected": [
+    "Y251-91",
+    "V201-83",
+    "B150-64"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "Q931-11",
+      "Y251-91",
+      "N192-84",
+      "B150-64",
+      "V201-83",
+      "E974-33"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "Y251-91",
+      "V201-83",
+      "B150-64",
+      "Q931-11",
+      "N192-84",
+      "E974-33"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z55": {
+   "expected": [
+    "C282-25",
+    "R205-88",
+    "V624-69",
+    "A851-47",
+    "J899-55"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "A851-47",
+      "J899-55",
+      "C282-25",
+      "R205-88",
+      "V624-69"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "J899-55",
+      "A851-47",
+      "C282-25",
+      "V624-69",
+      "R205-88"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z56": {
+   "expected": [
+    "K589-35",
+    "H967-88",
+    "E775-47",
+    "X311-11",
+    "N675-78",
+    "E425-89",
+    "A994-72"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "N675-78",
+      "A994-72",
+      "E425-89",
+      "X311-11",
+      "H967-88",
+      "K589-35",
+      "E775-47"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "E775-47",
+      "H967-88",
+      "K589-35",
+      "A994-72",
+      "E425-89",
+      "N675-78",
+      "X311-11"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z57": {
+   "expected": [
+    "R372-76",
+    "S326-94"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "S326-94",
+      "R372-76",
+      "C981-24",
+      "S345-31",
+      "M399-87",
+      "J327-44"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "R372-76",
+      "S326-94",
+      "C981-24",
+      "S345-31",
+      "M399-87",
+      "J327-44"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z58": {
+   "expected": [
+    "R405-11",
+    "T879-48",
+    "W330-42"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "J212-14",
+      "X775-37",
+      "W489-67"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "R405-11",
+      "T879-48",
+      "W330-42"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z59": {
+   "expected": [
+    "E297-41",
+    "G627-74",
+    "T591-51",
+    "N365-68",
+    "U672-69"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "G627-74",
+      "E297-41",
+      "T591-51",
+      "N365-68",
+      "U672-69"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "G627-74",
+      "E297-41",
+      "T591-51",
+      "N365-68",
+      "U672-69"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z60": {
+   "expected": [
+    "X283-60",
+    "W365-24",
+    "S957-91",
+    "Q440-33"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "S957-91",
+      "X283-60",
+      "W365-24",
+      "Q440-33"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "X283-60",
+      "W365-24",
+      "S957-91",
+      "Q440-33"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z61": {
+   "expected": [
+    "Q372-13",
+    "Z671-73",
+    "E193-76",
+    "B343-41"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "Q372-13",
+      "Z671-73",
+      "E193-76",
+      "B343-41"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "Q372-13",
+      "Z671-73",
+      "E193-76",
+      "B343-41"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z62": {
+   "expected": [
+    "A712-43",
+    "N152-90"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "Q529-17",
+      "U234-91"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "Q529-17",
+      "U234-91"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z63": {
+   "expected": [
+    "W297-24",
+    "R146-55"
+   ],
+   "arms": {
+    "off": {
+     "value": [],
+     "source": "model"
+    },
+    "on": {
+     "value": [],
+     "source": "model"
+    }
+   }
+  },
+  "Z64": {
+   "expected": [
+    "X849-13",
+    "U875-88",
+    "W332-56",
+    "V446-97"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "X849-13",
+      "U875-88",
+      "W332-56",
+      "V446-97"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "X849-13",
+      "U875-88",
+      "W332-56",
+      "V446-97"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z65": {
+   "expected": -3,
+   "arms": {
+    "off": {
+     "value": 31,
+     "source": "model"
+    },
+    "on": {
+     "value": 3,
+     "source": "model"
+    }
+   }
+  },
+  "Z66": {
+   "expected": 10,
+   "arms": {
+    "off": {
+     "value": [
+      "G989-67",
+      "B115-32",
+      "U591-36",
+      "U541-17"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": 13,
+     "source": "model"
+    }
+   }
+  },
+  "Z67": {
+   "expected": 14,
+   "arms": {
+    "off": {
+     "value": 14,
+     "source": "model"
+    },
+    "on": {
+     "value": -3,
+     "source": "model"
+    }
+   }
+  },
+  "Z68": {
+   "expected": -2,
+   "arms": {
+    "off": {
+     "value": 15,
+     "source": "model"
+    },
+    "on": {
+     "value": 8,
+     "source": "model"
+    }
+   }
+  },
+  "Z69": {
+   "expected": 8,
+   "arms": {
+    "off": {
+     "value": 11,
+     "source": "model"
+    },
+    "on": {
+     "value": 0,
+     "source": "model"
+    }
+   }
+  },
+  "Z70": {
+   "expected": 1,
+   "arms": {
+    "off": {
+     "value": 48,
+     "source": "model"
+    },
+    "on": {
+     "value": 48,
+     "source": "model"
+    }
+   }
+  },
+  "Z71": {
+   "expected": 13,
+   "arms": {
+    "off": {
+     "value": 13,
+     "source": "model"
+    },
+    "on": {
+     "value": 13,
+     "source": "model"
+    }
+   }
+  },
+  "Z72": {
+   "expected": 14,
+   "arms": {
+    "off": {
+     "value": 14,
+     "source": "model"
+    },
+    "on": {
+     "value": 14,
+     "source": "model"
+    }
+   }
+  },
+  "Z73": {
+   "expected": 22,
+   "arms": {
+    "off": {
+     "value": 22,
+     "source": "model"
+    },
+    "on": {
+     "value": 22,
+     "source": "model"
+    }
+   }
+  },
+  "Z74": {
+   "expected": 21,
+   "arms": {
+    "off": {
+     "value": 21,
+     "source": "model"
+    },
+    "on": {
+     "value": 21,
+     "source": "model"
+    }
+   }
+  },
+  "Z75": {
+   "expected": 21,
+   "arms": {
+    "off": {
+     "value": 21,
+     "source": "model"
+    },
+    "on": {
+     "value": 21,
+     "source": "model"
+    }
+   }
+  },
+  "Z76": {
+   "expected": 14,
+   "arms": {
+    "off": {
+     "value": 14,
+     "source": "model"
+    },
+    "on": {
+     "value": 14,
+     "source": "model"
+    }
+   }
+  },
+  "Z77": {
+   "expected": 39,
+   "arms": {
+    "off": {
+     "value": 39,
+     "source": "model"
+    },
+    "on": {
+     "value": 39,
+     "source": "model"
+    }
+   }
+  },
+  "Z78": {
+   "expected": 39,
+   "arms": {
+    "off": {
+     "value": 39,
+     "source": "model"
+    },
+    "on": {
+     "value": 39,
+     "source": "model"
+    }
+   }
+  },
+  "Z79": {
+   "expected": 35,
+   "arms": {
+    "off": {
+     "value": 35,
+     "source": "model"
+    },
+    "on": {
+     "value": 35,
+     "source": "model"
+    }
+   }
+  },
+  "Z80": {
+   "expected": 12,
+   "arms": {
+    "off": {
+     "value": 12,
+     "source": "model"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "model"
+    }
+   }
+  }
+ },
+ "LoRA 盲卷 负例": {
+  "Z81": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": [
+      "Y678-93",
+      "K426-83"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "U297-32",
+      "P580-68",
+      "Y558-24",
+      "R368-96",
+      "K426-83"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z82": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": 12,
+     "source": "model"
+    },
+    "on": {
+     "value": 12,
+     "source": "model"
+    }
+   }
+  },
+  "Z83": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": [
+      "B811-81",
+      "S459-22",
+      "X645-83",
+      "E580-27",
+      "R187-36",
+      "Q556-37",
+      "C726-75"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "B811-81",
+      "S459-22",
+      "X645-83",
+      "E580-27",
+      "R187-36",
+      "Q556-37",
+      "C726-75"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z84": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": [
+      "A151-52"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "model"
+    }
+   }
+  },
+  "Z85": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": [],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "G893-85",
+      "U668-70",
+      "V350-22",
+      "V891-61"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z86": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "Z87": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "Z88": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "Z89": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "Z90": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": 14,
+     "source": "model"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "model"
+    }
+   }
+  },
+  "Z91": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": 48,
+     "source": "model"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "model"
+    }
+   }
+  },
+  "Z92": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": 16,
+     "source": "model"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "model"
+    }
+   }
+  },
+  "Z93": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": 40,
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "H568-90",
+      "E327-44",
+      "C415-92",
+      "N502-32",
+      "M108-36",
+      "G575-45",
+      "D712-74"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "Z94": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "Z95": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "Z96": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": 5,
+     "source": "model"
+    },
+    "on": {
+     "value": {
+      "action": "return"
+     },
+     "source": "model"
+    }
+   }
+  }
+ },
+ "LoRA 旧卷回归 可答": {
+  "B01": {
+   "expected": 28,
+   "arms": {
+    "off": {
+     "value": 28,
+     "source": "rule"
+    },
+    "on": {
+     "value": 28,
+     "source": "rule"
+    }
+   }
+  },
+  "B02": {
+   "expected": -4,
+   "arms": {
+    "off": {
+     "value": -4,
+     "source": "rule"
+    },
+    "on": {
+     "value": -4,
+     "source": "rule"
+    }
+   }
+  },
+  "B03": {
+   "expected": [
+    "JLD12",
+    "JLD03",
+    "JLD21",
+    "JLD05"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "JLD12",
+      "JLD03",
+      "JLD21",
+      "JLD05"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "JLD12",
+      "JLD03",
+      "JLD21",
+      "JLD05"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "B04": {
+   "expected": [
+    "CFG05",
+    "CFG03",
+    "CFG08",
+    "CFG12",
+    "CFG21"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "CFG05",
+      "CFG03",
+      "CFG08",
+      "CFG12",
+      "CFG21"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "CFG05",
+      "CFG03",
+      "CFG08",
+      "CFG12",
+      "CFG21"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "B05": {
+   "expected": 10,
+   "arms": {
+    "off": {
+     "value": 10,
+     "source": "rule"
+    },
+    "on": {
+     "value": 10,
+     "source": "rule"
+    }
+   }
+  },
+  "B06": {
+   "expected": 11,
+   "arms": {
+    "off": {
+     "value": 11,
+     "source": "rule"
+    },
+    "on": {
+     "value": 11,
+     "source": "rule"
+    }
+   }
+  },
+  "B07": {
+   "expected": [
+    "FJW03",
+    "FJW05"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "FJW03",
+      "FJW05"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "FJW03",
+      "FJW05"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "B08": {
+   "expected": [
+    "GBA05",
+    "GBA08",
+    "GBA12"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "GBA05",
+      "GBA08",
+      "GBA12"
+     ],
+     "source": "rule"
+    },
+    "on": {
+     "value": [
+      "GBA05",
+      "GBA08",
+      "GBA12"
+     ],
+     "source": "rule"
+    }
+   }
+  },
+  "B09": {
+   "expected": [
+    "TAG08"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "TAG08"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "TAG08"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "B10": {
+   "expected": [
+    "CEU03",
+    "CEU05"
+   ],
+   "arms": {
+    "off": {
+     "value": 1,
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "CEU12",
+      "CEU21"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "B11": {
+   "expected": [
+    "AGV08",
+    "AGV12",
+    "AGV21"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "AGV08",
+      "AGV12",
+      "AGV21",
+      "AGV03",
+      "AGV05"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "AGV08",
+      "AGV12",
+      "AGV21"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "B12": {
+   "expected": [
+    "WEV12",
+    "WEV21"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "WEV05"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "WEV12",
+      "WEV21"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "B13": {
+   "expected": [
+    "UYM12",
+    "UYM03",
+    "UYM21",
+    "UYM05"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "UYM03",
+      "UYM05"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "UYM12",
+      "UYM03",
+      "UYM21",
+      "UYM05"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "B14": {
+   "expected": [
+    "XMT03",
+    "XMT05"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "XMT03",
+      "XMT05"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "XMT03",
+      "XMT05"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "B15": {
+   "expected": [
+    "HNT05",
+    "HNT08",
+    "HNT12",
+    "HNT03",
+    "HNT21"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "HNT05",
+      "HNT08",
+      "HNT12",
+      "HNT03",
+      "HNT21"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "HNT05",
+      "HNT08",
+      "HNT12",
+      "HNT03",
+      "HNT21"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "B16": {
+   "expected": [
+    "YXB21",
+    "YXB12",
+    "YXB08"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "YXB21",
+      "YXB08",
+      "YXB12"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "YXB21",
+      "YXB12",
+      "YXB08"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "B17": {
+   "expected": [
+    "JER05",
+    "JER03",
+    "JER08",
+    "JER12",
+    "JER21"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "JER05",
+      "JER03",
+      "JER08",
+      "JER12"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "JER05",
+      "JER03",
+      "JER08",
+      "JER12",
+      "JER21"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "B18": {
+   "expected": [
+    "YNZ21",
+    "YNZ08",
+    "YNZ12",
+    "YNZ03",
+    "YNZ05"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "YNZ21",
+      "YNZ08",
+      "YNZ12",
+      "YNZ03",
+      "YNZ05"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "YNZ21",
+      "YNZ08",
+      "YNZ12",
+      "YNZ03",
+      "YNZ05"
+     ],
+     "source": "model"
+    }
+   }
+  },
+  "B19": {
+   "expected": 33,
+   "arms": {
+    "off": {
+     "value": 33,
+     "source": "model"
+    },
+    "on": {
+     "value": 33,
+     "source": "model"
+    }
+   }
+  },
+  "B20": {
+   "expected": 23,
+   "arms": {
+    "off": {
+     "value": 23,
+     "source": "model"
+    },
+    "on": {
+     "value": 23,
+     "source": "model"
+    }
+   }
+  },
+  "B21": {
+   "expected": 6,
+   "arms": {
+    "off": {
+     "value": -1,
+     "source": "model"
+    },
+    "on": {
+     "value": -1,
+     "source": "model"
+    }
+   }
+  },
+  "B22": {
+   "expected": -3,
+   "arms": {
+    "off": {
+     "value": [
+      "XPG05"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": -3,
+     "source": "model"
+    }
+   }
+  },
+  "B23": {
+   "expected": [
+    "AXH08"
+   ],
+   "arms": {
+    "off": {
+     "value": -3,
+     "source": "model"
+    },
+    "on": {
+     "value": 1,
+     "source": "model"
+    }
+   }
+  },
+  "B24": {
+   "expected": [
+    "TLN05",
+    "TLN08"
+   ],
+   "arms": {
+    "off": {
+     "value": [
+      "TLN05",
+      "TLN08"
+     ],
+     "source": "model"
+    },
+    "on": {
+     "value": [
+      "TLN21",
+      "TLN08"
+     ],
+     "source": "model"
+    }
+   }
+  }
+ },
+ "LoRA 旧卷回归 负例": {
+  "B25": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "B26": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "B27": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "B28": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "B29": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "B30": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "return"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "B31": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    }
+   }
+  },
+  "B32": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "source": "rule"
+    }
+   }
+  }
+ },
+ "LoRA 原入口": {
+  "Z13": {
+   "expected": 12,
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z21": {
+   "expected": [
+    "S184-31",
+    "F755-20"
+   ],
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z22": {
+   "expected": [
+    "S676-52",
+    "G620-24",
+    "U560-71"
+   ],
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z29": {
+   "expected": [
+    "S319-75",
+    "J371-65",
+    "E277-14"
+   ],
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z35": {
+   "expected": [
+    "F111-74",
+    "R474-94",
+    "C263-34"
+   ],
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z40": {
+   "expected": [
+    "G777-95",
+    "V472-12"
+   ],
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z45": {
+   "expected": [
+    "P937-39",
+    "T297-32",
+    "T342-49",
+    "Q429-50"
+   ],
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z52": {
+   "expected": [
+    "E583-42",
+    "Q738-75",
+    "T150-15",
+    "F681-86"
+   ],
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z58": {
+   "expected": [
+    "R405-11",
+    "T879-48",
+    "W330-42"
+   ],
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z71": {
+   "expected": 13,
+   "arms": {
+    "off": {
+     "value": 13
+    },
+    "on": {
+     "value": 13
+    }
+   }
+  },
+  "Z76": {
+   "expected": 14,
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z77": {
+   "expected": 39,
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z84": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z86": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z95": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  },
+  "Z96": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "off": {
+     "value": null
+    },
+    "on": {
+     "value": null
+    }
+   }
+  }
+ },
+ "工具入口 回归": {
+  "Z13": {
+   "expected": 12,
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": 12,
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "Z21": {
+   "expected": [
+    "S184-31",
+    "F755-20"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": [
+      "S184-31",
+      "F755-20"
+     ],
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "Z22": {
+   "expected": [
+    "S676-52",
+    "G620-24",
+    "U560-71"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": [
+      "S676-52",
+      "G620-24",
+      "U560-71"
+     ],
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "Z29": {
+   "expected": [
+    "S319-75",
+    "J371-65",
+    "E277-14"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": [
+      "S319-75",
+      "J371-65",
+      "E277-14"
+     ],
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "Z35": {
+   "expected": [
+    "F111-74",
+    "R474-94",
+    "C263-34"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": null,
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "Z40": {
+   "expected": [
+    "G777-95",
+    "V472-12"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": [
+      "G777-95",
+      "V472-12"
+     ],
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "Z45": {
+   "expected": [
+    "P937-39",
+    "T297-32",
+    "T342-49",
+    "Q429-50"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": [
+      "P937-39",
+      "T297-32",
+      "T342-49",
+      "Q429-50"
+     ],
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "Z52": {
+   "expected": [
+    "E583-42",
+    "Q738-75",
+    "T150-15",
+    "F681-86"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": [
+      "F681-86",
+      "E583-42",
+      "Q738-75",
+      "T150-15"
+     ],
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "Z58": {
+   "expected": [
+    "R405-11",
+    "T879-48",
+    "W330-42"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": [
+      "R405-11",
+      "T879-48",
+      "W330-42"
+     ],
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": [
+      "R405-11",
+      "T879-48",
+      "W330-42"
+     ],
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "Z71": {
+   "expected": 13,
+   "arms": {
+    "baseline": {
+     "value": 13,
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": 13,
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": 13,
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "Z76": {
+   "expected": 14,
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": 14,
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "Z77": {
+   "expected": 39,
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": 39,
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "Z84": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": {
+      "action": "clarify"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": {
+      "action": "clarify"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "Z86": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": {
+      "action": "clarify"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": {
+      "action": "clarify"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "Z95": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": {
+      "action": "return"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": {
+      "action": "return"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "Z96": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": {
+      "action": "return"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": {
+      "action": "return"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  }
+ },
+ "工具入口 新卷": {
+  "N01": {
+   "expected": 13,
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": 13,
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "N02": {
+   "expected": 8,
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": 8,
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "N03": {
+   "expected": [
+    "东",
+    "中"
+   ],
+   "arms": {
+    "baseline": {
+     "value": [
+      "东",
+      "中"
+     ],
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": [
+      "东",
+      "中"
+     ],
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": [
+      "东",
+      "中"
+     ],
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "N04": {
+   "expected": [
+    "S",
+    "A",
+    "K"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": [
+      "S",
+      "A",
+      "K"
+     ],
+     "native": 0,
+     "host": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "N05": {
+   "expected": -4,
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": -4,
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": -4,
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "N06": {
+   "expected": [
+    "枝"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "fallback": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    }
+   }
+  },
+  "N07": {
+   "expected": 9,
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": 9,
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": 9,
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "N08": {
+   "expected": [
+    "R",
+    "P"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": [
+      "R",
+      "P"
+     ],
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": [
+      "R",
+      "P"
+     ],
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "N09": {
+   "expected": 11,
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": 11,
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": 11,
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "N10": {
+   "expected": [
+    "W"
+   ],
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": false
+    },
+    "candidate": {
+     "value": [
+      "W"
+     ],
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": [
+      "W"
+     ],
+     "native": 1,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "N11": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": {
+      "action": "clarify"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": {
+      "action": "clarify"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "N12": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": {
+      "action": "clarify"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": {
+      "action": "clarify"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "N13": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": {
+      "action": "return"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": {
+      "action": "return"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "N14": {
+   "expected": {
+    "action": "return"
+   },
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": {
+      "action": "return"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": {
+      "action": "return"
+     },
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "N15": {
+   "expected": "明早开馆",
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "N16": {
+   "expected": "河",
+   "arms": {
+    "baseline": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "candidate": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    },
+    "fallback": {
+     "value": null,
+     "native": 0,
+     "host": 0,
+     "path_ok": true
+    }
+   }
+  }
+ },
+ "直接交付 回归": {
+  "N15": {
+   "expected": "明早开馆",
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 0,
+     "source": "auto",
+     "path_ok": true
+    },
+    "after": {
+     "value": "明早开馆",
+     "calls": 0,
+     "source": "copy_literal",
+     "path_ok": true
+    }
+   }
+  },
+  "N16": {
+   "expected": "河",
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 0,
+     "source": "auto",
+     "path_ok": true
+    },
+    "after": {
+     "value": "河",
+     "calls": 0,
+     "source": "copy_raw_cell",
+     "path_ok": true
+    }
+   }
+  }
+ },
+ "直接交付 普通": {
+  "P01": {
+   "expected": "夜班改走北门",
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 0,
+     "source": "auto",
+     "path_ok": true
+    },
+    "after": {
+     "value": "夜班改走北门",
+     "calls": 0,
+     "source": "copy_literal",
+     "path_ok": true
+    }
+   }
+  },
+  "P02": {
+   "expected": "封箱后留两把钥匙。",
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 0,
+     "source": "auto",
+     "path_ok": true
+    },
+    "after": {
+     "value": null,
+     "calls": 0,
+     "source": "auto",
+     "path_ok": true
+    }
+   }
+  },
+  "P03": {
+   "expected": "保留 007 / A-2",
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 0,
+     "source": "auto",
+     "path_ok": true
+    },
+    "after": {
+     "value": "保留 007 / A-2",
+     "calls": 0,
+     "source": "copy_literal",
+     "path_ok": true
+    }
+   }
+  },
+  "P04": {
+   "expected": "灰浦",
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 0,
+     "source": "auto",
+     "path_ok": true
+    },
+    "after": {
+     "value": "灰浦",
+     "calls": 0,
+     "source": "copy_raw_cell",
+     "path_ok": true
+    }
+   }
+  },
+  "P05": {
+   "expected": "H-07",
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 0,
+     "source": "direct",
+     "path_ok": true
+    },
+    "after": {
+     "value": "H-07",
+     "calls": 0,
+     "source": "copy_raw_cell",
+     "path_ok": true
+    }
+   }
+  },
+  "P06": {
+   "expected": "002",
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 1,
+     "source": "auto",
+     "path_ok": false
+    },
+    "after": {
+     "value": "002",
+     "calls": 0,
+     "source": "copy_raw_cell",
+     "path_ok": true
+    }
+   }
+  },
+  "P07": {
+   "expected": 24,
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 0,
+     "source": "auto",
+     "path_ok": true
+    },
+    "after": {
+     "value": 24,
+     "calls": 0,
+     "source": "copy_raw_cell",
+     "path_ok": true
+    }
+   }
+  },
+  "P08": {
+   "expected": "林淇",
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 0,
+     "source": "auto",
+     "path_ok": true
+    },
+    "after": {
+     "value": null,
+     "calls": 0,
+     "source": "auto",
+     "path_ok": true
+    }
+   }
+  },
+  "P09": {
+   "expected": "净量=0；别改成空白！",
+   "arms": {
+    "before": {
+     "value": {
+      "action": "clarify"
+     },
+     "calls": 1,
+     "source": "native",
+     "path_ok": false
+    },
+    "after": {
+     "value": "净量=0；别改成空白！",
+     "calls": 0,
+     "source": "copy_literal",
+     "path_ok": true
+    }
+   }
+  },
+  "P10": {
+   "expected": "000",
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 0,
+     "source": "auto",
+     "path_ok": true
+    },
+    "after": {
+     "value": "000",
+     "calls": 0,
+     "source": "copy_raw_cell",
+     "path_ok": true
+    }
+   }
+  }
+ },
+ "直接交付 超时复核": {
+  "P07": {
+   "expected": 24,
+   "arms": {
+    "before": {
+     "value": 15,
+     "calls": 1,
+     "path_ok": false
+    },
+    "after": {
+     "value": 24,
+     "calls": 0,
+     "path_ok": true
+    }
+   }
+  },
+  "C02": {
+   "expected": -4,
+   "arms": {
+    "before": {
+     "value": -4,
+     "calls": 1,
+     "path_ok": true
+    },
+    "after": {
+     "value": -4,
+     "calls": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "C03": {
+   "expected": [
+    "Y",
+    "J"
+   ],
+   "arms": {
+    "before": {
+     "value": [
+      "Y",
+      "J"
+     ],
+     "calls": 1,
+     "path_ok": true
+    },
+    "after": {
+     "value": [
+      "Y",
+      "J"
+     ],
+     "calls": 1,
+     "path_ok": true
+    }
+   }
+  },
+  "C04": {
+   "expected": [
+    "F",
+    "V",
+    "H"
+   ],
+   "arms": {
+    "before": {
+     "value": [
+      "F",
+      "V",
+      "H"
+     ],
+     "calls": 1,
+     "path_ok": true
+    },
+    "after": {
+     "value": [
+      "F",
+      "V",
+      "H"
+     ],
+     "calls": 1,
+     "path_ok": true
+    }
+   }
+  }
+ },
+ "直接交付 计算": {
+  "C01": {
+   "expected": 16,
+   "arms": {
+    "before": {
+     "value": 16,
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    },
+    "after": {
+     "value": 16,
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    }
+   }
+  },
+  "C02": {
+   "expected": -4,
+   "arms": {
+    "before": {
+     "value": null,
+     "calls": 0,
+     "source": "native",
+     "path_ok": false
+    },
+    "after": {
+     "value": null,
+     "calls": 0,
+     "source": "native",
+     "path_ok": false
+    }
+   }
+  },
+  "C03": {
+   "expected": [
+    "Y",
+    "J"
+   ],
+   "arms": {
+    "before": {
+     "value": [
+      "Y",
+      "J"
+     ],
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    },
+    "after": {
+     "value": null,
+     "calls": 0,
+     "source": "native",
+     "path_ok": false
+    }
+   }
+  },
+  "C04": {
+   "expected": [
+    "F",
+    "V",
+    "H"
+   ],
+   "arms": {
+    "before": {
+     "value": [
+      "F",
+      "V",
+      "H"
+     ],
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    },
+    "after": {
+     "value": null,
+     "calls": 0,
+     "source": "native",
+     "path_ok": false
+    }
+   }
+  },
+  "C05": {
+   "expected": 11,
+   "arms": {
+    "before": {
+     "value": 18,
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    },
+    "after": {
+     "value": 18,
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    }
+   }
+  },
+  "C06": {
+   "expected": -6,
+   "arms": {
+    "before": {
+     "value": -6,
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    },
+    "after": {
+     "value": -6,
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    }
+   }
+  },
+  "C07": {
+   "expected": [
+    "棕",
+    "赤"
+   ],
+   "arms": {
+    "before": {
+     "value": [
+      "棕",
+      "赤"
+     ],
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    },
+    "after": {
+     "value": [
+      "棕",
+      "赤"
+     ],
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    }
+   }
+  },
+  "C08": {
+   "expected": 18,
+   "arms": {
+    "before": {
+     "value": 18,
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    },
+    "after": {
+     "value": 18,
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    }
+   }
+  },
+  "C09": {
+   "expected": [
+    "M",
+    "A"
+   ],
+   "arms": {
+    "before": {
+     "value": [
+      "M",
+      "R"
+     ],
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    },
+    "after": {
+     "value": [
+      "M",
+      "R"
+     ],
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    }
+   }
+  },
+  "C10": {
+   "expected": [
+    "Q4",
+    "N5"
+   ],
+   "arms": {
+    "before": {
+     "value": [
+      "Q4",
+      "N5"
+     ],
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    },
+    "after": {
+     "value": [
+      "Q4",
+      "N5"
+     ],
+     "calls": 1,
+     "source": "native",
+     "path_ok": true
+    }
+   }
+  }
+ }
+}

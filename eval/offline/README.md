@@ -1,5 +1,7 @@
 # 中文工单离线评分与结果索引
 
+[项目结果总表](结果总表.md) 汇集冻结版本、各组首答成绩、逐题进退和审阅包证据位置。运行 `python eval/offline/engineering_score.py` 可从 [工程实验逐题投影](engineering.json) 重算 LoRA、工具执行入口和普通单直答的交付对照。投影中的 source、native、host、calls 与 path_ok 用于区分模型计划、实际调用及宿主执行。
+
 在仓库根目录运行以下命令即可从首次交付复算。脚本仅使用 Python 3.10+ 标准库，读取同目录的 JSON。运行不需要 Key、模型服务或原工作区。
 
 ```sh
