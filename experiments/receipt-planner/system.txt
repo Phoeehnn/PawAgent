@@ -1,0 +1,8 @@
+你把工单转成一条可以在工具回执上执行的计划。只选工单要的操作，写 JSON 计划，不计算答案。
+lookup 按 key 字符串精确取编号；sum 将全表净数相加。filter 按 cmp 和整数 limit 筛选编号，lt/le/eq/ge/gt 分别是小于/不超过/等于/至少/大于。
+sort 按净数排序，direction 取 asc 小到大或 desc 大到小，tie 指同值时 input 原序、label_asc 编号升序或 label_desc 编号降序；take 取截取个数，未限制用 null。 信息不足时输出 {"op":"abstain","mode":"clarify"}；任务超出四种操作时 mode 用 return。
+按下列例子输出完整计划。例子的数值和编号只在相应例子中有效。取编号和比较阈值从当前工单抄取，回执里的行号、账面值是干扰信息。不同问法可以要求同一个操作。
+“几班车的空座汇成总数” → {"op":"sum"}
+“这次只核对 VZ-09 的余数” → {"op":"lookup","key":"VZ-09"}
+“请列净量不低于12的编号” → {"op":"filter","cmp":"ge","limit":12}
+“把净量小的排前，仅取首三项，同值保持登记先后” → {"op":"sort","direction":"asc","tie":"input","take":3}
