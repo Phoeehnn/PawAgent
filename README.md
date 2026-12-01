@@ -2,68 +2,58 @@
 
 # PawAgent
 
-**从工具执行、跨会话记忆与技能学习，到可复算的 Agent 评测和后训练**
+**面向长程任务的 Agent Harness 与可验证奖励后训练**
 
-[Agent Harness](#agent-harness)　·　[Memory 与 Skills](#memory-与-skills)　·　[自动评测与 Benchmark](#自动评测与-benchmark)　·　[RL 与后训练](#rl-与后训练)　·　[快速启动](#快速启动前端与后端)
+[Skills 自进化与记忆折叠](#memory-与-skills)　·　[自动评测与 Benchmark](#自动评测与-benchmark)　·　[强化学习与后训练](#rl-与后训练)　·　[运行架构](#agent-harness)　·　[快速启动](#快速启动前端与后端)
 
 </div>
 
----
+PawAgent 是一个能从反馈中学习、在中断后接着工作的本地 Python Agent。例如，日班交接时，16:59 还在窗口内，17:00 已经越界。用户纠正这样的边界后，系统可以把判断方法留作候选 Skill，再用不点名 Skill 的新工单检验它能否交付正确结果。
 
-PawAgent 是一个可在本地运行的 Python Agent。Web 工作台与 CLI 共用一套运行时；Agent 能调用工具、恢复会话、召回项目事实，并从后续反馈中形成可复用技能。实验侧把工单、工具回执和最终交付串成逐题记录，用于版本回归、错误定位，以及回执规划器的训练与验证。
-
-| Agent 系统 | 算法与实验 |
-| :--- | :--- |
-| **执行** · 双协议推理、权限检查、MCP、Plan Mode、子 Agent 与会话恢复 | **评测** · 冻结工单及验收标准，分别记录推荐、实际调用、规划和业务交付 |
-| **学习** · 跨会话 Memory、自主上下文折叠、从用户反馈维护 Skills | **后训练** · 小模型输出可执行计划，对照 SFT、RFT、DPO 与在线 GRPO |
+- **在线 Skills 自进化**　反馈窗口把用户的纠正接回原任务。抽取器提炼可复用的做法，维护器检索相似 Skill，决定新增、合并或丢弃候选。通过回放评测或人工审核后，候选可发布为 `SKILL.md`。[学习与发布流程](docs/runtime-hardening.md)
+- **长程 Memory 与自主记忆折叠**　跨对话召回项目事实与用户偏好。任务尚未结束时，Agent 可主动调用 `compact_context`，把已完成的工作、眼下的阻塞和试过的工具分开保存，折叠后继续执行。[会话记忆结构](agents/session_memory.py)
+- **自建中文工单 Benchmark 与自动评测**　题组覆盖跨会话记忆、长程交付、技能调用与回执规划。先冻结验收标准，再分别记录推荐、实际调用和最终交付。12 道跨会话留出题中，关闭 Memory 和 Skills 时通过 **4/12**，同时开启后通过 **10/12**。[题集、样例与评分入口](eval/offline/README.md)
+- **强化学习与后训练**　Qwen2.5-1.5B-Instruct 读工具回执、选计算计划，由执行器按答案给奖。从同一 SFT 权重出发比较 DPO、GRPO 与 RFT。选取同题采样有对有错的工单后，GRPO 两个种子在 100 步中各多出 **7 个非零梯度步**。96 题回归卷上，RFT 比等样本、等步数随机续训 **多答对 4 道，零退步**。[训练代码](experiments/receipt-planner/) · [逐题结果](experiments/receipt-planner/results/evidence/)
 
 ## Agent Harness
 
-一次工具调用从模型生成的参数开始。Harness 解析调用、检查权限、调度工具，把成功回执或错误送回当前会话，模型据此决定下一步。OpenAI 与 Anthropic 协议、内置工具与 MCP 服务共用执行路径；长任务可以进入计划模式、委派子任务并保存会话状态。[执行循环](agents/agent.py) · [工具运行时](agents/tool_runtime.py) · [子 Agent](agents/subagent.py) · [架构设计](wiki/架构设计.md)
+Web 工作台与 CLI 共用一个执行循环。模型可以直接交付，也可以发出工具调用。Harness 解析参数、检查权限、执行工具，把成功回执或错误写回会话，再由模型选择下一步。运行时支持 OpenAI / Anthropic 双协议、MCP、Plan Mode、子 Agent 和会话恢复。[执行循环](agents/agent.py) · [工具运行时](agents/tool_runtime.py) · [子 Agent](agents/subagent.py)
 
-```mermaid
-flowchart LR
-    A["Web / CLI"] --> B["Agent 会话"]
-    B --> C["模型推理"]
-    C --> D["权限检查与工具执行"]
-    D --> E["工具回执"]
-    E --> B
-    M["项目记忆与技能"] --> B
-    B --> F["最终交付"]
-    F -.用户反馈.-> S["候选技能维护"]
-    S --> M
-    E -.实验轨迹.-> V["逐题评测"]
-    F -.验收.-> V
-```
+<p align="center">
+  <picture>
+    <source media="(max-width: 680px)" srcset="wiki/assets/architecture/agent-harness-narrow.svg">
+    <img src="wiki/assets/architecture/agent-harness.svg" alt="项目记忆与 Skills 供 Agent 会话召回。会话可以直接交付，也可以调用经权限检查的工具并接收回执。用户反馈进入候选 Skill，审核发布后可再次召回。工具轨迹和最终交付共同进入逐题评测。">
+  </picture>
+</p>
 
 ## Memory 与 Skills
 
-**Memory 保存事实与工作状态。** 项目事实、用户偏好可跨对话召回。长任务中，Agent 可通过 `compact_context` 折叠上下文，用 `episode_memory`、`working_memory`、`tool_memory` 分别保留阶段进展、当前待办和工具经验，支撑后续恢复与策略调整。[跨会话记忆](agents/memory.py) · [会话记忆](agents/session_memory.py)
+**一次折叠留下三份状态。** `episode_memory` 记录发生过什么、任务做到哪里，`working_memory` 记录当前目标、阻塞与下一步，`tool_memory` 保留有效参数、常见报错和工具经验。模型可以在反复尝试同一工具时主动折叠，运行时也能在上下文达到阈值时触发。另起对话后，项目级 Memory 可按新任务召回相关事实。[折叠实现](agents/agent.py) · [跨会话记忆](agents/memory.py)
 
-**Skills 把反馈转成下次可执行的流程。** 在任务完成后的反馈窗口中捕捉修订信号，经抽取、相似检索和维护决策，新增、合并或丢弃候选，形成可检索的 `SKILL.md`。候选版本可基于来源轨迹回放，对照原版本试跑并记录评测结果。[在线学习](agents/online_skill_evolution.py) · [候选评测](agents/online_skill_eval.py) · [设计说明](wiki/Skills自进化逻辑与实现思路.md)
+**一次技能修订可以回到原任务复验。** 来源记录把候选连回用户反馈和目标轮次。当前版、候选版与已登记的优胜版在同一批回放任务上重新作答，结合规则验收与可配置的 LLM judge 比较交付，保留版本快照。发布后，Skill 可在当前会话展开（inline），也可交给子 Agent 执行（fork）。[在线学习](agents/online_skill_evolution.py) · [候选评测](agents/online_skill_eval.py) · [Skills 执行](agents/skills.py)
 
 ## 自动评测与 Benchmark
 
-项目自建中文工单基准覆盖跨会话记忆、技能召回、长程任务与工具交付。冻结题面和验收标准后，在相同工单上比较版本，保存首答、工具回执和逐题进退。已有记录可以直接用 Python 标准库重新评分。[评测方法与逐题索引](eval/offline/README.md)
+每项对照保留同题的首次交付。库存题检查行、数量及顺序，长程题同时验收文件、交接与恢复轨迹，规划器题把计划交给固定执行器。公开数据提供脱敏的逐题记录，评分脚本能重算分母、通过数和进退题号。长程题中需语义判断的字段沿用隐藏策略名后的复核裁决。[工单样例](eval/offline/example-tickets.json) · [结果总表](eval/offline/结果总表.md) · [96 道规划器题](experiments/receipt-planner/panel.json)
 
 | 任务 | 配对结果 |
 | :--- | :--- |
-| 跨会话资源消融 · 12 题 | Memory 与 Skills 均关 **4/12**，单开任一层 **7/12**，同时开启 **10/12** |
-| 长程交付 · 16 题 | 3,200 字节上限下，保留最近历史、普通摘要、三层组合分别整题通过 **0、2、6** 道 |
-| 工具调用 · 32 题 | 固定修订版库存 Skill，开放逐行算术工具后整单正确 **17 → 29** |
-| 完整入口 · 32 道独立新工单 | 固定 RFT 权重，修复表头绑定和终答交付，必要时用本地模型再次生成终答；六种公式写法下整单通过 **1 → 14**，格式合格 **32/32** |
+| 窗口规则 · 4 道自然语言工单 | 工单均未点名 Skill。旧版 **0/4**，修订 Skill 并配套窗口计算脚本后 **4/4**。覆盖常规交接、临时覆盖、跨午夜及时区换算 |
+| 长程交付 · 16 题 | 固定折叠时点和 3,200 字节上限，最近历史、普通摘要、三层折叠加原文保留与校验分别整题通过 **0/16、2/16、6/16**。三层组合比普通摘要多通过 4 题，零退步 |
+| 库存与普通工单 · 32 题 | 同一版修订库存 Skill 仅提供文字说明时通过 **17/32**，允许调用逐行算术工具后通过 **29/32** |
+| 完整 Agent 入口 · 32 道新工单 | 固定 RFT 权重，修复表头绑定和终答格式。六种公式写法下整单通过 **1/32 → 14/32**，候选版格式合格 **32/32**。其中 16 题额外调用本地模型生成终答 |
 
 ## RL 与后训练
 
-回执规划器把“读懂工单”和“执行计算”分开。Qwen2.5-1.5B 生成结构化计划，宿主执行求和、筛选、取值或排序；评分同时检查交付值和应澄清、退回的决策。[训练代码与适配器](experiments/receipt-planner/) · [配对数据与训练曲线](experiments/receipt-planner/results/evidence/)
+给定一张工具返回的表，回执规划器要选对求和、筛选、取值或排序，也要判断何时应澄清或退回。实验用 LoRA 做监督微调（SFT），再从同一父权重分别尝试按执行结果筛选训练题的 RFT、同题偏好对上的 DPO，以及用执行结果给在线采样打分的 GRPO。训练在 Kaggle T4 上完成，冻结卷在本机用 Q4 模型和同一执行器评分。[训练与适配器](experiments/receipt-planner/) · [奖励函数](experiments/receipt-planner/reward.py) · [配对数据与训练曲线](experiments/receipt-planner/results/evidence/)
 
 | 实验 | 设计与观察 |
 | :--- | :--- |
-| **等预算选题对照** | 同一 SFT 起点、各 219 题与 55 次更新。随机续训与执行结果选题的 RFT 在冻结回归卷分别通过 **62/96、66/96**，新增 4 题、零退步 |
+| **等步数 RFT 对照** | 同一 SFT 起点，各取 219 题、更新 55 步。原 SFT、随机续训、按执行结果选题的 RFT 在同一回归卷分别通过 **61/96、62/96、66/96**（单种子） |
 | **偏好数据与 GRPO** | 256 个提示采样 2,048 条计划，形成 129 对同题偏好用于 DPO。将 GRPO 提示池收窄到有对有错的题后，两种子的非零梯度步数分别从 **35 到 42**、**34 到 41**，每组均训练 100 步 |
 | **可验证奖励审计** | 对 696 个计划变异做压力测试，更换回执揭示了原回执上碰巧算对的 **20/20** 个错误计划；另测 90 个等价条件，全部通过 |
 
-从仓库根目录重放 Agent 基准和后训练实验：
+在仓库根目录运行以下两条命令，即可用 Python 标准库从已公开的首答记录复算 Agent 基准与后训练对照。
 
 ```bash
 python eval/offline/score.py
@@ -274,7 +264,7 @@ python -m agents.main --help
 
 ## 项目架构
 
-![PawAgent 总体架构](wiki/assets/architecture/01-overall-architecture.svg)
+完整模块图、调用时序与存储布局见[架构设计](wiki/架构设计.md)。
 
 核心运行链路：
 

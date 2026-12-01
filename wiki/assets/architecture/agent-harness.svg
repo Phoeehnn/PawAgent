@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="282" viewBox="0 0 864 282" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">PawAgent 的执行、学习与验收</title>
+  <desc id="desc">会话召回记忆与技能，直接交付或调用工具后接收回执。用户反馈形成候选技能，审核发布后可在下一次召回。调用轨迹和交付物同时用于逐题评测。</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M1 1 8 5 1 9" fill="none" stroke="#46726e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .edge { fill: none; stroke: #46726e; stroke-width: 1.8; marker-end: url(#arrow); }
+      .label { fill: #3d5956; font-size: 15px; font-weight: 500; }
+      .heading { font-size: 23px; font-weight: 700; }
+      .detail { font-size: 16px; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="862" height="280" rx="18" fill="#f8faf9" stroke="#d4e0db"/>
+
+  <!-- Top row: retrieve, call, receive. -->
+  <path class="edge" d="M224 65H313"/>
+  <path class="edge" d="M545 55H631"/>
+  <path class="edge" d="M638 79H551"/>
+  <g class="label" text-anchor="middle">
+    <text x="269" y="55">召回</text>
+    <text x="591" y="45">调用</text>
+    <text x="591" y="99">回执</text>
+  </g>
+
+  <!-- Published skills feed the next session; traces and delivery feed evaluation. -->
+  <path class="edge" d="M123 177V110"/>
+  <path class="edge" d="M432 105V172"/>
+  <path class="edge" d="M739 105V172"/>
+  <path class="edge" d="M319 217H230"/>
+  <path class="edge" d="M545 217H631"/>
+  <g class="label">
+    <text x="134" y="146">审核发布</text>
+    <text x="443" y="146">生成终答</text>
+    <text x="750" y="146">调用轨迹</text>
+    <text x="274" y="207" text-anchor="middle">用户反馈</text>
+    <text x="590" y="207" text-anchor="middle">交付物</text>
+  </g>
+
+  <g text-anchor="middle">
+    <rect x="25" y="28" width="196" height="74" rx="12" fill="#e9f4ee" stroke="#adcfbd"/>
+    <text class="heading" x="123" y="60" fill="#164d39">记忆与 Skills</text>
+    <text class="detail" x="123" y="86" fill="#345844">项目事实 · 可复用流程</text>
+
+    <rect x="322" y="28" width="220" height="74" rx="12" fill="#194c47"/>
+    <text class="heading" x="432" y="60" fill="#ffffff">Agent 会话</text>
+    <text class="detail" x="432" y="86" fill="#e0f3ec">Web / CLI · 模型推理</text>
+
+    <rect x="641" y="28" width="197" height="74" rx="12" fill="#ffffff" stroke="#b9c9c5"/>
+    <text class="heading" x="739" y="60" fill="#213f41">权限与工具</text>
+    <text class="detail" x="739" y="86" fill="#40595b">内置工具 · MCP</text>
+
+    <rect x="25" y="180" width="196" height="74" rx="12" fill="#e9f4ee" stroke="#adcfbd"/>
+    <text class="heading" x="123" y="212" fill="#164d39">候选 Skill</text>
+    <text class="detail" x="123" y="238" fill="#345844">规则抽取 · 版本试跑</text>
+
+    <rect x="322" y="180" width="220" height="74" rx="12" fill="#ffffff" stroke="#b9c9c5"/>
+    <text class="heading" x="432" y="212" fill="#213f41">最终交付</text>
+    <text class="detail" x="432" y="238" fill="#40595b">回复 · 文件</text>
+
+    <rect x="641" y="180" width="197" height="74" rx="12" fill="#eaf1fa" stroke="#b9cbe0"/>
+    <text class="heading" x="739" y="212" fill="#25496d">自动评测</text>
+    <text class="detail" x="739" y="238" fill="#415d79">首答记录 · 业务验收</text>
+  </g>
+</svg>
