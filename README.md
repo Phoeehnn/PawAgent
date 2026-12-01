@@ -13,7 +13,7 @@ PawAgent 是一个能从反馈中学习、在中断后接着工作的本地 Pyth
 - **在线 Skills 自进化**　反馈窗口把用户的纠正接回原任务。抽取器提炼可复用的做法，维护器检索相似 Skill，决定新增、合并或丢弃候选。通过回放评测或人工审核后，候选可发布为 `SKILL.md`。[学习与发布流程](docs/runtime-hardening.md)
 - **长程 Memory 与自主记忆折叠**　跨对话召回项目事实与用户偏好。任务尚未结束时，Agent 可主动调用 `compact_context`，把已完成的工作、眼下的阻塞和试过的工具分开保存，折叠后继续执行。[会话记忆结构](agents/session_memory.py)
 - **自建中文工单 Benchmark 与自动评测**　题组覆盖跨会话记忆、长程交付、技能调用与回执规划。先冻结验收标准，再分别记录推荐、实际调用和最终交付。12 道跨会话留出题中，关闭 Memory 和 Skills 时通过 **4/12**，同时开启后通过 **10/12**。[题集、样例与评分入口](eval/offline/README.md)
-- **强化学习与后训练**　Qwen2.5-1.5B-Instruct 读工具回执、选计算计划，由执行器按答案给奖。从同一 SFT 权重出发比较 DPO、GRPO 与 RFT。选取同题采样有对有错的工单后，GRPO 两个种子在 100 步中各多出 **7 个非零梯度步**。96 题回归卷上，RFT 比等样本、等步数随机续训 **多答对 4 道，零退步**。[训练代码](experiments/receipt-planner/) · [逐题结果](experiments/receipt-planner/results/evidence/)
+- **强化学习与后训练**　Qwen2.5-1.5B-Instruct 读工具回执、选计算计划，由执行器按交付给奖。为识别“计划错了却碰巧答对”，训练时再用变值回执验算。32 张未见外部表的压力测试中，543 个已知错误计划的漏检从 **54 个降到 0 个**，7 个等价条件均获保留。[训练代码](experiments/receipt-planner/) · [可执行的奖励审计](experiments/receipt-planner/results/validation/)
 
 ## Agent Harness
 
@@ -49,15 +49,18 @@ Web 工作台与 CLI 共用一个执行循环。模型可以直接交付，也�
 
 | 实验 | 设计与观察 |
 | :--- | :--- |
-| **等步数 RFT 对照** | 同一 SFT 起点，各取 219 题、更新 55 步。原 SFT、随机续训、按执行结果选题的 RFT 在同一回归卷分别通过 **61/96、62/96、66/96**（单种子） |
+| **等步数 RFT 对照** | 同一 SFT 起点，每臂 219 题、55 次更新。相对随机续训，两个种子在同一 96 题回归卷分别由 **62 提至 66、62 提至 63**。每次比较都保留了逐题计划和交付 |
 | **偏好数据与 GRPO** | 256 个提示采样 2,048 条计划，形成 129 对同题偏好用于 DPO。将 GRPO 提示池收窄到有对有错的题后，两种子的非零梯度步数分别从 **35 到 42**、**34 到 41**，每组均训练 100 步 |
 | **可验证奖励审计** | 对 696 个计划变异做压力测试，更换回执揭示了原回执上碰巧算对的 **20/20** 个错误计划；另测 90 个等价条件，全部通过 |
 
-在仓库根目录运行以下两条命令，即可用 Python 标准库从已公开的首答记录复算 Agent 基准与后训练对照。
+完整 Agent 的评测沿一张工单分别记录工具是否实际调用、规划模型是否收到回执、执行器选中了哪些行、用户收到的交付是否通过。用同一批独立工单比较两份权重时，可以同时核对整单结果、两臂共同到达规划器的题目，以及终答额外消耗的 token。[可复算的配对实验](experiments/receipt-planner/results/validation/)
+
+在仓库根目录运行以下命令，即可用 Python 标准库从已公开的首答记录复算 Agent 基准与后训练对照。
 
 ```bash
 python eval/offline/score.py
 python experiments/receipt-planner/results/evidence/replay.py
+python experiments/receipt-planner/results/validation/replay.py
 ```
 
 ## 快速启动：前端与后端
