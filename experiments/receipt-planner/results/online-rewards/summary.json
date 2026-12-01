@@ -1,0 +1,23 @@
+{
+  "original": {
+    "records": 400,
+    "tickets": 100,
+    "transitions": {
+      "0->0": 112,
+      "1->1": 288
+    },
+    "changed_steps": 0,
+    "nonzero_grad": 35
+  },
+  "counterfactual": {
+    "records": 400,
+    "tickets": 100,
+    "transitions": {
+      "0->0": 112,
+      "1->1": 288
+    },
+    "changed_steps": 0,
+    "nonzero_grad": 35
+  },
+  "identical_ticket_and_text_across_arms": 400
+}

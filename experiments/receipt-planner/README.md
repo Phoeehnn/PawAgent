@@ -1,6 +1,8 @@
 # 中文工单回执计划器
 
-最新的 [SFT、DPO、GRPO 两卷对照与奖励审计](results/day/README.md)包含 2,048 条训练采样、129 个偏好对和改变 GRPO 提示池的单因素实验。[复现步骤](dpo-reproduction.md)
+[逐生成双奖励复跑](results/online-rewards/)公开两臂的原始生成、实际训练奖励和逐步复算脚本。[跨种子与外部表复验](results/validation/)收录等步数 RFT 对照和独立错误计划审计。
+
+[SFT、DPO、GRPO 两卷对照与奖励审计](results/day/README.md)包含 2,048 条训练采样、129 个偏好对和改变 GRPO 提示池的单因素实验。[复现步骤](dpo-reproduction.md)
 
 给定中文请求和一张工具回执，计划器生成求和、取值、筛选、排序、澄清或交还计划。宿主执行 JSON 计划，按交付值精确判分。本实验固定上游回执，测量计划器组件。完整 Agent 另外受到路由、工具调用和超时影响。
 
