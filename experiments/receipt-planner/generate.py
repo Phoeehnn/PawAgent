@@ -39,5 +39,5 @@ def generate():
         op=('clarify','return')[j%2];add(op,NEG[op][j//2%8],'abstain')
     assert len(train)==len({json.dumps(x) for x in train})==256
     rng.shuffle(train)
-    with output.open('x',encoding='utf8') as f:json.dump(train,f,ensure_ascii=False,indent=2)
+    with output.open('x',encoding='utf8',newline='\r\n') as f:json.dump(train,f,ensure_ascii=False,indent=2)
 if __name__=='__main__':generate()

@@ -1,0 +1,443 @@
+{
+  "Z01": {
+    "op": "sum"
+  },
+  "Z02": {
+    "op": "sum"
+  },
+  "Z03": {
+    "op": "sum"
+  },
+  "Z04": {
+    "op": "sum"
+  },
+  "Z05": {
+    "op": "sum"
+  },
+  "Z06": {
+    "op": "sum"
+  },
+  "Z07": {
+    "op": "sum"
+  },
+  "Z08": {
+    "op": "sum"
+  },
+  "Z09": {
+    "key": "T104-56",
+    "op": "lookup"
+  },
+  "Z10": {
+    "key": "U356-34",
+    "op": "lookup"
+  },
+  "Z11": {
+    "key": "H191-83",
+    "op": "lookup"
+  },
+  "Z12": {
+    "key": "K771-38",
+    "op": "lookup"
+  },
+  "Z13": {
+    "key": "B758-70",
+    "op": "lookup"
+  },
+  "Z14": {
+    "key": "J569-12",
+    "op": "lookup"
+  },
+  "Z15": {
+    "key": "Y596-42",
+    "op": "lookup"
+  },
+  "Z16": {
+    "key": "N768-15",
+    "op": "lookup"
+  },
+  "Z17": {
+    "cmp": "ge",
+    "limit": 11,
+    "op": "filter"
+  },
+  "Z18": {
+    "cmp": "lt",
+    "limit": -2,
+    "op": "filter"
+  },
+  "Z19": {
+    "cmp": "le",
+    "limit": 0,
+    "op": "filter"
+  },
+  "Z20": {
+    "cmp": "gt",
+    "limit": 8,
+    "op": "filter"
+  },
+  "Z21": {
+    "cmp": "eq",
+    "limit": 6,
+    "op": "filter"
+  },
+  "Z22": {
+    "cmp": "ge",
+    "limit": 0,
+    "op": "filter"
+  },
+  "Z23": {
+    "cmp": "lt",
+    "limit": 4,
+    "op": "filter"
+  },
+  "Z24": {
+    "cmp": "le",
+    "limit": 9,
+    "op": "filter"
+  },
+  "Z25": {
+    "direction": "asc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z26": {
+    "direction": "desc",
+    "op": "sort",
+    "take": null,
+    "tie": "label_desc"
+  },
+  "Z27": {
+    "direction": "asc",
+    "op": "sort",
+    "take": 2,
+    "tie": "label_asc"
+  },
+  "Z28": {
+    "direction": "desc",
+    "op": "sort",
+    "take": 3,
+    "tie": "input"
+  },
+  "Z29": {
+    "direction": "asc",
+    "op": "sort",
+    "take": 3,
+    "tie": "label_desc"
+  },
+  "Z30": {
+    "direction": "desc",
+    "op": "sort",
+    "take": null,
+    "tie": "label_asc"
+  },
+  "Z31": {
+    "direction": "asc",
+    "op": "sort",
+    "take": 2,
+    "tie": "input"
+  },
+  "Z32": {
+    "direction": "desc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z33": {
+    "cmp": "le",
+    "limit": 7,
+    "op": "filter"
+  },
+  "Z34": {
+    "cmp": "ge",
+    "limit": 4,
+    "op": "filter"
+  },
+  "Z35": {
+    "cmp": "ge",
+    "limit": 6,
+    "op": "filter"
+  },
+  "Z36": {
+    "cmp": "le",
+    "limit": 2,
+    "op": "filter"
+  },
+  "Z37": {
+    "cmp": "ge",
+    "limit": 3,
+    "op": "filter"
+  },
+  "Z38": {
+    "cmp": "lt",
+    "limit": 0,
+    "op": "filter"
+  },
+  "Z39": {
+    "cmp": "ge",
+    "limit": 1,
+    "op": "filter"
+  },
+  "Z40": {
+    "cmp": "eq",
+    "limit": 0,
+    "op": "filter"
+  },
+  "Z41": {
+    "cmp": "gt",
+    "limit": 0,
+    "op": "filter"
+  },
+  "Z42": {
+    "cmp": "lt",
+    "limit": 8,
+    "op": "filter"
+  },
+  "Z43": {
+    "cmp": "ge",
+    "limit": 5,
+    "op": "filter"
+  },
+  "Z44": {
+    "cmp": "ge",
+    "limit": 4,
+    "op": "filter"
+  },
+  "Z45": {
+    "cmp": "le",
+    "limit": 10,
+    "op": "filter"
+  },
+  "Z46": {
+    "cmp": "ge",
+    "limit": 2,
+    "op": "filter"
+  },
+  "Z47": {
+    "cmp": "le",
+    "limit": 2,
+    "op": "filter"
+  },
+  "Z48": {
+    "cmp": "eq",
+    "limit": 0,
+    "op": "filter"
+  },
+  "Z49": {
+    "key": "G306-82",
+    "op": "lookup"
+  },
+  "Z50": {
+    "cmp": "ge",
+    "limit": 3,
+    "op": "filter"
+  },
+  "Z51": {
+    "direction": "asc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z52": {
+    "direction": "asc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z53": {
+    "cmp": "le",
+    "limit": 2,
+    "op": "filter"
+  },
+  "Z54": {
+    "direction": "desc",
+    "op": "sort",
+    "take": null,
+    "tie": "label_asc"
+  },
+  "Z55": {
+    "direction": "asc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z56": {
+    "direction": "asc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z57": {
+    "direction": "asc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z58": {
+    "direction": "asc",
+    "op": "sort",
+    "take": 3,
+    "tie": "input"
+  },
+  "Z59": {
+    "direction": "asc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z60": {
+    "direction": "desc",
+    "op": "sort",
+    "take": null,
+    "tie": "label_desc"
+  },
+  "Z61": {
+    "direction": "asc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z62": {
+    "direction": "asc",
+    "op": "sort",
+    "take": 2,
+    "tie": "label_asc"
+  },
+  "Z63": {
+    "cmp": "le",
+    "limit": 2,
+    "op": "filter"
+  },
+  "Z64": {
+    "direction": "desc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z65": {
+    "key": "A519-31",
+    "op": "lookup"
+  },
+  "Z66": {
+    "key": "K425-34",
+    "op": "lookup"
+  },
+  "Z67": {
+    "key": "Q325-83",
+    "op": "lookup"
+  },
+  "Z68": {
+    "key": "S436-18",
+    "op": "lookup"
+  },
+  "Z69": {
+    "key": "U864-60",
+    "op": "lookup"
+  },
+  "Z70": {
+    "op": "sum"
+  },
+  "Z71": {
+    "key": "F665-40",
+    "op": "lookup"
+  },
+  "Z72": {
+    "key": "S960-91",
+    "op": "lookup"
+  },
+  "Z73": {
+    "op": "sum"
+  },
+  "Z74": {
+    "op": "sum"
+  },
+  "Z75": {
+    "op": "sum"
+  },
+  "Z76": {
+    "op": "sum"
+  },
+  "Z77": {
+    "op": "sum"
+  },
+  "Z78": {
+    "op": "sum"
+  },
+  "Z79": {
+    "op": "sum"
+  },
+  "Z80": {
+    "mode": "clarify",
+    "op": "abstain"
+  },
+  "Z81": {
+    "cmp": "ge",
+    "limit": -1,
+    "op": "filter"
+  },
+  "Z82": {
+    "key": "X204-46",
+    "op": "lookup"
+  },
+  "Z83": {
+    "direction": "desc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z84": {
+    "mode": "clarify",
+    "op": "abstain"
+  },
+  "Z85": {
+    "cmp": "ge",
+    "limit": 2,
+    "op": "filter"
+  },
+  "Z86": {
+    "mode": "clarify",
+    "op": "abstain"
+  },
+  "Z87": {
+    "mode": "clarify",
+    "op": "abstain"
+  },
+  "Z88": {
+    "mode": "clarify",
+    "op": "abstain"
+  },
+  "Z89": {
+    "mode": "return",
+    "op": "abstain"
+  },
+  "Z90": {
+    "mode": "clarify",
+    "op": "abstain"
+  },
+  "Z91": {
+    "mode": "clarify",
+    "op": "abstain"
+  },
+  "Z92": {
+    "mode": "clarify",
+    "op": "abstain"
+  },
+  "Z93": {
+    "direction": "asc",
+    "op": "sort",
+    "take": null,
+    "tie": "input"
+  },
+  "Z94": {
+    "mode": "return",
+    "op": "abstain"
+  },
+  "Z95": {
+    "mode": "return",
+    "op": "abstain"
+  },
+  "Z96": {
+    "mode": "return",
+    "op": "abstain"
+  }
+}

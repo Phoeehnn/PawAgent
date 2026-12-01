@@ -1,0 +1,44 @@
+{
+  "4309": {
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "torch": "2.11.0+cu130",
+    "peft": "0.17.1",
+    "transformers": "4.55.4",
+    "trainable": 1089536,
+    "updates": 64,
+    "gpu": "Tesla T4",
+    "tokenizer_sha": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "template_sha": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "delta": 0.8635540008544922,
+    "weights": "9136a5e6fdc9812aea6402c116e0fa90d9e731fee7277020137f3a655c2541c7",
+    "gguf": "7d3688e4e28d3fb8f9487ebe7a14a1afb60d35f024d197137ba78482cf88775b"
+  },
+  "4310": {
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "torch": "2.11.0+cu130",
+    "peft": "0.17.1",
+    "transformers": "4.55.4",
+    "trainable": 1089536,
+    "updates": 64,
+    "gpu": "Tesla T4",
+    "tokenizer_sha": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "template_sha": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "delta": 1.027324914932251,
+    "weights": "7c42beb358204ff7fdd443d3afa6474185542336fbc634062d3786e90143d3aa",
+    "gguf": "38f87252fa0c5a2ccf224e26388be77af5b6f0fc4dcdc41dfe93fa25986cd9c0"
+  },
+  "4311": {
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "torch": "2.11.0+cu130",
+    "peft": "0.17.1",
+    "transformers": "4.55.4",
+    "trainable": 1089536,
+    "updates": 64,
+    "gpu": "Tesla T4",
+    "tokenizer_sha": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "template_sha": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "delta": 0.7696366310119629,
+    "weights": "3e6e454455963230b7142445ddbff7f244d7b98f0113fe68a442ae369e6d16f0",
+    "gguf": "a756b5727e1518840a0f5477fef6a4d1dddc5940ef912c2efc0fbd6ded16163c"
+  }
+}

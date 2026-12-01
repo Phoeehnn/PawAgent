@@ -74,11 +74,14 @@ def main():
         return
     set_seed(4312)
     model.config.use_cache = False
+    model.train()
+    model.gradient_checkpointing_disable()
+    model.enable_input_require_grads()
     training = GRPOConfig(output_dir=str(args.out / "state"), max_steps=100, seed=4312, data_seed=4312,
                           learning_rate=2e-6, lr_scheduler_type="constant", per_device_train_batch_size=1,
                           gradient_accumulation_steps=4, num_generations=4, max_prompt_length=2048, max_completion_length=128,
                           temperature=0.8, top_p=0.95, top_k=0, beta=0.0, fp16=False, bf16=False, tf32=False,
-                          gradient_checkpointing=True, gradient_checkpointing_kwargs={"use_reentrant": False},
+                          gradient_checkpointing=False,
                           remove_unused_columns=False, report_to="none", logging_steps=1, save_strategy="no")
     trainer = GRPOTrainer(model=model, args=training, train_dataset=Dataset.from_list(rows), processing_class=tok, reward_funcs=business)
     trainable = {n: p for n, p in model.named_parameters() if p.requires_grad}

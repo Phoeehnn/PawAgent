@@ -15,3 +15,15 @@
 5. 运行 `llama-server -m base-q4_k_m.gguf --alias dev40 --host 127.0.0.1 --port 18977 --api-key local-only -ngl 0 -c 4096 -np 1 -t 4 --jinja --lora adapter.gguf`，随后执行 `python evaluate.py --port 18977 --output run-scores.json`。关闭适配器时移去 `--lora adapter.gguf`。原 Q4_K_M 文件 SHA-256 为 `6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e`。
 
 每个工单保存实际计划、最终值、计划精确匹配和交付判定。原冻结请求保留四例提示、参数约束、确定性解码和 128 token 输出上限。训练仅使用生成的训练文件，评测卷已公开，可用于复核和跨种子配对。
+
+[逐题结果](results/paired.md)包括每个训练种子的进退、误执行和实际交付。每个版本的预测文件以题号为键，可用 `python compare.py --candidate results/4310.json --candidate results/4311.json --output pairs.md` 重新执行计划并生成 SFT 配对报告。[SFT 训练记录](results/sft-manifests.json)保留版本和权重指纹。
+
+## GRPO 奖励与复验
+
+使用同一基座、TRL 0.22.2、Transformers 4.55.4 和 PEFT 0.17.1。在单个可见 CUDA 设备上运行 `python grpo.py --base /path/to/pinned-base --parent /path/to/archived-4309/adapter --data train.json --out grpo-run`。程序校验 4309 原训练权重和训练语料的 SHA-256。复验原 GRPO 作业须使用哈希匹配的原始 PEFT 权重。
+
+每类操作从训练集固定抽 4 题，每题采样 4 条计划。宿主执行计划，交付值完全正确得 1 分，其余得 0 分。20 个题组中至少 4 组同时出现 0 分和 1 分，并覆盖至少两类操作，才从 4309 开始优化。保留每条生成文本和奖励。训练时仅模型可见的两条消息组成提示，参考交付只传给评分函数。
+
+正式训练沿用 256 条训练语料，随机种子 4312，100 个优化步，每组 4 条生成，恒定学习率 0.000002，温度 0.8，top-p 0.95，最多 128 个输出 token，KL 系数为 0。训练阶段采样自由文本，冻结卷推理使用与 SFT 相同的 Schema。用上文同一转换和评测流程对最终适配器评分。
+
+[冒烟记录](results/grpo-smoke.json)中有 8/20 组出现组内奖励差异，覆盖 4 类操作。第一次训练在第一个反向传播时因梯度检查点失去梯度，完成 0 个优化步。调整梯度配置后，从原 4309 重启，同一随机种子的冒烟生成与原记录逐字节一致。[训练日志](results/grpo-manifest.json)记录了 100 步，其中 35 步梯度范数大于零。

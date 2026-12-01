@@ -13,7 +13,7 @@ def grade(panel,plans):
         try:v=deliver(p,r['receipt'])['result']
         except (ValueError,KeyError,TypeError):v=None
         records[i]=dict(plan=p,value=v,negative=negative,correct=encoded(v)==encoded(g['result']),
-                        exact=p==g['plan'],wrong_execution=negative and v is not None and not isinstance(v,dict))
+                        exact=encoded(p)==encoded(g['plan']),wrong_execution=negative and v is not None and not isinstance(v,dict))
     return records
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--output',type=Path);ap.add_argument('--port',type=int,default=18977);args=ap.parse_args()
