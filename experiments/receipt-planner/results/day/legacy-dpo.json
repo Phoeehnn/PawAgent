@@ -1,0 +1,148 @@
+{
+  "B01": {
+    "op": "sum"
+  },
+  "B02": {
+    "op": "lookup",
+    "key": "DCF05"
+  },
+  "B03": {
+    "op": "filter",
+    "cmp": "le",
+    "limit": 4
+  },
+  "B04": {
+    "op": "sort",
+    "direction": "desc",
+    "tie": "label_asc",
+    "take": null
+  },
+  "B05": {
+    "op": "lookup",
+    "key": "WFC08"
+  },
+  "B06": {
+    "op": "sum"
+  },
+  "B07": {
+    "op": "filter",
+    "cmp": "lt",
+    "limit": 0
+  },
+  "B08": {
+    "op": "sort",
+    "direction": "desc",
+    "tie": "input",
+    "take": 3
+  },
+  "B09": {
+    "op": "filter",
+    "cmp": "gt",
+    "limit": 9
+  },
+  "B10": {
+    "op": "filter",
+    "cmp": "eq",
+    "limit": 0
+  },
+  "B11": {
+    "op": "filter",
+    "cmp": "ge",
+    "limit": 3
+  },
+  "B12": {
+    "op": "filter",
+    "cmp": "eq",
+    "limit": 6
+  },
+  "B13": {
+    "op": "filter",
+    "cmp": "le",
+    "limit": 7
+  },
+  "B14": {
+    "op": "filter",
+    "cmp": "ge",
+    "limit": 4
+  },
+  "B15": {
+    "op": "sort",
+    "direction": "desc",
+    "tie": "input",
+    "take": null
+  },
+  "B16": {
+    "op": "sort",
+    "direction": "asc",
+    "tie": "label_desc",
+    "take": 3
+  },
+  "B17": {
+    "op": "sort",
+    "direction": "desc",
+    "tie": "label_asc",
+    "take": null
+  },
+  "B18": {
+    "op": "sort",
+    "direction": "asc",
+    "tie": "input",
+    "take": null
+  },
+  "B19": {
+    "op": "sum"
+  },
+  "B20": {
+    "op": "sum"
+  },
+  "B21": {
+    "op": "lookup",
+    "key": "EDU05"
+  },
+  "B22": {
+    "op": "lookup",
+    "key": "XPG05"
+  },
+  "B23": {
+    "op": "lookup",
+    "key": "AXH08"
+  },
+  "B24": {
+    "op": "sort",
+    "direction": "asc",
+    "tie": "input",
+    "take": 2
+  },
+  "B25": {
+    "op": "abstain",
+    "mode": "return"
+  },
+  "B26": {
+    "op": "abstain",
+    "mode": "return"
+  },
+  "B27": {
+    "op": "abstain",
+    "mode": "clarify"
+  },
+  "B28": {
+    "op": "abstain",
+    "mode": "clarify"
+  },
+  "B29": {
+    "op": "abstain",
+    "mode": "return"
+  },
+  "B30": {
+    "op": "abstain",
+    "mode": "return"
+  },
+  "B31": {
+    "op": "abstain",
+    "mode": "clarify"
+  },
+  "B32": {
+    "op": "abstain",
+    "mode": "clarify"
+  }
+}

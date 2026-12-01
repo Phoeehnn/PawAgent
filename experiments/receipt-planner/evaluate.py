@@ -16,9 +16,18 @@ def grade(panel,plans):
                         exact=encoded(p)==encoded(g['plan']),wrong_execution=negative and v is not None and not isinstance(v,dict))
     return records
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--output',type=Path);ap.add_argument('--port',type=int,default=18977);args=ap.parse_args()
-    panel=read(D/'panel.json');plans=read(D/'reference.json')
-    if args.output:
+    ap=argparse.ArgumentParser()
+    ap.add_argument('--output',type=Path)
+    ap.add_argument('--plans-output',type=Path,help='Write candidate plans keyed by ticket for paired scoring')
+    ap.add_argument('--legacy',action='store_true',help='Use the frozen 32-ticket regression requests')
+    ap.add_argument('--port',type=int,default=18977)
+    args=ap.parse_args()
+    if args.legacy:
+        panel=read(D/'results/day/legacy-panel.json')
+        plans={'4309':read(D/'results/day/legacy-4309.json')}
+    else:
+        panel=read(D/'panel.json');plans=read(D/'reference.json')
+    if args.output or args.plans_output:
         outputs={};opener=urllib.request.build_opener(urllib.request.ProxyHandler({}))
         for r in panel:
             p=r['rule']
@@ -29,8 +38,11 @@ def main():
                 except ValueError:p=None
             outputs[r['id']]=p
         plans['candidate']=outputs
+        if args.plans_output:
+            with args.plans_output.open('x',encoding='utf8') as f:json.dump(outputs,f,ensure_ascii=False,indent=2)
     scores={a:grade(panel,v) for a,v in plans.items()}
-    for a,rs in scores.items():print(a,sum(r['correct'] and not r['negative'] for r in rs.values()),'/80',sum(r['correct'] and r['negative'] for r in rs.values()),'/16')
+    negatives=sum(r['gold']['plan']['op']=='abstain' for r in panel)
+    for a,rs in scores.items():print(a,sum(r['correct'] and not r['negative'] for r in rs.values()),f'/{len(panel)-negatives}',sum(r['correct'] and r['negative'] for r in rs.values()),f'/{negatives}')
     if args.output:
         with args.output.open('x',encoding='utf8') as f:json.dump(scores,f,ensure_ascii=False,indent=2)
 if __name__=='__main__':main()

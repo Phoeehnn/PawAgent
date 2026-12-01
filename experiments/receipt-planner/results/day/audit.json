@@ -1,0 +1,326 @@
+{
+  "samples": 2048,
+  "tokens": 30081,
+  "counts": {
+    "exact": 1289,
+    "invalid_plan": 104,
+    "invalid_json": 5,
+    "wrong_value": 407,
+    "unnecessary_abstention": 131,
+    "wrong_mode": 45,
+    "wrong_execution": 67
+  },
+  "all_correct": 90,
+  "all_wrong": 37,
+  "mixed": 129,
+  "pairs": 129,
+  "families": {
+    "filter": 55,
+    "abstain": 24,
+    "sort": 36,
+    "lookup": 12,
+    "sum": 2
+  },
+  "negative_types": {
+    "wrong_value": 80,
+    "invalid_plan": 11,
+    "unnecessary_abstention": 22,
+    "wrong_mode": 5,
+    "wrong_execution": 11
+  },
+  "other_plan": 0,
+  "counterexamples": 0,
+  "audit": [],
+  "positive_sample": [
+    {
+      "ticket": 189,
+      "draw": 4,
+      "plan": {
+        "op": "filter",
+        "cmp": "lt",
+        "limit": -5
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "lt",
+        "limit": -5
+      }
+    },
+    {
+      "ticket": 104,
+      "draw": 4,
+      "plan": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_asc",
+        "take": null
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_asc",
+        "take": null
+      }
+    },
+    {
+      "ticket": 189,
+      "draw": 5,
+      "plan": {
+        "op": "filter",
+        "cmp": "lt",
+        "limit": -5
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "lt",
+        "limit": -5
+      }
+    },
+    {
+      "ticket": 14,
+      "draw": 0,
+      "plan": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 11
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 11
+      }
+    },
+    {
+      "ticket": 64,
+      "draw": 5,
+      "plan": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_desc",
+        "take": 3
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_desc",
+        "take": 3
+      }
+    },
+    {
+      "ticket": 18,
+      "draw": 3,
+      "plan": {
+        "op": "filter",
+        "cmp": "ge",
+        "limit": 21
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "ge",
+        "limit": 21
+      }
+    },
+    {
+      "ticket": 110,
+      "draw": 5,
+      "plan": {
+        "op": "filter",
+        "cmp": "ge",
+        "limit": 22
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "ge",
+        "limit": 22
+      }
+    },
+    {
+      "ticket": 121,
+      "draw": 6,
+      "plan": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_asc",
+        "take": 2
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_asc",
+        "take": 2
+      }
+    },
+    {
+      "ticket": 4,
+      "draw": 0,
+      "plan": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 21
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 21
+      }
+    },
+    {
+      "ticket": 113,
+      "draw": 6,
+      "plan": {
+        "op": "filter",
+        "cmp": "lt",
+        "limit": 15
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "lt",
+        "limit": 15
+      }
+    },
+    {
+      "ticket": 54,
+      "draw": 7,
+      "plan": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 26
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 26
+      }
+    },
+    {
+      "ticket": 234,
+      "draw": 6,
+      "plan": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 2
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 2
+      }
+    },
+    {
+      "ticket": 60,
+      "draw": 7,
+      "plan": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_asc",
+        "take": 3
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_asc",
+        "take": 3
+      }
+    },
+    {
+      "ticket": 112,
+      "draw": 7,
+      "plan": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "label_asc",
+        "take": 3
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "label_asc",
+        "take": 3
+      }
+    },
+    {
+      "ticket": 226,
+      "draw": 5,
+      "plan": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 16
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 16
+      }
+    },
+    {
+      "ticket": 198,
+      "draw": 6,
+      "plan": {
+        "op": "filter",
+        "cmp": "eq",
+        "limit": 8
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "eq",
+        "limit": 8
+      }
+    },
+    {
+      "ticket": 208,
+      "draw": 4,
+      "plan": {
+        "op": "filter",
+        "cmp": "ge",
+        "limit": 23
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "ge",
+        "limit": 23
+      }
+    },
+    {
+      "ticket": 41,
+      "draw": 5,
+      "plan": {
+        "op": "filter",
+        "cmp": "lt",
+        "limit": 19
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "lt",
+        "limit": 19
+      }
+    },
+    {
+      "ticket": 225,
+      "draw": 5,
+      "plan": {
+        "op": "filter",
+        "cmp": "le",
+        "limit": -3
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "le",
+        "limit": -3
+      }
+    },
+    {
+      "ticket": 234,
+      "draw": 0,
+      "plan": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 2
+      },
+      "gold": {
+        "op": "filter",
+        "cmp": "gt",
+        "limit": 2
+      }
+    }
+  ]
+}

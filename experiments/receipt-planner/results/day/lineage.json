@@ -1,0 +1,53 @@
+{
+  "sample": {
+    "kernel": "phoenixkal/paw-receipt-sample-day",
+    "version": 1,
+    "script_sha256": "0cbbf84bca84f6df1884aaa005af94672d61b19a9b9fce687a129b7de7409e3a",
+    "inputs": {
+      "train.json": "2522062aef0a71ca8841f5f69d271937a032a6f40933b0d7f497459e3ae823d6",
+      "reward.py": "6c4cec58d406cdbcfb14f1b2d8bb190cdd276b9d9fefa75daceb7b9b2aca4967",
+      "engine.py": "00869697cd18d82a8da3105626af119093f45b0543346d3a0c1851dca2a1af18",
+      "grpo.py": "584c8a7ca0707fd53019d594fd04fda1b460faec0e1610a7a58d6a74690cce93",
+      "preferences.py": "7c50074f46febe012920e96073f478027b2a7f095ee534cd32a54de4292513ef"
+    }
+  },
+  "dpo": {
+    "kernel": "phoenixkal/paw-receipt-dpo-day",
+    "version": 1,
+    "script_sha256": "4d105818395347b47ae472bb66bf71b39f85c5a37e06eec9b5b59b5e0f453f3d",
+    "inputs": {
+      "train.json": "2522062aef0a71ca8841f5f69d271937a032a6f40933b0d7f497459e3ae823d6",
+      "reward.py": "6c4cec58d406cdbcfb14f1b2d8bb190cdd276b9d9fefa75daceb7b9b2aca4967",
+      "engine.py": "00869697cd18d82a8da3105626af119093f45b0543346d3a0c1851dca2a1af18",
+      "grpo.py": "69416de9a6049b2ef0d848ae29abf226aafc913392f4c62aed79099a5a655afd",
+      "preferences.py": "7c50074f46febe012920e96073f478027b2a7f095ee534cd32a54de4292513ef",
+      "dpo.py": "4a2c10d8e3bf9b2bfb1e23d68c0acbf975bb8471d706459927b4ac6f873d3d23"
+    }
+  },
+  "eval-dpo": {
+    "adapter": "a41ecc1021508d1464b2fe313ca719119df1f2f15fa74e918314dd54f7b7c280",
+    "panels": {
+      "legacy": "ab362bddb80a2c4914f3a201f0f5cf7b76bf1471bb3efd30fdb7402bb0fdb968",
+      "main": "61719f2e99052e2753dc4d42e54918b182942c09b66f453a7e39688ff506cafd"
+    },
+    "server": "4926ca1f892fed0455a5c27735eafdc1b4683ff2fcf796744671eb38001c28d7",
+    "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "eval-mixed": {
+    "adapter": "e50100929a56733f7f4c459ccbbacb84c912ef7b2ae030428658ab6be4196305",
+    "panels": {
+      "legacy": "ab362bddb80a2c4914f3a201f0f5cf7b76bf1471bb3efd30fdb7402bb0fdb968",
+      "main": "61719f2e99052e2753dc4d42e54918b182942c09b66f453a7e39688ff506cafd"
+    },
+    "server": "4926ca1f892fed0455a5c27735eafdc1b4683ff2fcf796744671eb38001c28d7",
+    "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "eval-grpo": {
+    "adapter": "c35ecffe98a1560d1a575f7bf962426b47933c126cf040857e3ab280101ece48",
+    "panels": {
+      "legacy": "ab362bddb80a2c4914f3a201f0f5cf7b76bf1471bb3efd30fdb7402bb0fdb968"
+    },
+    "server": "4926ca1f892fed0455a5c27735eafdc1b4683ff2fcf796744671eb38001c28d7",
+    "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  }
+}

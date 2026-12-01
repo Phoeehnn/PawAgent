@@ -1,0 +1,2195 @@
+[
+  {
+    "ticket": 0,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":17}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":17}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 1,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"none\"}"
+      }
+    ],
+    "error": "invalid_plan"
+  },
+  {
+    "ticket": 2,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"max\",\"cmp\":\"gt\",\"limit\":null}"
+      }
+    ],
+    "error": "invalid_plan"
+  },
+  {
+    "ticket": 3,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":2}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 4,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":21}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":21}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 5,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_asc\",\"take\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":2}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 6,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":-8}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":-8}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 8,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"U200-15\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 10,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":26}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"match\",\"query\":\"26\",\"groupby\":\"label\"}"
+      }
+    ],
+    "error": "invalid_plan"
+  },
+  {
+    "ticket": 13,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"Q345-29\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":-4}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 15,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_desc\",\"take\":null}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_desc\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 17,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"C584-45\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"E454-57\"}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 19,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_asc\",\"take\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":1}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 20,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 22,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_desc\",\"take\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_desc\",\"take\":2}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 23,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "wrong_mode"
+  },
+  {
+    "ticket": 24,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":18}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"Q691-56\"}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 28,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sum\"}"
+      }
+    ],
+    "error": "wrong_execution"
+  },
+  {
+    "ticket": 30,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"J929-72\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"F697-88\"}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 32,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_asc\",\"take\":3}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":3}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 33,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_asc\",\"take\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":2}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 36,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"input\",\"take\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 37,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":-2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":-1}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 38,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"multiplier\",\"baseValue\":\"subtracted_value\",\"taxRate\":0}"
+      }
+    ],
+    "error": "invalid_plan"
+  },
+  {
+    "ticket": 39,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"M630-74\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"P358-40\"}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 40,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_desc\",\"take\":null}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_desc\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 41,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":19}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":19}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 42,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_execution"
+  },
+  {
+    "ticket": 47,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_execution"
+  },
+  {
+    "ticket": 48,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":14}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":14}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 49,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_desc\",\"take\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 50,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":-3}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":-3}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 52,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":-1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":-1}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 53,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":-5}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 56,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":-9}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 59,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":-7}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":-7}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 60,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":3}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 63,
+    "family": "sum",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sum\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 66,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 67,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":25}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":25}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 71,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_desc\",\"take\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_desc\",\"take\":2}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 73,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_asc\",\"take\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"input\",\"take\":2}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 75,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_desc\",\"take\":3}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_desc\",\"take\":3}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 79,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"Q286-29\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":2}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 80,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"input\",\"take\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 82,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":25}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":25}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 83,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":1}"
+      }
+    ],
+    "error": "wrong_execution"
+  },
+  {
+    "ticket": 88,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":-5}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"M207-19\"}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 89,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":5}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":5}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 92,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":15}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":15}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 93,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"P238-14\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"M402-96\"}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 95,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_desc\",\"take\":3}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_desc\",\"take\":3}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 96,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":-3}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":-3}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 100,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"input\",\"take\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":1}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 101,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":1}"
+      }
+    ],
+    "error": "wrong_execution"
+  },
+  {
+    "ticket": 104,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":null}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 106,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "wrong_mode"
+  },
+  {
+    "ticket": 112,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_asc\",\"take\":3}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":3}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 113,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":15}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":15}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 115,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":22}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":22}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 117,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":17}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":17}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 118,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":18}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":18}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 123,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"return\"}"
+      }
+    ],
+    "error": "invalid_plan"
+  },
+  {
+    "ticket": 125,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"split\",\"thresholds\":[{\"low\":29},{ \"mid\":53},{\"high\":77}]}"
+      }
+    ],
+    "error": "invalid_plan"
+  },
+  {
+    "ticket": 129,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":1}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 133,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sum\"}"
+      }
+    ],
+    "error": "wrong_execution"
+  },
+  {
+    "ticket": 135,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":5}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":5}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 138,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":3}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 141,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "wrong_mode"
+  },
+  {
+    "ticket": 146,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sum\"}"
+      }
+    ],
+    "error": "wrong_execution"
+  },
+  {
+    "ticket": 147,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_asc\",\"take\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":1}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 151,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":23}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":23}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 157,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 158,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":-4}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":-4}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 159,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 161,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":12}"
+      }
+    ],
+    "error": "wrong_execution"
+  },
+  {
+    "ticket": 162,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":20}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":20}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 163,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":26}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":26}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 164,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":14}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":14}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 170,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":19}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 174,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":-5}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":[-5]}"
+      }
+    ],
+    "error": "invalid_plan"
+  },
+  {
+    "ticket": 175,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":6}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":6}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 177,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"W381-61\"}"
+      }
+    ],
+    "error": "wrong_execution"
+  },
+  {
+    "ticket": 178,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"calcola_sd\",\"init\":[{\"op\":\"mean\"}]}"
+      }
+    ],
+    "error": "invalid_plan"
+  },
+  {
+    "ticket": 179,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "error": "wrong_mode"
+  },
+  {
+    "ticket": 181,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":8}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":8}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 182,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":24}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 183,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 184,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"Z802-56\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":-4}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 185,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":-1}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 189,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":-5}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":-5}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 191,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":6}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":6}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 192,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":-1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":-1}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 196,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":19}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 197,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"E869-51\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"U982-26\"}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 198,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":8}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 199,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":18}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":18}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 200,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_desc\",\"take\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_desc\",\"take\":2}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 201,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":14}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":14}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 202,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"split\"}"
+      }
+    ],
+    "error": "invalid_plan"
+  },
+  {
+    "ticket": 203,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 205,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_asc\",\"take\":null}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 206,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"count\"}"
+      }
+    ],
+    "error": "invalid_plan"
+  },
+  {
+    "ticket": 208,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":23}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":23}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 210,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_asc\",\"take\":null}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 211,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"input\",\"take\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 212,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"input\",\"take\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":2}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 213,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 214,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"G928-30\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"F292-13\"}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 217,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"ge\",\"limit\":24}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"gt\",\"limit\":24}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 218,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":-6}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 221,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":-5}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":-5}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 225,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":-3}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"lt\",\"limit\":-3}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 227,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":2}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":2}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 228,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"W331-58\"}"
+      }
+    ],
+    "error": "wrong_execution"
+  },
+  {
+    "ticket": 229,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":11}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"11\"}"
+      }
+    ],
+    "error": "invalid_plan"
+  },
+  {
+    "ticket": 230,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"Z146-77\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 232,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_desc\",\"take\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_desc\",\"take\":1}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 233,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_desc\",\"take\":3}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_desc\",\"take\":3}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 235,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":-7}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 236,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"eq\",\"limit\":8}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 240,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"label_asc\",\"take\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":1}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 242,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_execution"
+  },
+  {
+    "ticket": 244,
+    "family": "sum",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sum\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 246,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"label_asc\",\"take\":1}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "error": "unnecessary_abstention"
+  },
+  {
+    "ticket": 247,
+    "family": "lookup",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"G108-80\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"M124-27\"}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 250,
+    "family": "abstain",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"return\"}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"abstain\",\"mode\":\"clarify\"}"
+      }
+    ],
+    "error": "wrong_mode"
+  },
+  {
+    "ticket": 252,
+    "family": "filter",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"filter\",\"cmp\":\"le\",\"limit\":9}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"lookup\",\"key\":\"T154-83\"}"
+      }
+    ],
+    "error": "wrong_value"
+  },
+  {
+    "ticket": 255,
+    "family": "sort",
+    "chosen": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"asc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "rejected": [
+      {
+        "role": "assistant",
+        "content": "{\"op\":\"sort\",\"direction\":\"desc\",\"tie\":\"input\",\"take\":null}"
+      }
+    ],
+    "error": "wrong_value"
+  }
+]

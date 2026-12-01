@@ -1,0 +1,39 @@
+{
+  "phase": "smoke",
+  "updates": 1,
+  "pairs": 129,
+  "seed": 4313,
+  "parent": "9136a5e6fdc9812aea6402c116e0fa90d9e731fee7277020137f3a655c2541c7",
+  "initial_logp_diff": 0.0,
+  "ref_delta": 0,
+  "policy_delta": 5.000270903110504e-06,
+  "history": [
+    {
+      "loss": 0.6931,
+      "grad_norm": 2.919772148132324,
+      "learning_rate": 5e-06,
+      "rewards/chosen": 0.0,
+      "rewards/rejected": 0.0,
+      "rewards/accuracies": 0.0,
+      "rewards/margins": 0.0,
+      "logps/chosen": -25.70805549621582,
+      "logps/rejected": -44.81005096435547,
+      "logits/chosen": -1.0066382884979248,
+      "logits/rejected": -0.35341984033584595,
+      "epoch": 0.031007751937984496,
+      "step": 1
+    },
+    {
+      "train_runtime": 12.1606,
+      "train_samples_per_second": 0.329,
+      "train_steps_per_second": 0.082,
+      "total_flos": 0.0,
+      "train_loss": 0.6931471824645996,
+      "epoch": 0.031007751937984496,
+      "step": 1
+    }
+  ],
+  "peak_bytes": 8687963648,
+  "gguf": "67d4f177c3978a336b144ac70831330d27938d2b6a82ffc09f159eaa1c962fbf",
+  "weights": "3d569632a61710cc6f62c42c7a7180e56b23073319cb7d5493eeb4ae227ef5fa"
+}

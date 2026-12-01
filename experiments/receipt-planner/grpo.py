@@ -40,6 +40,7 @@ def main():
     parser = argparse.ArgumentParser()
     for key in ("base", "parent", "out", "data"):
         parser.add_argument("--" + key, type=Path, required=True)
+    parser.add_argument("--train-tickets", type=Path, help="Optional frozen training-prompt subset; smoke sampling stays unchanged.")
     args = parser.parse_args()
     assert hashlib.sha256((args.parent / "adapter_model.safetensors").read_bytes()).hexdigest() == PARENT_SHA
     rows = load_rows(args.data)
@@ -72,6 +73,10 @@ def main():
     print("smoke gate", passed, "mixed groups", len(mixed), sorted(set(mixed)), flush=True)
     if not passed:
         return
+    if args.train_tickets:
+        ids = json.loads(args.train_tickets.read_text("utf8"))
+        assert ids == sorted(set(ids)) and all(type(i) is int and 0 <= i < len(rows) for i in ids) and ids
+        rows = [rows[i] for i in ids]
     set_seed(4312)
     model.config.use_cache = False
     model.train()
