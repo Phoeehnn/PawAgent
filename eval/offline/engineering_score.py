@@ -15,6 +15,21 @@ def summarize(data):
         first,last=passed[arms[0]],passed[arms[-1]]
         output[group]=dict(n=len(items),correct={a:len(s) for a,s in passed.items()},
                            gains=sorted(last-first),losses=sorted(first-last))
+        if group=='最终入口 LoRA':
+            detail={}
+            for arm in arms:
+                detail[arm]={}
+                for flag in ('receipt_plan','model'):
+                    reached={i for i,row in items.items() if row['arms'][arm][flag]}
+                    detail[arm][flag]=dict(n=len(reached),correct=len(reached & passed[arm]))
+            output[group]['reached']=detail
+            cats={row['arms'][arms[0]]['category'] for row in items.values()}
+            groups={c:{i for i,row in items.items() if row['arms'][arms[0]]['category']==c} for c in sorted(cats)}
+            for flag in ('receipt_plan','model'):
+                groups['both_'+flag]={i for i,row in items.items() if all(row['arms'][a][flag] for a in arms)}
+            output[group]['subsets']={k:dict(n=len(ids),correct={a:len(s & ids) for a,s in passed.items()},
+                                              gains=sorted((last-first)&ids),losses=sorted((first-last)&ids))
+                                      for k,ids in groups.items()}
     return output
 
 if __name__=='__main__':

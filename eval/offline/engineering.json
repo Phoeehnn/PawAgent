@@ -4214,5 +4214,512 @@
     }
    }
   }
+ },
+ "最终入口 LoRA": {
+  "dc01": {
+   "expected": 44,
+   "arms": {
+    "off": {
+     "value": 44,
+     "receipt_plan": true,
+     "model": true,
+     "category": "sum",
+     "error": null
+    },
+    "on": {
+     "value": 44,
+     "receipt_plan": true,
+     "model": true,
+     "category": "sum",
+     "error": null
+    }
+   }
+  },
+  "dc02": {
+   "expected": 18,
+   "arms": {
+    "off": {
+     "value": 56,
+     "receipt_plan": true,
+     "model": true,
+     "category": "lookup",
+     "error": null
+    },
+    "on": {
+     "value": 18,
+     "receipt_plan": true,
+     "model": true,
+     "category": "lookup",
+     "error": null
+    }
+   }
+  },
+  "dc03": {
+   "expected": [
+    "松",
+    "杉"
+   ],
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "filter",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "filter",
+     "error": null
+    }
+   }
+  },
+  "dc04": {
+   "expected": [
+    "红湾",
+    "青台",
+    "灰巷",
+    "白桥"
+   ],
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sort",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sort",
+     "error": null
+    }
+   }
+  },
+  "dc05": {
+   "expected": 29,
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sum",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sum",
+     "error": null
+    }
+   }
+  },
+  "dc06": {
+   "expected": 12,
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "lookup",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "lookup",
+     "error": null
+    }
+   }
+  },
+  "dc07": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "clarify"
+     },
+     "receipt_plan": false,
+     "model": false,
+     "category": "clarify",
+     "error": null
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "receipt_plan": false,
+     "model": false,
+     "category": "clarify",
+     "error": null
+    }
+   }
+  },
+  "dc08": {
+   "expected": 7,
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "copy",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "copy",
+     "error": null
+    }
+   }
+  },
+  "dc09": {
+   "expected": [
+    "云",
+    "霜"
+   ],
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "filter",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "filter",
+     "error": null
+    }
+   }
+  },
+  "dc10": {
+   "expected": 45,
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sum",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sum",
+     "error": null
+    }
+   }
+  },
+  "dc11": {
+   "expected": 28,
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "lookup",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "lookup",
+     "error": null
+    }
+   }
+  },
+  "dc12": {
+   "expected": [
+    "花廊",
+    "竹廊",
+    "长廊",
+    "水廊"
+   ],
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sort",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sort",
+     "error": null
+    }
+   }
+  },
+  "dc13": {
+   "expected": 13,
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "lookup",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "lookup",
+     "error": null
+    }
+   }
+  },
+  "dc14": {
+   "expected": [
+    "梨床",
+    "梅床"
+   ],
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "filter",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "filter",
+     "error": null
+    }
+   }
+  },
+  "dc15": {
+   "expected": 73,
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sum",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sum",
+     "error": null
+    }
+   }
+  },
+  "dc16": {
+   "expected": 85,
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "copy",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "copy",
+     "error": null
+    }
+   }
+  },
+  "dc17": {
+   "expected": [
+    "海棠",
+    "望云",
+    "潮生",
+    "平波"
+   ],
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sort",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sort",
+     "error": null
+    }
+   }
+  },
+  "dc18": {
+   "expected": 27,
+   "arms": {
+    "off": {
+     "value": 74,
+     "receipt_plan": true,
+     "model": true,
+     "category": "lookup",
+     "error": null
+    },
+    "on": {
+     "value": 32,
+     "receipt_plan": true,
+     "model": true,
+     "category": "lookup",
+     "error": null
+    }
+   }
+  },
+  "dc19": {
+   "expected": 52,
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sum",
+     "error": "TimeoutError('Model request exceeded 900s (last phase: first_chunk).')"
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sum",
+     "error": null
+    }
+   }
+  },
+  "dc20": {
+   "expected": {
+    "action": "clarify"
+   },
+   "arms": {
+    "off": {
+     "value": {
+      "action": "clarify"
+     },
+     "receipt_plan": true,
+     "model": false,
+     "category": "clarify",
+     "error": null
+    },
+    "on": {
+     "value": {
+      "action": "clarify"
+     },
+     "receipt_plan": true,
+     "model": false,
+     "category": "clarify",
+     "error": null
+    }
+   }
+  },
+  "dc21": {
+   "expected": 34,
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "lookup",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "lookup",
+     "error": null
+    }
+   }
+  },
+  "dc22": {
+   "expected": [
+    "暖树",
+    "晚钟"
+   ],
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "filter",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "filter",
+     "error": null
+    }
+   }
+  },
+  "dc23": {
+   "expected": [
+    "榆街",
+    "杉街",
+    "枫街",
+    "杨街"
+   ],
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sort",
+     "error": "TimeoutError('Model request exceeded 900s (last phase: first_chunk).')"
+    },
+    "on": {
+     "value": [
+      "榆街",
+      "杉街",
+      "枫街",
+      "杨街"
+     ],
+     "receipt_plan": true,
+     "model": true,
+     "category": "sort",
+     "error": null
+    }
+   }
+  },
+  "dc24": {
+   "expected": 86,
+   "arms": {
+    "off": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sum",
+     "error": null
+    },
+    "on": {
+     "value": null,
+     "receipt_plan": false,
+     "model": false,
+     "category": "sum",
+     "error": null
+    }
+   }
+  }
  }
 }
