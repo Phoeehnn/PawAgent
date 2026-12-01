@@ -1,0 +1,1039 @@
+{
+  "stats": {
+    "mutants": 696,
+    "equivalent_controls": 90,
+    "equivalent_rejected": 0,
+    "original_false_positive": 20,
+    "witness_found": 20
+  },
+  "examples": [
+    {
+      "ticket": 19,
+      "mutant": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "input",
+        "take": 1
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "label_asc",
+        "take": 1
+      },
+      "witness": {
+        "probe": 14,
+        "values": [
+          [
+            "J102-42",
+            -1
+          ],
+          [
+            "N523-35",
+            17
+          ],
+          [
+            "H968-97",
+            -1
+          ],
+          [
+            "J819-30",
+            1
+          ]
+        ],
+        "expected": [
+          "H968-97"
+        ],
+        "observed": [
+          "J102-42"
+        ]
+      }
+    },
+    {
+      "ticket": 26,
+      "mutant": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "input",
+        "take": null
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_desc",
+        "take": null
+      },
+      "witness": {
+        "probe": 0,
+        "values": [
+          [
+            "X829-52",
+            -1
+          ],
+          [
+            "N501-74",
+            1
+          ],
+          [
+            "Z959-56",
+            1
+          ],
+          [
+            "Q496-93",
+            0
+          ],
+          [
+            "B966-61",
+            0
+          ],
+          [
+            "D738-90",
+            1
+          ],
+          [
+            "Q285-59",
+            1
+          ]
+        ],
+        "expected": [
+          "Z959-56",
+          "Q285-59",
+          "N501-74",
+          "D738-90",
+          "Q496-93",
+          "B966-61",
+          "X829-52"
+        ],
+        "observed": [
+          "N501-74",
+          "Z959-56",
+          "D738-90",
+          "Q285-59",
+          "Q496-93",
+          "B966-61",
+          "X829-52"
+        ]
+      }
+    },
+    {
+      "ticket": 29,
+      "mutant": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_asc",
+        "take": null
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "input",
+        "take": null
+      },
+      "witness": {
+        "probe": 1,
+        "values": [
+          [
+            "P582-46",
+            1
+          ],
+          [
+            "W165-85",
+            1
+          ],
+          [
+            "S219-69",
+            1
+          ],
+          [
+            "S634-89",
+            1
+          ]
+        ],
+        "expected": [
+          "P582-46",
+          "W165-85",
+          "S219-69",
+          "S634-89"
+        ],
+        "observed": [
+          "P582-46",
+          "S219-69",
+          "S634-89",
+          "W165-85"
+        ]
+      }
+    },
+    {
+      "ticket": 32,
+      "mutant": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "input",
+        "take": 3
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "label_asc",
+        "take": 3
+      },
+      "witness": {
+        "probe": 0,
+        "values": [
+          [
+            "K935-57",
+            0
+          ],
+          [
+            "A762-32",
+            0
+          ],
+          [
+            "X187-64",
+            18
+          ],
+          [
+            "J621-33",
+            0
+          ]
+        ],
+        "expected": [
+          "A762-32",
+          "J621-33",
+          "K935-57"
+        ],
+        "observed": [
+          "K935-57",
+          "A762-32",
+          "J621-33"
+        ]
+      }
+    },
+    {
+      "ticket": 36,
+      "mutant": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "label_asc",
+        "take": 2
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "input",
+        "take": 2
+      },
+      "witness": {
+        "probe": 2,
+        "values": [
+          [
+            "N595-94",
+            1
+          ],
+          [
+            "Q297-62",
+            1
+          ],
+          [
+            "S769-76",
+            -1
+          ],
+          [
+            "F458-78",
+            -1
+          ]
+        ],
+        "expected": [
+          "S769-76",
+          "F458-78"
+        ],
+        "observed": [
+          "F458-78",
+          "S769-76"
+        ]
+      }
+    },
+    {
+      "ticket": 55,
+      "mutant": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "input",
+        "take": null
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_desc",
+        "take": null
+      },
+      "witness": {
+        "probe": 0,
+        "values": [
+          [
+            "D322-27",
+            1
+          ],
+          [
+            "Z909-92",
+            1
+          ],
+          [
+            "U599-30",
+            0
+          ],
+          [
+            "K792-72",
+            -24
+          ]
+        ],
+        "expected": [
+          "Z909-92",
+          "D322-27",
+          "U599-30",
+          "K792-72"
+        ],
+        "observed": [
+          "D322-27",
+          "Z909-92",
+          "U599-30",
+          "K792-72"
+        ]
+      }
+    },
+    {
+      "ticket": 71,
+      "mutant": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "input",
+        "take": 2
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "label_desc",
+        "take": 2
+      },
+      "witness": {
+        "probe": 0,
+        "values": [
+          [
+            "R627-17",
+            0
+          ],
+          [
+            "V203-25",
+            0
+          ],
+          [
+            "Z893-63",
+            1
+          ],
+          [
+            "H703-21",
+            0
+          ],
+          [
+            "J194-40",
+            0
+          ],
+          [
+            "R279-76",
+            1
+          ]
+        ],
+        "expected": [
+          "V203-25",
+          "R627-17"
+        ],
+        "observed": [
+          "R627-17",
+          "V203-25"
+        ]
+      }
+    },
+    {
+      "ticket": 80,
+      "mutant": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "label_asc",
+        "take": 1
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "input",
+        "take": 1
+      },
+      "witness": {
+        "probe": 12,
+        "values": [
+          [
+            "T148-17",
+            0
+          ],
+          [
+            "J339-20",
+            1
+          ],
+          [
+            "D935-24",
+            1
+          ],
+          [
+            "J580-35",
+            -1
+          ],
+          [
+            "B245-14",
+            -1
+          ]
+        ],
+        "expected": [
+          "J580-35"
+        ],
+        "observed": [
+          "B245-14"
+        ]
+      }
+    },
+    {
+      "ticket": 94,
+      "mutant": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_asc",
+        "take": 1
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "input",
+        "take": 1
+      },
+      "witness": {
+        "probe": 5,
+        "values": [
+          [
+            "X301-38",
+            -1
+          ],
+          [
+            "P160-25",
+            1
+          ],
+          [
+            "M688-19",
+            1
+          ],
+          [
+            "R728-22",
+            -15
+          ],
+          [
+            "Y528-32",
+            -1
+          ]
+        ],
+        "expected": [
+          "P160-25"
+        ],
+        "observed": [
+          "M688-19"
+        ]
+      }
+    },
+    {
+      "ticket": 95,
+      "mutant": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "input",
+        "take": 3
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "label_desc",
+        "take": 3
+      },
+      "witness": {
+        "probe": 0,
+        "values": [
+          [
+            "J200-53",
+            24
+          ],
+          [
+            "J865-96",
+            0
+          ],
+          [
+            "W145-23",
+            -1
+          ],
+          [
+            "Q906-31",
+            8
+          ],
+          [
+            "C359-35",
+            0
+          ],
+          [
+            "N984-42",
+            0
+          ]
+        ],
+        "expected": [
+          "W145-23",
+          "N984-42",
+          "J865-96"
+        ],
+        "observed": [
+          "W145-23",
+          "J865-96",
+          "C359-35"
+        ]
+      }
+    },
+    {
+      "ticket": 100,
+      "mutant": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "label_asc",
+        "take": 1
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "input",
+        "take": 1
+      },
+      "witness": {
+        "probe": 3,
+        "values": [
+          [
+            "P983-96",
+            0
+          ],
+          [
+            "Z152-81",
+            -1
+          ],
+          [
+            "N403-12",
+            -1
+          ],
+          [
+            "X374-77",
+            1
+          ],
+          [
+            "J313-59",
+            -1
+          ],
+          [
+            "B738-82",
+            1
+          ]
+        ],
+        "expected": [
+          "Z152-81"
+        ],
+        "observed": [
+          "J313-59"
+        ]
+      }
+    },
+    {
+      "ticket": 124,
+      "mutant": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "label_desc",
+        "take": 3
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "input",
+        "take": 3
+      },
+      "witness": {
+        "probe": 0,
+        "values": [
+          [
+            "G443-23",
+            -1
+          ],
+          [
+            "Y735-49",
+            1
+          ],
+          [
+            "Y884-46",
+            0
+          ],
+          [
+            "G798-36",
+            -1
+          ],
+          [
+            "F701-54",
+            7
+          ],
+          [
+            "X358-83",
+            0
+          ],
+          [
+            "P186-84",
+            1
+          ]
+        ],
+        "expected": [
+          "G443-23",
+          "G798-36",
+          "Y884-46"
+        ],
+        "observed": [
+          "G798-36",
+          "G443-23",
+          "Y884-46"
+        ]
+      }
+    },
+    {
+      "ticket": 138,
+      "mutant": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_desc",
+        "take": 3
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "input",
+        "take": 3
+      },
+      "witness": {
+        "probe": 0,
+        "values": [
+          [
+            "K911-31",
+            1
+          ],
+          [
+            "H510-56",
+            0
+          ],
+          [
+            "B803-92",
+            1
+          ],
+          [
+            "W749-15",
+            -1
+          ],
+          [
+            "B188-97",
+            1
+          ],
+          [
+            "M145-63",
+            1
+          ],
+          [
+            "F334-93",
+            1
+          ]
+        ],
+        "expected": [
+          "K911-31",
+          "B803-92",
+          "B188-97"
+        ],
+        "observed": [
+          "M145-63",
+          "K911-31",
+          "F334-93"
+        ]
+      }
+    },
+    {
+      "ticket": 142,
+      "mutant": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "input",
+        "take": 3
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_desc",
+        "take": 3
+      },
+      "witness": {
+        "probe": 0,
+        "values": [
+          [
+            "Y274-51",
+            0
+          ],
+          [
+            "A249-65",
+            1
+          ],
+          [
+            "X329-67",
+            -30
+          ],
+          [
+            "F785-86",
+            -1
+          ],
+          [
+            "U130-80",
+            1
+          ]
+        ],
+        "expected": [
+          "U130-80",
+          "A249-65",
+          "Y274-51"
+        ],
+        "observed": [
+          "A249-65",
+          "U130-80",
+          "Y274-51"
+        ]
+      }
+    },
+    {
+      "ticket": 153,
+      "mutant": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_asc",
+        "take": 1
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "input",
+        "take": 1
+      },
+      "witness": {
+        "probe": 2,
+        "values": [
+          [
+            "R319-81",
+            1
+          ],
+          [
+            "V769-49",
+            0
+          ],
+          [
+            "D147-33",
+            1
+          ],
+          [
+            "K167-10",
+            -1
+          ],
+          [
+            "P894-22",
+            1
+          ],
+          [
+            "V271-80",
+            1
+          ]
+        ],
+        "expected": [
+          "R319-81"
+        ],
+        "observed": [
+          "D147-33"
+        ]
+      }
+    },
+    {
+      "ticket": 193,
+      "mutant": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_asc",
+        "take": 3
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "input",
+        "take": 3
+      },
+      "witness": {
+        "probe": 0,
+        "values": [
+          [
+            "U711-79",
+            -1
+          ],
+          [
+            "G706-43",
+            -1
+          ],
+          [
+            "F207-22",
+            0
+          ],
+          [
+            "H778-40",
+            -1
+          ]
+        ],
+        "expected": [
+          "F207-22",
+          "U711-79",
+          "G706-43"
+        ],
+        "observed": [
+          "F207-22",
+          "G706-43",
+          "H778-40"
+        ]
+      }
+    },
+    {
+      "ticket": 209,
+      "mutant": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "input",
+        "take": 2
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_desc",
+        "take": 2
+      },
+      "witness": {
+        "probe": 2,
+        "values": [
+          [
+            "F368-47",
+            0
+          ],
+          [
+            "W273-33",
+            27
+          ],
+          [
+            "Y653-43",
+            -1
+          ],
+          [
+            "P976-93",
+            0
+          ],
+          [
+            "Z490-56",
+            -1
+          ]
+        ],
+        "expected": [
+          "W273-33",
+          "P976-93"
+        ],
+        "observed": [
+          "W273-33",
+          "F368-47"
+        ]
+      }
+    },
+    {
+      "ticket": 227,
+      "mutant": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_desc",
+        "take": 2
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "input",
+        "take": 2
+      },
+      "witness": {
+        "probe": 0,
+        "values": [
+          [
+            "W725-43",
+            -1
+          ],
+          [
+            "U341-86",
+            1
+          ],
+          [
+            "Y656-91",
+            1
+          ],
+          [
+            "J976-77",
+            -1
+          ]
+        ],
+        "expected": [
+          "U341-86",
+          "Y656-91"
+        ],
+        "observed": [
+          "Y656-91",
+          "U341-86"
+        ]
+      }
+    },
+    {
+      "ticket": 232,
+      "mutant": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "input",
+        "take": 1
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "asc",
+        "tie": "label_desc",
+        "take": 1
+      },
+      "witness": {
+        "probe": 4,
+        "values": [
+          [
+            "R144-48",
+            -1
+          ],
+          [
+            "Q836-49",
+            0
+          ],
+          [
+            "M318-32",
+            0
+          ],
+          [
+            "S898-54",
+            -1
+          ],
+          [
+            "A438-20",
+            1
+          ]
+        ],
+        "expected": [
+          "S898-54"
+        ],
+        "observed": [
+          "R144-48"
+        ]
+      }
+    },
+    {
+      "ticket": 239,
+      "mutant": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "label_desc",
+        "take": 3
+      },
+      "gold": {
+        "op": "sort",
+        "direction": "desc",
+        "tie": "input",
+        "take": 3
+      },
+      "witness": {
+        "probe": 0,
+        "values": [
+          [
+            "J608-11",
+            1
+          ],
+          [
+            "G159-44",
+            -1
+          ],
+          [
+            "U743-86",
+            0
+          ],
+          [
+            "V596-67",
+            -29
+          ],
+          [
+            "U640-24",
+            1
+          ],
+          [
+            "T374-15",
+            0
+          ]
+        ],
+        "expected": [
+          "J608-11",
+          "U640-24",
+          "U743-86"
+        ],
+        "observed": [
+          "U640-24",
+          "J608-11",
+          "U743-86"
+        ]
+      }
+    }
+  ],
+  "z64": {
+    "probe": 0,
+    "values": [
+      [
+        "V446-97",
+        0
+      ],
+      [
+        "U875-88",
+        2
+      ],
+      [
+        "W332-56",
+        2
+      ],
+      [
+        "X849-13",
+        1
+      ]
+    ],
+    "expected": [
+      "U875-88",
+      "W332-56",
+      "X849-13",
+      "V446-97"
+    ],
+    "observed": [
+      "U875-88",
+      "W332-56",
+      "X849-13"
+    ]
+  }
+}

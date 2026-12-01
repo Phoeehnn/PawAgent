@@ -22,6 +22,8 @@
 
 ## GRPO 奖励与复验
 
+新自然工单的最终入口复核固定上游模型与工具，配对比较 SFT 与 RFT，同时记录真实规划请求、工具执行和最终交付。结果页汇集同一规划器的 SFT、DPO、GRPO、RFT 组件对照及逐题可复算记录。[后训练成果与自然工单配对](results/evidence/README.md)
+
 使用同一基座、TRL 0.22.2、Transformers 4.55.4 和 PEFT 0.17.1。在单个可见 CUDA 设备上运行 `python grpo.py --base /path/to/pinned-base --parent /path/to/archived-4309/adapter --data train.json --out grpo-run`。程序校验 4309 原训练权重和训练语料的 SHA-256。复验原 GRPO 作业须使用哈希匹配的原始 PEFT 权重。
 
 每类操作从训练集固定抽 4 题，每题采样 4 条计划。宿主执行计划，交付值完全正确得 1 分，其余得 0 分。20 个题组中至少 4 组同时出现 0 分和 1 分，并覆盖至少两类操作，才从 4309 开始优化。保留每条生成文本和奖励。训练时仅模型可见的两条消息组成提示，参考交付只传给评分函数。
@@ -31,3 +33,4 @@
 [冒烟记录](results/grpo-smoke.json)中有 8/20 组出现组内奖励差异，覆盖 4 类操作。第一次训练在第一个反向传播时因梯度检查点失去梯度，完成 0 个优化步。调整梯度配置后，从原 4309 重启，同一随机种子的冒烟生成与原记录逐字节一致。[训练日志](results/grpo-manifest.json)记录了 100 步，其中 35 步梯度范数大于零。
 
 复算全部五个版本时运行 `python compare.py --candidate results/4310.json --candidate results/4311.json --candidate results/grpo.json --output pairs.md`。4309 经 GRPO 后，可答交付从 53/80 到 54/80，新增正确 Z49，零退步；16 道负例的交付正误逐题一致。最终 GRPO 适配器的 PEFT 权重 SHA-256 为 `126150824862d63c21065290b22ca0872403605b24aa13f4e2ca6b15a38896ee`，本机冻结评测加载的 GGUF 为 `c35ecffe98a1560d1a575f7bf962426b47933c126cf040857e3ab280101ece48`。
+

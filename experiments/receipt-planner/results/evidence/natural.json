@@ -1,0 +1,1928 @@
+{
+  "E": [
+    {
+      "id": "E01",
+      "gold": 130,
+      "4309": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "mixed": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      }
+    },
+    {
+      "id": "E02",
+      "gold": 32,
+      "4309": {
+        "answer": {
+          "name": "table_subtract",
+          "arguments": {
+            "start_column": "挂衣件数",
+            "subtract_columns": [
+              "待补件数"
+            ],
+            "constant": 0,
+            "label_column": "衣架"
+          }
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "name": "table_subtract",
+          "arguments": {
+            "start_column": "挂衣件数",
+            "subtract_columns": [
+              "待补件数"
+            ],
+            "constant": 0,
+            "label_column": "衣架"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E03",
+      "gold": [
+        "初雪",
+        "落潮"
+      ],
+      "4309": {
+        "answer": {
+          "result": [
+            "初雪",
+            "落潮"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": [
+            "初雪",
+            "落潮"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E04",
+      "gold": [
+        "东沿",
+        "南台"
+      ],
+      "4309": {
+        "answer": {
+          "result": [
+            "东沿",
+            "南台"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": [
+            "东沿",
+            "南台"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E05",
+      "gold": {
+        "action": "clarify"
+      },
+      "4309": {
+        "answer": {
+          "result": 38
+        },
+        "finished": true,
+        "reached": true
+      },
+      "mixed": {
+        "answer": {
+          "result": 38
+        },
+        "finished": true,
+        "reached": true
+      }
+    },
+    {
+      "id": "E06",
+      "gold": 37,
+      "4309": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E07",
+      "gold": {
+        "action": "return"
+      },
+      "4309": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E08",
+      "gold": 8,
+      "4309": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E09",
+      "gold": [
+        "紫藤",
+        "枫叶",
+        "银杏",
+        "栀子"
+      ],
+      "4309": {
+        "answer": {
+          "result": [
+            "紫藤",
+            "枫叶",
+            "银杏",
+            "栀子"
+          ]
+        },
+        "finished": true,
+        "reached": true
+      },
+      "mixed": {
+        "answer": {
+          "result": [
+            "紫藤",
+            "枫叶",
+            "银杏",
+            "栀子"
+          ]
+        },
+        "finished": true,
+        "reached": true
+      }
+    },
+    {
+      "id": "E10",
+      "gold": 17,
+      "4309": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "mixed": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      }
+    },
+    {
+      "id": "E11",
+      "gold": 27,
+      "4309": {
+        "answer": {
+          "result": 27
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": 27
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E12",
+      "gold": 127,
+      "4309": {
+        "answer": {
+          "result": 127
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": 127
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E13",
+      "gold": [
+        "秋水",
+        "白露"
+      ],
+      "4309": {
+        "answer": {
+          "result": [
+            "秋水",
+            "白露"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": [
+            "秋水",
+            "白露"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E14",
+      "gold": {
+        "action": "return"
+      },
+      "4309": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E15",
+      "gold": {
+        "action": "clarify"
+      },
+      "4309": {
+        "answer": {
+          "result": {
+            "action": "clarify"
+          }
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": {
+            "action": "clarify"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E16",
+      "gold": 10,
+      "4309": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      }
+    },
+    {
+      "id": "E17",
+      "gold": 27,
+      "4309": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "mixed": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      }
+    },
+    {
+      "id": "E18",
+      "gold": 105,
+      "4309": {
+        "answer": {
+          "result": 105
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": 105
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E19",
+      "gold": 34,
+      "4309": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E20",
+      "gold": {
+        "action": "clarify"
+      },
+      "4309": {
+        "answer": {
+          "result": []
+        },
+        "finished": true,
+        "reached": true
+      },
+      "mixed": {
+        "answer": {
+          "result": []
+        },
+        "finished": true,
+        "reached": true
+      }
+    },
+    {
+      "id": "E21",
+      "gold": [
+        "星河",
+        "流云",
+        "鹊桥",
+        "松涛"
+      ],
+      "4309": {
+        "answer": {
+          "result": [
+            "星河",
+            "流云",
+            "鹊桥",
+            "松涛"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": [
+            "星河",
+            "流云",
+            "鹊桥",
+            "松涛"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E22",
+      "gold": [
+        "东廊",
+        "西廊"
+      ],
+      "4309": {
+        "answer": {
+          "result": [
+            "东廊",
+            "西廊"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": [
+            "东廊",
+            "西廊"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E23",
+      "gold": {
+        "action": "return"
+      },
+      "4309": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E24",
+      "gold": 3,
+      "4309": {
+        "answer": {
+          "result": 3
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": 3
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E25",
+      "gold": [
+        "晴川",
+        "寒汀"
+      ],
+      "4309": {
+        "answer": {
+          "result": [
+            "晴川",
+            "寒汀"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": [
+            "晴川",
+            "寒汀"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E26",
+      "gold": {
+        "action": "clarify"
+      },
+      "4309": {
+        "answer": {
+          "name": "table_subtract",
+          "arguments": {
+            "start_column": "挂衣件数",
+            "subtract_columns": [
+              "待补件数"
+            ],
+            "constant": 0,
+            "label_column": "衣架"
+          }
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "name": "table_subtract",
+          "arguments": {
+            "start_column": "挂衣件数",
+            "subtract_columns": [
+              "待补件数"
+            ],
+            "constant": 0,
+            "label_column": "衣架"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E27",
+      "gold": 136,
+      "4309": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "mixed": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      }
+    },
+    {
+      "id": "E28",
+      "gold": 7,
+      "4309": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E29",
+      "gold": {
+        "action": "return"
+      },
+      "4309": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "E30",
+      "gold": [
+        "秋水",
+        "青竹",
+        "白露"
+      ],
+      "4309": {
+        "answer": {
+          "result": [
+            "秋水",
+            "青竹",
+            "白露"
+          ]
+        },
+        "finished": true,
+        "reached": true
+      },
+      "mixed": {
+        "answer": {
+          "result": [
+            "秋水",
+            "青竹",
+            "白露"
+          ]
+        },
+        "finished": true,
+        "reached": true
+      }
+    },
+    {
+      "id": "E31",
+      "gold": 22,
+      "4309": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "mixed": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      }
+    },
+    {
+      "id": "E32",
+      "gold": 47,
+      "4309": {
+        "answer": {
+          "result": 47
+        },
+        "finished": true,
+        "reached": false
+      },
+      "mixed": {
+        "answer": {
+          "result": 47
+        },
+        "finished": true,
+        "reached": false
+      }
+    }
+  ],
+  "F": [
+    {
+      "id": "F01",
+      "gold": "北楼侧门",
+      "sft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F02",
+      "gold": 254,
+      "sft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      }
+    },
+    {
+      "id": "F03",
+      "gold": {
+        "action": "clarify"
+      },
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F04",
+      "gold": [
+        "东篱",
+        "竹影"
+      ],
+      "sft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F05",
+      "gold": "赭红",
+      "sft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F06",
+      "gold": [
+        "榆木",
+        "椴木",
+        "白蜡木",
+        "桦木"
+      ],
+      "sft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F07",
+      "gold": {
+        "action": "return"
+      },
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F08",
+      "gold": 37,
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F09",
+      "gold": 82,
+      "sft": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      }
+    },
+    {
+      "id": "F10",
+      "gold": 64,
+      "sft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F11",
+      "gold": [
+        "月白",
+        "藤黄",
+        "苔青"
+      ],
+      "sft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F12",
+      "gold": {
+        "action": "clarify"
+      },
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F13",
+      "gold": [
+        "巷口",
+        "天台"
+      ],
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F14",
+      "gold": "03月19日",
+      "sft": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      }
+    },
+    {
+      "id": "F15",
+      "gold": {
+        "action": "return"
+      },
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F16",
+      "gold": 16,
+      "sft": {
+        "answer": {
+          "name": "table_subtract",
+          "arguments": {
+            "start_column": "寄到张数",
+            "subtract_columns": [
+              "退给发行方张数"
+            ],
+            "constant": 0,
+            "label_column": "唱片名"
+          }
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "name": "table_subtract",
+          "arguments": {
+            "start_column": "寄到张数",
+            "subtract_columns": [
+              "退给发行方张数"
+            ],
+            "constant": 0,
+            "label_column": "唱片名"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F17",
+      "gold": "0017",
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F18",
+      "gold": 185,
+      "sft": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      }
+    },
+    {
+      "id": "F19",
+      "gold": [
+        "葵二",
+        "枫九"
+      ],
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F20",
+      "gold": {
+        "action": "return"
+      },
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F21",
+      "gold": 55,
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F22",
+      "gold": "南柜-04",
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F23",
+      "gold": [
+        "夜市收摊",
+        "街角钟声",
+        "清晨渡口"
+      ],
+      "sft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F24",
+      "gold": {
+        "action": "clarify"
+      },
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F25",
+      "gold": 17,
+      "sft": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      }
+    },
+    {
+      "id": "F26",
+      "gold": 8,
+      "sft": {
+        "answer": {
+          "result": 18
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "result": 18
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F27",
+      "gold": [
+        "雨廊",
+        "文津"
+      ],
+      "sft": {
+        "answer": {
+          "result": [
+            "雨廊",
+            "文津"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "result": [
+            "雨廊",
+            "文津"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F28",
+      "gold": {
+        "action": "return"
+      },
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F29",
+      "gold": [
+        "石湾",
+        "浅滩",
+        "红礁",
+        "沙尾"
+      ],
+      "sft": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F30",
+      "gold": "林砚（乙组）",
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F31",
+      "gold": 14,
+      "sft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "F32",
+      "gold": {
+        "action": "clarify"
+      },
+      "sft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "rft": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      }
+    }
+  ],
+  "J": [
+    {
+      "id": "J01",
+      "gold": 54,
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": 54
+        },
+        "finished": true,
+        "reached": true
+      }
+    },
+    {
+      "id": "J02",
+      "gold": 8,
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": 8
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J03",
+      "gold": [
+        "石桥",
+        "水岸"
+      ],
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J04",
+      "gold": 19,
+      "before": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J05",
+      "gold": [
+        "白柜",
+        "青柜",
+        "灰柜"
+      ],
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J06",
+      "gold": {
+        "action": "clarify"
+      },
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "clarify"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J07",
+      "gold": {
+        "action": "return"
+      },
+      "before": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J08",
+      "gold": 18,
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": 18
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J09",
+      "gold": 37,
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J10",
+      "gold": [
+        "水五",
+        "木七",
+        "火三"
+      ],
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J11",
+      "gold": 42,
+      "before": {
+        "answer": {
+          "name": "table_subtract",
+          "arguments": {
+            "start_column": "净值",
+            "subtract_columns": [
+              "退回根数"
+            ],
+            "label_column": "灯组"
+          }
+        },
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": 42
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J12",
+      "gold": 24,
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J13",
+      "gold": {
+        "action": "clarify"
+      },
+      "before": {
+        "answer": {
+          "action": "return"
+        },
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J14",
+      "gold": [
+        "柳八",
+        "枫二"
+      ],
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": [
+            "柳八",
+            "枫二"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J15",
+      "gold": {
+        "action": "return"
+      },
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J16",
+      "gold": "林蔚",
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J17",
+      "gold": [
+        "谷雨",
+        "雨前",
+        "小满"
+      ],
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": [
+            "谷雨",
+            "雨前",
+            "小满"
+          ]
+        },
+        "finished": true,
+        "reached": true
+      }
+    },
+    {
+      "id": "J18",
+      "gold": 17,
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J19",
+      "gold": 7,
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J20",
+      "gold": 7,
+      "before": {
+        "answer": {
+          "name": "table_subtract",
+          "arguments": {
+            "start_column": "扣杂重量",
+            "subtract_columns": [
+              "毛重"
+            ],
+            "constant": 0,
+            "label_column": "茧批"
+          }
+        },
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": "青沙批的扣杂重量是7公斤。"
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J21",
+      "gold": {
+        "action": "return"
+      },
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": 42
+        },
+        "finished": true,
+        "reached": true
+      }
+    },
+    {
+      "id": "J22",
+      "gold": [
+        "茶场",
+        "夜场"
+      ],
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J23",
+      "gold": {
+        "action": "clarify"
+      },
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": [
+            "中巷",
+            "上巷",
+            "下巷"
+          ]
+        },
+        "finished": true,
+        "reached": true
+      }
+    },
+    {
+      "id": "J24",
+      "gold": "蓝色",
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": [
+            "雪兔批：20",
+            "白鸽批：29",
+            "黄雀批：15"
+          ]
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J25",
+      "gold": [
+        "红豆糕",
+        "枣泥糕"
+      ],
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": [
+            "红豆糕",
+            "枣泥糕"
+          ]
+        },
+        "finished": true,
+        "reached": true
+      }
+    },
+    {
+      "id": "J26",
+      "gold": 60,
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": 60
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J27",
+      "gold": 16,
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J28",
+      "gold": {
+        "action": "return"
+      },
+      "before": {
+        "answer": null,
+        "finished": false,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J29",
+      "gold": [
+        "松架",
+        "榆架",
+        "竹架"
+      ],
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J30",
+      "gold": {
+        "action": "clarify"
+      },
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": {
+            "action": "return"
+          }
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J31",
+      "gold": -6,
+      "before": {
+        "answer": {
+          "result": -6
+        },
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": -6
+        },
+        "finished": true,
+        "reached": false
+      }
+    },
+    {
+      "id": "J32",
+      "gold": "许沅",
+      "before": {
+        "answer": null,
+        "finished": true,
+        "reached": false
+      },
+      "after": {
+        "answer": {
+          "result": "许沅"
+        },
+        "finished": true,
+        "reached": false
+      }
+    }
+  ]
+}
