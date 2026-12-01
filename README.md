@@ -432,6 +432,8 @@ python -m agents.eval_folding --cases data/folding_eval_smoke.jsonl --output .be
 
 已有中文工单的首次交付可在本地用标准库复算，命令为 `python eval/offline/score.py`。[离线样例、指标与历轮结果索引](eval/offline/README.md)。
 
+回执计划器的后训练实验固定工具回执和执行器，在同一张 96 题卷上比较基座、三个 SFT 种子和从 4309 继续训练的 GRPO 适配器。[训练与复算说明](experiments/receipt-planner/README.md) · [逐题交付和进退](experiments/receipt-planner/results/paired.md)
+
 论文数字的出处和公开基准的评测口径见 [评测部分](wiki/评测部分.md)。
 
 ## 开发验证

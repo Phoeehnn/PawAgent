@@ -27,3 +27,5 @@
 正式训练沿用 256 条训练语料，随机种子 4312，100 个优化步，每组 4 条生成，恒定学习率 0.000002，温度 0.8，top-p 0.95，最多 128 个输出 token，KL 系数为 0。训练阶段采样自由文本，冻结卷推理使用与 SFT 相同的 Schema。用上文同一转换和评测流程对最终适配器评分。
 
 [冒烟记录](results/grpo-smoke.json)中有 8/20 组出现组内奖励差异，覆盖 4 类操作。第一次训练在第一个反向传播时因梯度检查点失去梯度，完成 0 个优化步。调整梯度配置后，从原 4309 重启，同一随机种子的冒烟生成与原记录逐字节一致。[训练日志](results/grpo-manifest.json)记录了 100 步，其中 35 步梯度范数大于零。
+
+复算全部五个版本时运行 `python compare.py --candidate results/4310.json --candidate results/4311.json --candidate results/grpo.json --output pairs.md`。4309 经 GRPO 后，可答交付从 53/80 到 54/80，新增正确 Z49，零退步；16 道负例的交付正误逐题一致。最终 GRPO 适配器的 PEFT 权重 SHA-256 为 `126150824862d63c21065290b22ca0872403605b24aa13f4e2ca6b15a38896ee`，本机冻结评测加载的 GGUF 为 `c35ecffe98a1560d1a575f7bf962426b47933c126cf040857e3ab280101ece48`。
