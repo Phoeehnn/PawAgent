@@ -10,10 +10,10 @@
 
 PawAgent 是一个能从反馈中学习、在中断后接着工作的本地 Python Agent。例如，日班交接时，16:59 还在窗口内，17:00 已经越界。用户纠正这样的边界后，系统可以把判断方法留作候选 Skill，再用不点名 Skill 的新工单检验它能否交付正确结果。
 
-- **在线 Skills 自进化**　反馈窗口把用户的纠正接回原任务。抽取器提炼可复用的做法，维护器检索相似 Skill，决定新增、合并或丢弃候选。通过回放评测或人工审核后，候选可发布为 `SKILL.md`。[学习与发布流程](docs/runtime-hardening.md)
+- **在线 Skills 自进化**　反馈窗口把用户的纠正接回原任务。抽取器提炼做法，维护器决定新增、合并或丢弃，候选经回放评测或人工审核后可发布为 `SKILL.md`。在一次合成反馈实验中，更新后的技能目录把目标 Skill 的推荐命中从 **9/12 提至 12/12**。[学习与发布流程](docs/runtime-hardening.md) · [推荐与交付记录](eval/offline/README.md)
 - **长程 Memory 与自主记忆折叠**　跨对话召回项目事实与用户偏好。任务尚未结束时，Agent 可主动调用 `compact_context`，把已完成的工作、眼下的阻塞和试过的工具分开保存，折叠后继续执行。[会话记忆结构](agents/session_memory.py)
 - **自建中文工单 Benchmark 与自动评测**　题组覆盖跨会话记忆、长程交付、技能调用与回执规划。先冻结验收标准，再分别记录推荐、实际调用和最终交付。12 道跨会话留出题中，关闭 Memory 和 Skills 时通过 **4/12**，同时开启后通过 **10/12**。[题集、样例与评分入口](eval/offline/README.md)
-- **强化学习与后训练**　Qwen2.5-1.5B-Instruct 读工具回执、选计算计划，由执行器按交付给奖。为识别“计划错了却碰巧答对”，训练时再用变值回执验算。32 张未见外部表的压力测试中，543 个已知错误计划的漏检从 **54 个降到 0 个**，7 个等价条件均获保留。[训练代码](experiments/receipt-planner/) · [可执行的奖励审计](experiments/receipt-planner/results/validation/)
+- **强化学习与后训练**　在 Qwen2.5-1.5B-Instruct 上训练回执规划器，比较 LoRA SFT、DPO、RFT 和在线 GRPO。筛选和排序有时在原表上碰巧返回同一组行。换表内数值再执行计划，32 张未见外部表上的错计划漏检从 **54/543 降到 0/543**。在专门的 GRPO 复跑中，每条生成同时保留两种奖励和实际用于更新的分数。[后训练实验](experiments/receipt-planner/) · [奖励审计](experiments/receipt-planner/results/validation/) · [在线生成记录](experiments/receipt-planner/results/online-rewards/)
 
 ## Agent Harness
 
@@ -41,27 +41,31 @@ Web 工作台与 CLI 共用一个执行循环。模型可以直接交付，也�
 | 窗口规则 · 4 道自然语言工单 | 工单均未点名 Skill。旧版 **0/4**，修订 Skill 并配套窗口计算脚本后 **4/4**。覆盖常规交接、临时覆盖、跨午夜及时区换算 |
 | 长程交付 · 16 题 | 固定折叠时点和 3,200 字节上限，最近历史、普通摘要、三层折叠加原文保留与校验分别整题通过 **0/16、2/16、6/16**。三层组合比普通摘要多通过 4 题，零退步 |
 | 库存与普通工单 · 32 题 | 同一版修订库存 Skill 仅提供文字说明时通过 **17/32**，允许调用逐行算术工具后通过 **29/32** |
+| Skill 误调用 · 另一批 32 道工单 | 两组使用相同模型与工具。16 道普通工单中，实际调用过任意 Skill 的工单从 **11 道降到 1 道**。库存单另计目标推荐、实际调用和最终清单。[逐题记录](eval/offline/stock.json) |
 | 完整 Agent 入口 · 32 道新工单 | 固定 RFT 权重，修复表头绑定和终答格式。六种公式写法下整单通过 **1/32 → 14/32**，候选版格式合格 **32/32**。其中 16 题额外调用本地模型生成终答 |
 
 ## RL 与后训练
 
-给定一张工具返回的表，回执规划器要选对求和、筛选、取值或排序，也要判断何时应澄清或退回。实验用 LoRA 做监督微调（SFT），再从同一父权重分别尝试按执行结果筛选训练题的 RFT、同题偏好对上的 DPO，以及用执行结果给在线采样打分的 GRPO。训练在 Kaggle T4 上完成，冻结卷在本机用 Q4 模型和同一执行器评分。[训练与适配器](experiments/receipt-planner/) · [奖励函数](experiments/receipt-planner/reward.py) · [配对数据与训练曲线](experiments/receipt-planner/results/evidence/)
+回执规划器读一张工具返回的表，选择求和、取值、筛选、排序，或在信息不足时澄清、退回。训练使用 Kaggle T4，测试时各组在本机共用 Q4 基座、冻结回执和执行器。每个版本都留下了模型选的操作、参数和最终交付。[训练配置](experiments/receipt-planner/ADAPTER.md) · [实验与逐题结果](experiments/receipt-planner/)
 
-| 实验 | 设计与观察 |
+| 对照 | 在相同条件下观察到什么 |
 | :--- | :--- |
-| **等步数 RFT 对照** | 同一 SFT 起点，每臂 219 题、55 次更新。相对随机续训，两个种子在同一 96 题回归卷分别由 **62 提至 66、62 提至 63**。每次比较都保留了逐题计划和交付 |
-| **偏好数据与 GRPO** | 256 个提示采样 2,048 条计划，形成 129 对同题偏好用于 DPO。将 GRPO 提示池收窄到有对有错的题后，两种子的非零梯度步数分别从 **35 到 42**、**34 到 41**，每组均训练 100 步 |
-| **可验证奖励审计** | 对 696 个计划变异做压力测试，更换回执揭示了原回执上碰巧算对的 **20/20** 个错误计划；另测 90 个等价条件，全部通过 |
-| **逐生成奖励记录** | 在 GRPO 回调中对同一条生成同时计算两种奖励，逐条保存实际优化分数及反例。两臂共 **800 次在线采样、200 步训练记录**可从冻结工单重放。[查看第 1 步的四条生成](experiments/receipt-planner/results/online-rewards/) |
+| **LoRA SFT · 三个种子** | 80 道可答题，基座答对 **48** 道，三个种子分别答对 **53、51、53** 道。另有 16 道应澄清或退回的题，三个种子的错误执行都从 **10 道降到 5 道**。[逐题计划](experiments/receipt-planner/results/paired.md) |
+| **DPO 与 GRPO · 按执行结果构造偏好** | 对 256 个提示各采样 8 次。129 道题同时产生正确和错误计划，各取一对训练 DPO。用这 129 道题做在线 GRPO，两种子在 100 步中有非零梯度的步数分别由 **35 增至 42、34 增至 41**。[偏好对来源](experiments/receipt-planner/results/day/) · [逐步训练曲线](experiments/receipt-planner/results/evidence/training.png) |
+| **RFT · 等样本、等步数** | 从同一 SFT 权重出发，每组 219 题、55 次更新。按执行结果选题与随机选题相比，96 题回归卷在两个种子上分别从 **62 提至 66、62 提至 63**。第一组新增 4 道正确，原先答对的题全部保住。[两种子的逐题对照](experiments/receipt-planner/results/validation/) |
+| **GRPO · 更换奖励函数** | 固定父权重、题池和种子，两组各训练 100 步。原表奖励组与反事实奖励组在 96 题回归卷分别答对 **61、65** 道，在 32 题旧卷分别答对 **27、29** 道。另用外部表检验迁移。[三张卷的配对结果](experiments/receipt-planner/README.md#反事实奖励与在线采样) |
 
-完整 Agent 的评测沿一张工单分别记录工具是否实际调用、规划模型是否收到回执、执行器选中了哪些行、用户收到的交付是否通过。用同一批独立工单比较两份权重时，可以同时核对整单结果、两臂共同到达规划器的题目，以及终答额外消耗的 token。[可复算的配对实验](experiments/receipt-planner/results/validation/)
+**反事实奖励在训练时改过几次分？** 在 696 个计划变异中，更换回执揭示了原表上碰巧答对的 **20/20** 个错计划，90 个已知等价条件全部通过。随后独立复跑 GRPO，对同一条在线生成同时打两种分。以“余数从 15 起都贴标签”为例，写成 `> 15` 时两者都给 0 分，写成 `>= 15` 时都给 1 分。两组各采样 400 条，**0/800** 次出现评分分歧。这批采样中，更严格的验算给出的优化信号与原表奖励一致。[变异反例](experiments/receipt-planner/results/evidence/) · [在线原文、奖励与复算](experiments/receipt-planner/results/online-rewards/)
 
-在仓库根目录运行以下命令，即可用 Python 标准库从已公开的首答记录复算 Agent 基准与后训练对照。
+**换了规划器，多少工单实际用到了它？** 在修复后的同一入口，独立 AI 作者编写的 24 道新工单中，SFT 和 RFT 都通过 7 道。两边共同请求规划模型的有 **3/24** 道，其中各答对 2 道。逐题轨迹还能查到工具调用和额外终答 token。[完整 Agent 首答记录](experiments/receipt-planner/results/validation/entry.json) · [各入口对照](experiments/receipt-planner/results/evidence/)
+
+在仓库根目录运行以下命令，用 Python 标准库复算 Agent 首答、规划器对照和逐条训练奖励。
 
 ```bash
 python eval/offline/score.py
 python experiments/receipt-planner/results/evidence/replay.py
 python experiments/receipt-planner/results/validation/replay.py
+python experiments/receipt-planner/results/online-rewards/replay.py
 ```
 
 ## 快速启动：前端与后端
@@ -492,7 +496,7 @@ python -m agents.eval_folding --cases data/folding_eval_smoke.jsonl --output .be
 
 已有中文工单的首次交付可在本地用标准库复算，命令为 `python eval/offline/score.py`。[离线样例、指标与历轮结果索引](eval/offline/README.md)。
 
-回执计划器的后训练实验固定工具回执和执行器，在同一张 96 题卷上比较基座、三个 SFT 种子和从 4309 继续训练的 GRPO 适配器。[训练与复算说明](experiments/receipt-planner/README.md) · [逐题交付和进退](experiments/receipt-planner/results/paired.md)
+回执规划器的后训练索引收录三种子 SFT、同题偏好训练、等步数 RFT 和两种奖励下的在线 GRPO，并将 96 题组件回归与独立新工单的整单交付分别列出。[后训练对照与复算](experiments/receipt-planner/README.md)
 
 论文数字的出处和公开基准的评测口径见 [评测部分](wiki/评测部分.md)。
 
