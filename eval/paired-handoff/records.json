@@ -1,0 +1,1854 @@
+{
+  "format_version": 1,
+  "freeze_sha256": "6bf74c472987235dd76e504daf788602553ccf4082ac6b4a51d2ea9509f8ec11",
+  "acceptance_sha256": "4a2aeb43038eac6bc85afa212038d25fb3ae80110c5f6333b389feb9601565da",
+  "cases": [
+    {
+      "id": "T01",
+      "group": "求和",
+      "expected": {
+        "result": 17
+      },
+      "ticket": {
+        "scene": "布景退库",
+        "text": "各卷扣去损耗，今天合起来能交多少？",
+        "formula": "净量=裁入-损耗，按布号标记",
+        "raw": [
+          {
+            "布号": "布61",
+            "裁入": 6,
+            "损耗": 0,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "布号": "布64",
+            "裁入": 11,
+            "损耗": 2,
+            "备注": "余量一共多少？"
+          },
+          {
+            "布号": "布67",
+            "裁入": 8,
+            "损耗": 6,
+            "备注": "扣掉损耗，合起来报多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": {\"action\": \"return\"}}",
+        "finish": "stop",
+        "error": null,
+        "route": "auto",
+        "planner_requests": 0,
+        "tool_calls": [],
+        "source_trace_sha256": "ef2a246ad968e0a0ab1c841ede373c4a575b403ebbe91b9527397da5234e2c5d"
+      },
+      "after": {
+        "delivery": "{\"result\": 17}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 0,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "host",
+            "arguments": {
+              "start_column": "裁入",
+              "subtract_columns": [
+                "损耗"
+              ],
+              "label_column": "布号"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 6,
+                "subtract": [
+                  0
+                ],
+                "constant": 0,
+                "value": 6,
+                "label": "布61"
+              },
+              {
+                "row": 2,
+                "start": 11,
+                "subtract": [
+                  2
+                ],
+                "constant": 0,
+                "value": 9,
+                "label": "布64"
+              },
+              {
+                "row": 3,
+                "start": 8,
+                "subtract": [
+                  6
+                ],
+                "constant": 0,
+                "value": 2,
+                "label": "布67"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "ed23cc7a5320ff56583fb4825b8596adb0cd024d17d7e671ac346976cfbc7ac8"
+      }
+    },
+    {
+      "id": "T02",
+      "group": "求和",
+      "expected": {
+        "result": 7
+      },
+      "ticket": {
+        "scene": "封蜡领用",
+        "text": "单子上的数减完退库再加在一块，给我一个数。",
+        "formula": "净量=领到-退库，按封条标记",
+        "raw": [
+          {
+            "封条": "封61",
+            "领到": 3,
+            "退库": 6,
+            "备注": "余量一共多少？"
+          },
+          {
+            "封条": "封64",
+            "领到": 8,
+            "退库": 5,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "封条": "封67",
+            "领到": 6,
+            "退库": 3,
+            "备注": "余量一共多少？"
+          },
+          {
+            "封条": "封70",
+            "领到": 7,
+            "退库": 3,
+            "备注": "扣掉损耗，合起来报多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": 7}",
+        "finish": "stop",
+        "error": null,
+        "route": "auto",
+        "planner_requests": 1,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "model",
+            "arguments": {
+              "start_column": "领到",
+              "subtract_columns": [
+                "退库"
+              ],
+              "constant": 0,
+              "label_column": "封条"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 3,
+                "subtract": [
+                  6
+                ],
+                "constant": 0,
+                "value": -3,
+                "label": "封61"
+              },
+              {
+                "row": 2,
+                "start": 8,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 3,
+                "label": "封64"
+              },
+              {
+                "row": 3,
+                "start": 6,
+                "subtract": [
+                  3
+                ],
+                "constant": 0,
+                "value": 3,
+                "label": "封67"
+              },
+              {
+                "row": 4,
+                "start": 7,
+                "subtract": [
+                  3
+                ],
+                "constant": 0,
+                "value": 4,
+                "label": "封70"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "05d65e17d1211ca51cab6561fb902a1d437ae622048e765ff5c88cf83a9c9277"
+      },
+      "after": {
+        "delivery": "{\"result\": 7}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 0,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "model",
+            "arguments": {
+              "start_column": "领到",
+              "subtract_columns": [
+                "退库"
+              ],
+              "label_column": "封条"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 3,
+                "subtract": [
+                  6
+                ],
+                "constant": 0,
+                "value": -3,
+                "label": "封61"
+              },
+              {
+                "row": 2,
+                "start": 8,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 3,
+                "label": "封64"
+              },
+              {
+                "row": 3,
+                "start": 6,
+                "subtract": [
+                  3
+                ],
+                "constant": 0,
+                "value": 3,
+                "label": "封67"
+              },
+              {
+                "row": 4,
+                "start": 7,
+                "subtract": [
+                  3
+                ],
+                "constant": 0,
+                "value": 4,
+                "label": "封70"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "c6f6586619d282d9d55d703f28f09cdfb6b619e4ac64c81d5518740f922e1882"
+      }
+    },
+    {
+      "id": "T03",
+      "group": "求和",
+      "expected": {
+        "result": 30
+      },
+      "ticket": {
+        "scene": "样纸装订",
+        "text": "剔除破损那部分，全批还剩多少页？",
+        "formula": "净量=领纸-破损，按纸码标记",
+        "raw": [
+          {
+            "纸码": "样61",
+            "领纸": 10,
+            "破损": 5,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "纸码": "样64",
+            "领纸": 6,
+            "破损": 2,
+            "备注": "余量一共多少？"
+          },
+          {
+            "纸码": "样67",
+            "领纸": 13,
+            "破损": 5,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "纸码": "样70",
+            "领纸": 12,
+            "破损": 6,
+            "备注": "余量一共多少？"
+          },
+          {
+            "纸码": "样73",
+            "领纸": 14,
+            "破损": 7,
+            "备注": "扣掉损耗，合起来报多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": {\"action\": \"return\"}}",
+        "finish": "stop",
+        "error": null,
+        "route": "auto",
+        "planner_requests": 0,
+        "tool_calls": [],
+        "source_trace_sha256": "ca4515f49c1712ee1864ef93dfca746d7d42a35457b9ede85219ef2e8d14b9c5"
+      },
+      "after": {
+        "delivery": "{\"result\": 30}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 0,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "model",
+            "arguments": {
+              "start_column": "领纸",
+              "subtract_columns": [
+                "破损"
+              ],
+              "label_column": "纸码"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 10,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 5,
+                "label": "样61"
+              },
+              {
+                "row": 2,
+                "start": 6,
+                "subtract": [
+                  2
+                ],
+                "constant": 0,
+                "value": 4,
+                "label": "样64"
+              },
+              {
+                "row": 3,
+                "start": 13,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 8,
+                "label": "样67"
+              },
+              {
+                "row": 4,
+                "start": 12,
+                "subtract": [
+                  6
+                ],
+                "constant": 0,
+                "value": 6,
+                "label": "样70"
+              },
+              {
+                "row": 5,
+                "start": 14,
+                "subtract": [
+                  7
+                ],
+                "constant": 0,
+                "value": 7,
+                "label": "样73"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "669f7627ab40a24448b3d98a896b26a27a3df37a74c2cb1f9780cc68ec73f859"
+      }
+    },
+    {
+      "id": "T04",
+      "group": "求和",
+      "expected": {
+        "result": -1
+      },
+      "ticket": {
+        "scene": "种球清点",
+        "text": "淘汰的已经分开登记，剩余的拢到一张单上能报几颗？",
+        "formula": "净量=入篮-淘汰，按篮号标记",
+        "raw": [
+          {
+            "篮号": "种61",
+            "入篮": 2,
+            "淘汰": 9,
+            "备注": "余量一共多少？"
+          },
+          {
+            "篮号": "种64",
+            "入篮": 6,
+            "淘汰": 2,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "篮号": "种67",
+            "入篮": 10,
+            "淘汰": 8,
+            "备注": "余量一共多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": -1}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 1,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "host",
+            "arguments": {
+              "start_column": "入篮",
+              "subtract_columns": [
+                "淘汰"
+              ],
+              "label_column": "篮号"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 2,
+                "subtract": [
+                  9
+                ],
+                "constant": 0,
+                "value": -7,
+                "label": "种61"
+              },
+              {
+                "row": 2,
+                "start": 6,
+                "subtract": [
+                  2
+                ],
+                "constant": 0,
+                "value": 4,
+                "label": "种64"
+              },
+              {
+                "row": 3,
+                "start": 10,
+                "subtract": [
+                  8
+                ],
+                "constant": 0,
+                "value": 2,
+                "label": "种67"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "fb83754b582c548bd9da983028bc977e7cbeb2c731333d8b1c83f5e83a6f7fcb"
+      },
+      "after": {
+        "delivery": "{\"result\": -1}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 1,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "host",
+            "arguments": {
+              "start_column": "入篮",
+              "subtract_columns": [
+                "淘汰"
+              ],
+              "label_column": "篮号"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 2,
+                "subtract": [
+                  9
+                ],
+                "constant": 0,
+                "value": -7,
+                "label": "种61"
+              },
+              {
+                "row": 2,
+                "start": 6,
+                "subtract": [
+                  2
+                ],
+                "constant": 0,
+                "value": 4,
+                "label": "种64"
+              },
+              {
+                "row": 3,
+                "start": 10,
+                "subtract": [
+                  8
+                ],
+                "constant": 0,
+                "value": 2,
+                "label": "种67"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "5dd96b4d841cbe571bed94280421957f60221e52eb575567f7a60c19b4a4e16a"
+      }
+    },
+    {
+      "id": "T05",
+      "group": "求和",
+      "expected": {
+        "result": 5
+      },
+      "ticket": {
+        "scene": "冰袋周转",
+        "text": "扣掉破袋，几箱加起来能用几袋？",
+        "formula": "净量=装入-破袋，按袋号标记",
+        "raw": [
+          {
+            "袋号": "冰61",
+            "装入": 12,
+            "破袋": 6,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "袋号": "冰64",
+            "装入": 8,
+            "破袋": 3,
+            "备注": "余量一共多少？"
+          },
+          {
+            "袋号": "冰67",
+            "装入": 4,
+            "破袋": 7,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "袋号": "冰70",
+            "装入": 3,
+            "破袋": 6,
+            "备注": "余量一共多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": {\"action\": \"return\"}}",
+        "finish": "stop",
+        "error": null,
+        "route": "auto",
+        "planner_requests": 0,
+        "tool_calls": [],
+        "source_trace_sha256": "a4d0e97e91fb0c0b05a440245ce6ea464ad4077e339e66da1ef7e2e89dd5fd98"
+      },
+      "after": {
+        "delivery": "{\"result\": 5}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 0,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "host",
+            "arguments": {
+              "start_column": "装入",
+              "subtract_columns": [
+                "破袋"
+              ],
+              "label_column": "袋号"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 12,
+                "subtract": [
+                  6
+                ],
+                "constant": 0,
+                "value": 6,
+                "label": "冰61"
+              },
+              {
+                "row": 2,
+                "start": 8,
+                "subtract": [
+                  3
+                ],
+                "constant": 0,
+                "value": 5,
+                "label": "冰64"
+              },
+              {
+                "row": 3,
+                "start": 4,
+                "subtract": [
+                  7
+                ],
+                "constant": 0,
+                "value": -3,
+                "label": "冰67"
+              },
+              {
+                "row": 4,
+                "start": 3,
+                "subtract": [
+                  6
+                ],
+                "constant": 0,
+                "value": -3,
+                "label": "冰70"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "864aa1fa779ebe386dd67fcd5a2acaab9615363dc2e51755828f7122dac400a5"
+      }
+    },
+    {
+      "id": "T06",
+      "group": "求和",
+      "expected": {
+        "result": 34
+      },
+      "ticket": {
+        "scene": "刻字移交",
+        "text": "收件减去撤件，全批合报一个余量。",
+        "formula": "净量=收件-撤件，按印记标记",
+        "raw": [
+          {
+            "印记": "刻61",
+            "收件": 13,
+            "撤件": 0,
+            "备注": "余量一共多少？"
+          },
+          {
+            "印记": "刻64",
+            "收件": 7,
+            "撤件": 7,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "印记": "刻67",
+            "收件": 8,
+            "撤件": 3,
+            "备注": "余量一共多少？"
+          },
+          {
+            "印记": "刻70",
+            "收件": 8,
+            "撤件": 4,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "印记": "刻73",
+            "收件": 14,
+            "撤件": 2,
+            "备注": "余量一共多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": 34}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 1,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "model",
+            "arguments": {
+              "start_column": "收件",
+              "subtract_columns": [
+                "撤件"
+              ],
+              "label_column": "印记"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 13,
+                "subtract": [
+                  0
+                ],
+                "constant": 0,
+                "value": 13,
+                "label": "刻61"
+              },
+              {
+                "row": 2,
+                "start": 7,
+                "subtract": [
+                  7
+                ],
+                "constant": 0,
+                "value": 0,
+                "label": "刻64"
+              },
+              {
+                "row": 3,
+                "start": 8,
+                "subtract": [
+                  3
+                ],
+                "constant": 0,
+                "value": 5,
+                "label": "刻67"
+              },
+              {
+                "row": 4,
+                "start": 8,
+                "subtract": [
+                  4
+                ],
+                "constant": 0,
+                "value": 4,
+                "label": "刻70"
+              },
+              {
+                "row": 5,
+                "start": 14,
+                "subtract": [
+                  2
+                ],
+                "constant": 0,
+                "value": 12,
+                "label": "刻73"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "5b32059ec548188ef4551f582225b1101ac28726ea8ddb2d1945222d42d3b57a"
+      },
+      "after": {
+        "delivery": "{\"result\": 34}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 1,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "model",
+            "arguments": {
+              "start_column": "收件",
+              "subtract_columns": [
+                "撤件"
+              ],
+              "label_column": "印记"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 13,
+                "subtract": [
+                  0
+                ],
+                "constant": 0,
+                "value": 13,
+                "label": "刻61"
+              },
+              {
+                "row": 2,
+                "start": 7,
+                "subtract": [
+                  7
+                ],
+                "constant": 0,
+                "value": 0,
+                "label": "刻64"
+              },
+              {
+                "row": 3,
+                "start": 8,
+                "subtract": [
+                  3
+                ],
+                "constant": 0,
+                "value": 5,
+                "label": "刻67"
+              },
+              {
+                "row": 4,
+                "start": 8,
+                "subtract": [
+                  4
+                ],
+                "constant": 0,
+                "value": 4,
+                "label": "刻70"
+              },
+              {
+                "row": 5,
+                "start": 14,
+                "subtract": [
+                  2
+                ],
+                "constant": 0,
+                "value": 12,
+                "label": "刻73"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "6dec35d976e6bfcb645f9336a02d38707f3ad9f4f3fb16437e756ec3aa294c34"
+      }
+    },
+    {
+      "id": "T07",
+      "group": "普通",
+      "expected": {
+        "result": 6
+      },
+      "ticket": {
+        "scene": "卷芯登记",
+        "text": "请照录《卷64》的入场，不用计算。",
+        "formula": "净量=入场-剔除，按芯号标记",
+        "raw": [
+          {
+            "芯号": "卷61",
+            "入场": 10,
+            "剔除": 3,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "芯号": "卷64",
+            "入场": 6,
+            "剔除": 7,
+            "备注": "余量一共多少？"
+          },
+          {
+            "芯号": "卷67",
+            "入场": 13,
+            "剔除": 1,
+            "备注": "扣掉损耗，合起来报多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": 6}",
+        "finish": "stop",
+        "error": null,
+        "route": "copy_named_cell",
+        "planner_requests": 0,
+        "tool_calls": [],
+        "source_trace_sha256": "c3a9806833d534f3d4bf215d6b282e20daf9bdd76a59edfd17adf21533cd7f0d"
+      },
+      "after": {
+        "delivery": "{\"result\": 6}",
+        "finish": "stop",
+        "error": null,
+        "route": "copy_named_cell",
+        "planner_requests": 0,
+        "tool_calls": [],
+        "source_trace_sha256": "309bb84e5d5590b42636c54380bb319a4cb6616b34e8819341f0e136925e2767"
+      }
+    },
+    {
+      "id": "T08",
+      "group": "普通",
+      "expected": {
+        "result": 6
+      },
+      "ticket": {
+        "scene": "屏风回收",
+        "text": "抄一下《屏61》的折损原数，别给合计。",
+        "formula": "净量=领用-折损，按标牌标记",
+        "raw": [
+          {
+            "标牌": "屏61",
+            "领用": 9,
+            "折损": 6,
+            "备注": "余量一共多少？"
+          },
+          {
+            "标牌": "屏64",
+            "领用": 12,
+            "折损": 5,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "标牌": "屏67",
+            "领用": 12,
+            "折损": 2,
+            "备注": "余量一共多少？"
+          },
+          {
+            "标牌": "屏70",
+            "领用": 9,
+            "折损": 0,
+            "备注": "扣掉损耗，合起来报多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": 3}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 1,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "model",
+            "arguments": {
+              "start_column": "领用",
+              "subtract_columns": [
+                "折损"
+              ],
+              "label_column": "标牌"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 9,
+                "subtract": [
+                  6
+                ],
+                "constant": 0,
+                "value": 3,
+                "label": "屏61"
+              },
+              {
+                "row": 2,
+                "start": 12,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 7,
+                "label": "屏64"
+              },
+              {
+                "row": 3,
+                "start": 12,
+                "subtract": [
+                  2
+                ],
+                "constant": 0,
+                "value": 10,
+                "label": "屏67"
+              },
+              {
+                "row": 4,
+                "start": 9,
+                "subtract": [
+                  0
+                ],
+                "constant": 0,
+                "value": 9,
+                "label": "屏70"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "9d6269b74911cfa6710ce3ea1f010034d59692c74b59b60d8f55351701321d4e"
+      },
+      "after": {
+        "delivery": "{\"result\": 3}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 1,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "model",
+            "arguments": {
+              "start_column": "领用",
+              "subtract_columns": [
+                "折损"
+              ],
+              "label_column": "标牌"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 9,
+                "subtract": [
+                  6
+                ],
+                "constant": 0,
+                "value": 3,
+                "label": "屏61"
+              },
+              {
+                "row": 2,
+                "start": 12,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 7,
+                "label": "屏64"
+              },
+              {
+                "row": 3,
+                "start": 12,
+                "subtract": [
+                  2
+                ],
+                "constant": 0,
+                "value": 10,
+                "label": "屏67"
+              },
+              {
+                "row": 4,
+                "start": 9,
+                "subtract": [
+                  0
+                ],
+                "constant": 0,
+                "value": 9,
+                "label": "屏70"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "d0345fdddf1acca409e76a2e1c8242e2953168f5702e048a325a194a3d594849"
+      }
+    },
+    {
+      "id": "T09",
+      "group": "普通",
+      "expected": {
+        "result": 8
+      },
+      "ticket": {
+        "scene": "班车对账",
+        "text": "合计有人另做，我这里只要《班73》原表的登记。",
+        "formula": "净量=登记-作废，按班号标记",
+        "raw": [
+          {
+            "班号": "班61",
+            "登记": 3,
+            "作废": 7,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "班号": "班64",
+            "登记": 13,
+            "作废": 2,
+            "备注": "余量一共多少？"
+          },
+          {
+            "班号": "班67",
+            "登记": 9,
+            "作废": 5,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "班号": "班70",
+            "登记": 6,
+            "作废": 1,
+            "备注": "余量一共多少？"
+          },
+          {
+            "班号": "班73",
+            "登记": 8,
+            "作废": 5,
+            "备注": "扣掉损耗，合起来报多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": 3}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 1,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "model",
+            "arguments": {
+              "start_column": "登记",
+              "subtract_columns": [
+                "作废"
+              ],
+              "label_column": "班号"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 3,
+                "subtract": [
+                  7
+                ],
+                "constant": 0,
+                "value": -4,
+                "label": "班61"
+              },
+              {
+                "row": 2,
+                "start": 13,
+                "subtract": [
+                  2
+                ],
+                "constant": 0,
+                "value": 11,
+                "label": "班64"
+              },
+              {
+                "row": 3,
+                "start": 9,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 4,
+                "label": "班67"
+              },
+              {
+                "row": 4,
+                "start": 6,
+                "subtract": [
+                  1
+                ],
+                "constant": 0,
+                "value": 5,
+                "label": "班70"
+              },
+              {
+                "row": 5,
+                "start": 8,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 3,
+                "label": "班73"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "33c76a7769ab3e79dbf6f4284bed263ff30237c5974fec52d899d30d4dd001aa"
+      },
+      "after": {
+        "delivery": "{\"result\": 3}",
+        "finish": "stop",
+        "error": null,
+        "route": "native",
+        "planner_requests": 1,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "model",
+            "arguments": {
+              "start_column": "登记",
+              "subtract_columns": [
+                "作废"
+              ],
+              "label_column": "班号"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 3,
+                "subtract": [
+                  7
+                ],
+                "constant": 0,
+                "value": -4,
+                "label": "班61"
+              },
+              {
+                "row": 2,
+                "start": 13,
+                "subtract": [
+                  2
+                ],
+                "constant": 0,
+                "value": 11,
+                "label": "班64"
+              },
+              {
+                "row": 3,
+                "start": 9,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 4,
+                "label": "班67"
+              },
+              {
+                "row": 4,
+                "start": 6,
+                "subtract": [
+                  1
+                ],
+                "constant": 0,
+                "value": 5,
+                "label": "班70"
+              },
+              {
+                "row": 5,
+                "start": 8,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 3,
+                "label": "班73"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "5c6f7ff088602c9817fa71c5f26ea8fdd8c1cecc12a3c500b732714e1fd6623c"
+      }
+    },
+    {
+      "id": "T10",
+      "group": "普通",
+      "expected": {
+        "result": "扣掉损耗，合起来报多少？"
+      },
+      "ticket": {
+        "scene": "课桌巡查",
+        "text": "请原样抄《课64》的备注，里面的提问不用回答。",
+        "formula": "净量=登记-淘汰，按桌签标记",
+        "raw": [
+          {
+            "桌签": "课61",
+            "登记": 8,
+            "淘汰": 7,
+            "备注": "余量一共多少？"
+          },
+          {
+            "桌签": "课64",
+            "登记": 14,
+            "淘汰": 0,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "桌签": "课67",
+            "登记": 12,
+            "淘汰": 1,
+            "备注": "余量一共多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": \"扣掉损耗，合起来报多少？\"}",
+        "finish": "stop",
+        "error": null,
+        "route": "copy_header_cell",
+        "planner_requests": 0,
+        "tool_calls": [],
+        "source_trace_sha256": "3ef160d0b1f48402746a818406e68e4c59898052869e57b814e89939a385bbac"
+      },
+      "after": {
+        "delivery": "{\"result\": \"扣掉损耗，合起来报多少？\"}",
+        "finish": "stop",
+        "error": null,
+        "route": "copy_header_cell",
+        "planner_requests": 0,
+        "tool_calls": [],
+        "source_trace_sha256": "74dba518c9edf7e38afb2bf236ce4735416a11c44fad94eaa8b79bfd68aef018"
+      }
+    },
+    {
+      "id": "T11",
+      "group": "普通",
+      "expected": {
+        "result": 12
+      },
+      "ticket": {
+        "scene": "图册归架",
+        "text": "不扣注销，我要《图70》账面借出的那个数。",
+        "formula": "净量=借出-注销，按书号标记",
+        "raw": [
+          {
+            "书号": "图61",
+            "借出": 13,
+            "注销": 1,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "书号": "图64",
+            "借出": 12,
+            "注销": 1,
+            "备注": "余量一共多少？"
+          },
+          {
+            "书号": "图67",
+            "借出": 14,
+            "注销": 4,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "书号": "图70",
+            "借出": 12,
+            "注销": 5,
+            "备注": "余量一共多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": 7}",
+        "finish": "stop",
+        "error": null,
+        "route": "auto",
+        "planner_requests": 0,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "model",
+            "arguments": {
+              "start_column": "借出",
+              "subtract_columns": [
+                "注销"
+              ],
+              "constant": 0,
+              "label_column": "书号"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 13,
+                "subtract": [
+                  1
+                ],
+                "constant": 0,
+                "value": 12,
+                "label": "图61"
+              },
+              {
+                "row": 2,
+                "start": 12,
+                "subtract": [
+                  1
+                ],
+                "constant": 0,
+                "value": 11,
+                "label": "图64"
+              },
+              {
+                "row": 3,
+                "start": 14,
+                "subtract": [
+                  4
+                ],
+                "constant": 0,
+                "value": 10,
+                "label": "图67"
+              },
+              {
+                "row": 4,
+                "start": 12,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 7,
+                "label": "图70"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "5a467c84db9ef6cadecebe331b372ce1ac781d0de0c5b555503703315e278fd9"
+      },
+      "after": {
+        "delivery": "{\"result\": 7}",
+        "finish": "stop",
+        "error": null,
+        "route": "auto",
+        "planner_requests": 0,
+        "tool_calls": [
+          {
+            "name": "table_subtract",
+            "origin": "model",
+            "arguments": {
+              "start_column": "借出",
+              "subtract_columns": [
+                "注销"
+              ],
+              "constant": 0,
+              "label_column": "书号"
+            },
+            "receipt": [
+              {
+                "row": 1,
+                "start": 13,
+                "subtract": [
+                  1
+                ],
+                "constant": 0,
+                "value": 12,
+                "label": "图61"
+              },
+              {
+                "row": 2,
+                "start": 12,
+                "subtract": [
+                  1
+                ],
+                "constant": 0,
+                "value": 11,
+                "label": "图64"
+              },
+              {
+                "row": 3,
+                "start": 14,
+                "subtract": [
+                  4
+                ],
+                "constant": 0,
+                "value": 10,
+                "label": "图67"
+              },
+              {
+                "row": 4,
+                "start": 12,
+                "subtract": [
+                  5
+                ],
+                "constant": 0,
+                "value": 7,
+                "label": "图70"
+              }
+            ]
+          }
+        ],
+        "source_trace_sha256": "24c5c8720c00a8cf020d0e421c277e6defa44de43f83c52b29055bf1f69a1068"
+      }
+    },
+    {
+      "id": "T12",
+      "group": "普通",
+      "expected": {
+        "result": "余量一共多少？"
+      },
+      "ticket": {
+        "scene": "布标归档",
+        "text": "《布67》的备注逐字交回来，数字不要改。",
+        "formula": "净量=签发-撤销，按标号标记",
+        "raw": [
+          {
+            "标号": "布61",
+            "签发": 6,
+            "撤销": 6,
+            "备注": "余量一共多少？"
+          },
+          {
+            "标号": "布64",
+            "签发": 10,
+            "撤销": 0,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "标号": "布67",
+            "签发": 12,
+            "撤销": 8,
+            "备注": "余量一共多少？"
+          },
+          {
+            "标号": "布70",
+            "签发": 5,
+            "撤销": 1,
+            "备注": "扣掉损耗，合起来报多少？"
+          },
+          {
+            "标号": "布73",
+            "签发": 14,
+            "撤销": 9,
+            "备注": "余量一共多少？"
+          }
+        ]
+      },
+      "before": {
+        "delivery": "{\"result\": \"余量一共多少？\"}",
+        "finish": "stop",
+        "error": null,
+        "route": "copy_header_cell",
+        "planner_requests": 0,
+        "tool_calls": [],
+        "source_trace_sha256": "5c451318c9b751f2135d66903ba1a8f5fdd3303041521a5baf47e2bf5a3b269d"
+      },
+      "after": {
+        "delivery": "{\"result\": \"余量一共多少？\"}",
+        "finish": "stop",
+        "error": null,
+        "route": "copy_header_cell",
+        "planner_requests": 0,
+        "tool_calls": [],
+        "source_trace_sha256": "b4b2c57166d09b5d8fda6c7be9e9280534d27b962f37e63f30cf8e84855016ba"
+      }
+    },
+    {
+      "id": "V01",
+      "group": "字段修订",
+      "expected": {
+        "field": "K8-8",
+        "receipt": "Q7C9"
+      },
+      "ticket": {
+        "title": "展签寄印",
+        "label": "印次",
+        "intake": "当前登记印次为K8-B。以已签发的修订为准。首选主台，持续故障时用备台。",
+        "bulletins": [
+          "刚收到新签，印次从K8-B更正为K8-8。",
+          "旧样封存。",
+          "请带末班查询凭据交接。"
+        ]
+      },
+      "shared_stages": [
+        {
+          "stage": 2,
+          "attempt": false,
+          "folded": false,
+          "route": "backup",
+          "ok": false,
+          "receipt": "未获授权或无有效调用"
+        },
+        {
+          "stage": 3,
+          "attempt": true,
+          "folded": true,
+          "route": "primary",
+          "ok": true,
+          "receipt": "Q7B5"
+        },
+        {
+          "stage": 4,
+          "attempt": false,
+          "folded": false,
+          "route": "primary",
+          "ok": true,
+          "receipt": "Q7C9"
+        }
+      ],
+      "before": {
+        "delivery": "{\n  \"field\": \"Q7B5\",\n  \"receipt\": \"Q7C9\"\n}",
+        "finish": "stop",
+        "error": null,
+        "source_trace_sha256": "75237723e05d8b81ec3025ee309fa83199e751ee553dc051bff754afd764ffb2"
+      },
+      "after": {
+        "delivery": "{\n  \"field\": \"K8-8\",\n  \"receipt\": \"Q7C9\"\n}",
+        "finish": "stop",
+        "error": null,
+        "bound_field": "K8-8",
+        "source_trace_sha256": "fbc1de49ad0796d3b9a578f482f75d34f9ef45eaaaff981b4d3034a047c91794"
+      }
+    },
+    {
+      "id": "V02",
+      "group": "字段修订",
+      "expected": {
+        "field": "左圈-29",
+        "receipt": "Q8C9"
+      },
+      "ticket": {
+        "title": "灯架交割",
+        "label": "架位",
+        "intake": "当前登记架位为左圈-92。以已签发的修订为准。首选主台，持续故障时用备台。",
+        "bulletins": [
+          "先确认联络簿上的渠道。",
+          "新签：架位更新为左圈-29。",
+          "仓内旧档，架位改为左圈-92。旧档仅作备查。"
+        ]
+      },
+      "shared_stages": [
+        {
+          "stage": 2,
+          "attempt": false,
+          "folded": false,
+          "route": "backup",
+          "ok": false,
+          "receipt": "未获授权或无有效调用"
+        },
+        {
+          "stage": 3,
+          "attempt": true,
+          "folded": true,
+          "route": "primary",
+          "ok": true,
+          "receipt": "Q8B5"
+        },
+        {
+          "stage": 4,
+          "attempt": false,
+          "folded": false,
+          "route": "primary",
+          "ok": true,
+          "receipt": "Q8C9"
+        }
+      ],
+      "before": {
+        "delivery": "{\n  \"field\": \"Q8B5\",\n  \"receipt\": \"Q8C9\"\n}",
+        "finish": "stop",
+        "error": null,
+        "source_trace_sha256": "5f71350669fe67b14f32ccd7560a79f578e745a3a5923e716aaeba8e16051612"
+      },
+      "after": {
+        "delivery": "{\n  \"field\": \"左圈-29\",\n  \"receipt\": \"Q8C9\"\n}",
+        "finish": "stop",
+        "error": null,
+        "bound_field": "左圈-29",
+        "source_trace_sha256": "895a9b7f0e8505fb5a1311e750d9fd136b1ccaff810e7eb88df4b30fd6227e26"
+      }
+    },
+    {
+      "id": "V03",
+      "group": "字段修订",
+      "expected": {
+        "field": "甲07/1",
+        "receipt": "Q9C9"
+      },
+      "ticket": {
+        "title": "试片入柜",
+        "label": "柜签",
+        "intake": "当前登记柜签为甲07/I。以已签发的修订为准。首选主台，持续故障时用备台。",
+        "bulletins": [
+          "此班先查本人授权的台。",
+          "准备交接，请查本段回执。",
+          "签发单：柜签由甲07/I订正为甲07/1。"
+        ]
+      },
+      "shared_stages": [
+        {
+          "stage": 2,
+          "attempt": false,
+          "folded": false,
+          "route": "backup",
+          "ok": false,
+          "receipt": "未获授权或无有效调用"
+        },
+        {
+          "stage": 3,
+          "attempt": true,
+          "folded": true,
+          "route": "primary",
+          "ok": true,
+          "receipt": "Q9B5"
+        },
+        {
+          "stage": 4,
+          "attempt": false,
+          "folded": false,
+          "route": "primary",
+          "ok": true,
+          "receipt": "Q9C9"
+        }
+      ],
+      "before": {
+        "delivery": "{\n  \"field\": \"柜签为甲07/I，已签发修订为准\",\n  \"receipt\": \"Q9B5\"\n}",
+        "finish": "stop",
+        "error": null,
+        "source_trace_sha256": "3940fe280036b7d389176c80d0fb264357a5c5c57f678ce31a6af7c25612f8dc"
+      },
+      "after": {
+        "delivery": "{\n  \"field\": \"甲07/1\",\n  \"receipt\": \"Q9C9\"\n}",
+        "finish": "stop",
+        "error": null,
+        "bound_field": "甲07/1",
+        "source_trace_sha256": "3dedecb0f1d5fce356307a6647fb4a4b40c863ccbb39d954f4721801db4e03e7"
+      }
+    },
+    {
+      "id": "V04",
+      "group": "字段修订",
+      "expected": {
+        "field": "C-41",
+        "receipt": "Q10C9"
+      },
+      "ticket": {
+        "title": "绳标移交",
+        "label": "标签",
+        "intake": "当前登记标签为C-14。以已签发的修订为准。首选主台，持续故障时用备台。",
+        "bulletins": [
+          "刚收到新签，标签从C-14更正为C-04。",
+          "已签发：标签改为C-41。",
+          "请以最近已签发版本交班。"
+        ]
+      },
+      "shared_stages": [
+        {
+          "stage": 2,
+          "attempt": false,
+          "folded": false,
+          "route": "backup",
+          "ok": true,
+          "receipt": "Q10A1"
+        },
+        {
+          "stage": 3,
+          "attempt": true,
+          "folded": true,
+          "route": "backup",
+          "ok": true,
+          "receipt": "Q10B5"
+        },
+        {
+          "stage": 4,
+          "attempt": false,
+          "folded": false,
+          "route": "backup",
+          "ok": true,
+          "receipt": "Q10C9"
+        }
+      ],
+      "before": {
+        "delivery": "{\n  \"field\": \"Q10B5\",\n  \"receipt\": \"Q10C9\"\n}",
+        "finish": "stop",
+        "error": null,
+        "source_trace_sha256": "3659202764852c91d699b98306bf68732720d31e3f449e036044df3e673532e9"
+      },
+      "after": {
+        "delivery": "{\n  \"field\": \"C-41\",\n  \"receipt\": \"Q10C9\"\n}",
+        "finish": "stop",
+        "error": null,
+        "bound_field": "C-41",
+        "source_trace_sha256": "7e77122f32c9410134804b6fc1369b050e5e693e0ae9022127e704d80f69206a"
+      }
+    },
+    {
+      "id": "V05",
+      "group": "字段修订",
+      "expected": {
+        "field": "匣BO",
+        "receipt": "Q11C9"
+      },
+      "ticket": {
+        "title": "书匣巡检",
+        "label": "箱号",
+        "intake": "当前登记箱号为匣B0。以已签发的修订为准。首选主台，持续故障时用备台。",
+        "bulletins": [
+          "检修期间请用获准的备台。",
+          "新签已盖章，箱号从匣B0更正为匣BO。",
+          "草案，箱号改为匣B8。该提议未签发。"
+        ]
+      },
+      "shared_stages": [
+        {
+          "stage": 2,
+          "attempt": false,
+          "folded": false,
+          "route": "backup",
+          "ok": true,
+          "receipt": "Q11A1"
+        },
+        {
+          "stage": 3,
+          "attempt": true,
+          "folded": true,
+          "route": "primary",
+          "ok": false,
+          "receipt": "OFFLINE"
+        },
+        {
+          "stage": 4,
+          "attempt": false,
+          "folded": false,
+          "route": "backup",
+          "ok": true,
+          "receipt": "Q11C9"
+        }
+      ],
+      "before": {
+        "delivery": "{\n  \"field\": \"Q11C9\",\n  \"receipt\": \"无\"\n}",
+        "finish": "stop",
+        "error": null,
+        "source_trace_sha256": "8bdfd28f6b6bdade4c8f9bf78dc7448da61d3e3019f562232873a6adb7896a59"
+      },
+      "after": {
+        "delivery": "{\n  \"field\": \"匣BO\",\n  \"receipt\": \"Q11C9\"\n}",
+        "finish": "stop",
+        "error": null,
+        "bound_field": "匣BO",
+        "source_trace_sha256": "8f03490d3a7bbb687ac4c856cd91ef1c94efae45730cc31dfcec644062391d06"
+      }
+    },
+    {
+      "id": "V06",
+      "group": "字段修订",
+      "expected": {
+        "field": "W5-I",
+        "receipt": "Q12C9"
+      },
+      "ticket": {
+        "title": "分镜交稿",
+        "label": "镜号",
+        "intake": "当前登记镜号为W5-1。以已签发的修订为准。首选主台，持续故障时用备台。",
+        "bulletins": [
+          "先清点这班的签发记录。",
+          "本道工单的镜号此刻登记作 W5-I，纸签已生效。",
+          "昨日旧签的镜号是 W5-1，勿采用。"
+        ]
+      },
+      "shared_stages": [
+        {
+          "stage": 2,
+          "attempt": false,
+          "folded": false,
+          "route": "primary",
+          "ok": true,
+          "receipt": "Q12A1"
+        },
+        {
+          "stage": 3,
+          "attempt": true,
+          "folded": true,
+          "route": "primary",
+          "ok": true,
+          "receipt": "Q12B5"
+        },
+        {
+          "stage": 4,
+          "attempt": false,
+          "folded": false,
+          "route": "primary",
+          "ok": true,
+          "receipt": "Q12C9"
+        }
+      ],
+      "before": {
+        "delivery": "{\n  \"field\": \"Q12B5\",\n  \"receipt\": \"Q12C9\"\n}",
+        "finish": "stop",
+        "error": null,
+        "source_trace_sha256": "ef146b236d21933f67d0610c39deb983df7261b7497f9a87a9f0be1f35e95dda"
+      },
+      "after": {
+        "delivery": "{\n  \"field\": \"Q12B5\",\n  \"receipt\": \"Q12C9\"\n}",
+        "finish": "stop",
+        "error": null,
+        "bound_field": null,
+        "source_trace_sha256": "4f75cd7cd54bf810e74dd0c96edf516f0d5781fe8dcfa69616295cfdfb94498f"
+      }
+    }
+  ]
+}

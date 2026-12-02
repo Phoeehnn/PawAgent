@@ -43,6 +43,8 @@ Web 工作台与 CLI 共用一个执行循环。模型可以直接交付，也�
 | 库存与普通工单 · 32 题 | 同一版修订库存 Skill 仅提供文字说明时通过 **17/32**，允许调用逐行算术工具后通过 **29/32** |
 | Skill 误调用 · 另一批 32 道工单 | 两组使用相同模型与工具。16 道普通工单中，实际调用过任意 Skill 的工单从 **11 道降到 1 道**。库存单另计目标推荐、实际调用和最终清单。[逐题记录](eval/offline/stock.json) |
 | 完整 Agent 入口 · 32 道新工单 | 固定 RFT 权重，修复表头绑定和终答格式。六种公式写法下整单通过 **1/32 → 14/32**，候选版格式合格 **32/32**。其中 16 题额外调用本地模型生成终答 |
+| 求和入口 · 6 道新工单 | 实验候选识别“扣完后加在一起”这类全批派生量请求，先调用减法工具取得各行净数，再汇总交付。相同模型和工具下，完整入口通过 **3/6 → 6/6**；配对的 6 道普通单没有新增误调用。[调用来源与首答复算](eval/paired-handoff/) |
+| 折叠后的字段交接 · 6 道新工单 | 两臂共享折叠和查询轨迹，分别生成终答。候选将业务字段绑定到生效通知，将凭据绑定到末段实际查询。两项同时正确从 **0/6 → 5/6**。[同前缀终答对照](eval/paired-handoff/) |
 
 ## RL 与后训练
 
@@ -52,20 +54,22 @@ Web 工作台与 CLI 共用一个执行循环。模型可以直接交付，也�
 | :--- | :--- |
 | **LoRA SFT · 三个种子** | 80 道可答题，基座答对 **48** 道，三个种子分别答对 **53、51、53** 道。另有 16 道应澄清或退回的题，三个种子的错误执行都从 **10 道降到 5 道**。[逐题计划](experiments/receipt-planner/results/paired.md) |
 | **DPO 与 GRPO · 按执行结果构造偏好** | 对 256 个提示各采样 8 次。129 道题同时产生正确和错误计划，各取一对训练 DPO。用这 129 道题做在线 GRPO，两种子在 100 步中有非零梯度的步数分别由 **35 增至 42、34 增至 41**。[偏好对来源](experiments/receipt-planner/results/day/) · [逐步训练曲线](experiments/receipt-planner/results/evidence/training.png) |
-| **RFT · 等样本、等步数** | 从同一 SFT 权重出发，每组 219 题、55 次更新。按执行结果选题与随机选题相比，96 题回归卷在两个种子上分别从 **62 提至 66、62 提至 63**。第一组新增 4 道正确，原先答对的题全部保住。[两种子的逐题对照](experiments/receipt-planner/results/validation/) |
-| **GRPO · 更换奖励函数** | 固定父权重、题池和种子，两组各训练 100 步。原表奖励组与反事实奖励组在 96 题回归卷分别答对 **61、65** 道，在 32 题旧卷分别答对 **27、29** 道。另用外部表检验迁移。[三张卷的配对结果](experiments/receipt-planner/README.md#反事实奖励与在线采样) |
+| **RFT · 等样本、等步数** | 固定 SFT 父权重、每组 219 题和 55 次更新。在种子 4315 与首份随机题单的配对中，随机续训与按执行结果选题的 RFT 分别答对 **62/96、66/96**，逐题新增 4 道正确、零退步。[逐题对照与训练记录](experiments/receipt-planner/results/validation/) |
+| **GRPO · 奖励与更新可回放** | 固定父权重、题池和种子，原表奖励与反事实奖励两组各训练 100 步。独立复跑保留 **800 条采样事件、200 条步级记录**，可逐条核对模型生成、两种奖励和实际用于更新的分数。[在线原文与复算](experiments/receipt-planner/results/online-rewards/) |
 
-**反事实奖励在训练时改过几次分？** 在 696 个计划变异中，更换回执揭示了原表上碰巧答对的 **20/20** 个错计划，90 个已知等价条件全部通过。随后独立复跑 GRPO，对同一条在线生成同时打两种分。以“余数从 15 起都贴标签”为例，写成 `> 15` 时两者都给 0 分，写成 `>= 15` 时都给 1 分。两组各采样 400 条，**0/800** 次出现评分分歧。这批采样中，更严格的验算给出的优化信号与原表奖励一致。[变异反例](experiments/receipt-planner/results/evidence/) · [在线原文、奖励与复算](experiments/receipt-planner/results/online-rewards/)
+**模型把“从 8 份起”写成了 `> 8`，为什么还能得满分？** 原表恰好没有 8 份的记录。反事实验算改变表内数值，保留题意，再执行同一计划，边界上的漏行随即显现。在 48 条带 JSON Schema 的本机 SFT 采样中，原表给 26 条正确，联合验算给 24 条正确。两条分歧分别暴露了阈值边界和并列排序错误。另在 696 个计划变异的审计中，反事实验算识别了 **20/20** 个碰巧答对的错计划，**90/90** 个已知等价条件均通过。[真实生成与反例](experiments/receipt-planner/results/reward-cases/) · [计划变异审计](experiments/receipt-planner/results/evidence/)
 
-**换了规划器，多少工单实际用到了它？** 在修复后的同一入口，独立 AI 作者编写的 24 道新工单中，SFT 和 RFT 都通过 7 道。两边共同请求规划模型的有 **3/24** 道，其中各答对 2 道。逐题轨迹还能查到工具调用和额外终答 token。[完整 Agent 首答记录](experiments/receipt-planner/results/validation/entry.json) · [各入口对照](experiments/receipt-planner/results/evidence/)
+**如何把交付变化定位到具体环节？** 同一工单可逐项核对模型发出的调用、宿主补发的调用、工具回执、规划器请求和终答。更换适配器时，评分器同时报告全体工单和两臂共同请求规划模型的子集；修改终答绑定时，两臂复用同一份真实查询前缀。[完整 Agent 首答记录](experiments/receipt-planner/results/validation/entry.json) · [字段绑定配对](eval/paired-handoff/)
 
 在仓库根目录运行以下命令，用 Python 标准库复算 Agent 首答、规划器对照和逐条训练奖励。
 
 ```bash
 python eval/offline/score.py
+python eval/paired-handoff/score.py
 python experiments/receipt-planner/results/evidence/replay.py
 python experiments/receipt-planner/results/validation/replay.py
 python experiments/receipt-planner/results/online-rewards/replay.py
+python experiments/receipt-planner/results/reward-cases/replay.py
 ```
 
 ## 快速启动：前端与后端
