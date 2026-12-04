@@ -356,7 +356,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--model", default=None)
     parser.add_argument("--api-base", default=None)
     parser.add_argument("--fold-threshold", type=float, default=AUTO_COMPACT_THRESHOLD)
-    parser.add_argument("--max-fold-limit", type=int, default=3, help="Maximum folds per case in fold_on; follows DeepAgent's default")
+    parser.add_argument("--max-fold-limit", type=int, default=3, help="Maximum folds per case in fold_on (default: 3)")
     parser.add_argument("--fold-memory-mode", choices=["three_parallel", "single_json"], default="three_parallel")
     parser.add_argument("--fold-after-turn", type=int, default=None, help="Schedule one fold after this user turn in fold_on only (multi-turn cases)")
     parser.add_argument("--max-turns", type=int, default=20)

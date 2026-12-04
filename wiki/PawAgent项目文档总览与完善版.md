@@ -382,17 +382,11 @@ PawAgent 的安全边界不是只靠 prompt，而是落在 Runtime 和工具层�
 
 这部分是项目从“能跑”走向“可控”的关键。
 
-## 10. 数据集与论文结果
+## 10. 冻结工单与实测结果
 
-评测设计覆盖 GAIA 165 题和 HLE 500 题，合计 665 题。完整数据需要另行获取。文档中出现的 GAIA `53.3%`、HLE `20.2%` 和关闭记忆折叠后 GAIA `44.7%` 均来自 DeepAgent 论文的表 2、表 3，属于 DeepAgent-32B-RL 及其消融实验，**不是 PawAgent 的实测成绩**。本仓库没有对应的 PawAgent 逐题预测、运行轨迹、判分记录和完整实验配置，不能从论文百分比反推本项目的通过题数。
+16 道冻结中文长程工单使用统一的折叠时点和 3,200 字节上限。最近历史、普通摘要、三层折叠加原文保留与校验分别通过 0、2、6 道。评分同时检查交付文件、交接信息与恢复轨迹。[逐题记录与复算命令](../eval/offline/README.md)
 
-详细的数据文件、指标口径和自行评测所需记录见[评测部分](评测部分.md)。
-
-简历或答辩可表述为：
-
-```text
-整理 GAIA 165 题与 HLE 500 题作为后续评测数据；实现三层会话记忆折叠。文档引用 DeepAgent 论文的结果作为研究背景，尚未把它们作为 PawAgent 成绩报告。
-```
+数据集范围、指标口径和复现所需记录见[评测部分](评测部分.md)。
 
 ## 11. 推荐源码阅读路线
 
@@ -453,7 +447,7 @@ PawAgent 是我用 Python 实现的自进化命令行 Coding Agent Runtime。它
 - 设计三层结构化会话记忆折叠机制，通过 episode_memory、working_memory、tool_memory 保留长程任务状态和工具经验。
 - 实现在线 Skills 自进化链路，通过 pending window 捕捉用户反馈，并由 Extractor / Maintainer 完成候选抽取、相似检索、add / merge / discard 和 SKILL.md 落盘。
 - 构建 Skills 质量评测机制，基于 provenance 构造 replay pool，结合规则评测、LLM judge、candidate variants 和 champion 记录进行质量观察。
-- 整理 GAIA / HLE 共 665 道题作为后续评测数据；DeepAgent 论文数字仅作为参考，不列为 PawAgent 成绩。
+- 为会话折叠、跨会话记忆与 Skills 保留冻结工单和逐题验收记录，可用离线评分脚本复算。
 ```
 
 ## 14. 当前实现边界

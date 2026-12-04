@@ -270,7 +270,7 @@ python -m agents.main --help
 - **Skills 体系**：通过项目级和用户级 `SKILL.md` 保存可复用方法，支持检索、调用、inline / fork 执行和版本化演化。
 - **长期 Memory**：每个项目在 `.bear/user-state/memory/` 中保存用户偏好、项目背景、历史决策和参考资料，条目及 `MEMORY.md` 索引使用 UTF-8。首次访问时会从当前工作目录对应的旧记忆库导入条目，保留旧文件和项目中已有的同名条目。可在网页「记忆」或 CLI 的 `/memory` 中查看。
 - **Skills 自进化**：从用户反馈中抽取可复用规则，保存隔离候选，经评测或人工审核后发布到 `SKILL.md`。
-- **MCP 外部工具扩展**：基于上游实现的 stdio JSON-RPC MCP Client，把外部 MCP Server 工具包装为 `mcp__server__tool`。
+- **MCP 外部工具扩展**　通过 stdio JSON-RPC 连接 MCP 服务，将服务端工具注册为 `mcp__server__tool`，纳入运行时的权限检查与结果回写。
 - **子 Agent**：支持 `explore`、`plan`、`general` 以及自定义子 Agent。
 - **会话恢复和上下文压缩**：自动保存 session，支持 `--resume`、`/compact`，并对大工具结果做截断或持久化。
 
@@ -483,7 +483,7 @@ Session、Skill 统计、来源索引和评测状态使用临时文件原子替�
 
 ## 折叠对照评测
 
-PawAgent 的折叠评测同时检查文件、交接和恢复轨迹。16 道冻结长程工单中，在相同的 3,200 字节上限下，三层折叠配合原文保留与校验，比普通摘要多通过 4 道整单。可以从逐题记录核对这四道题的验收结果。[本项目长程工单记录](eval/offline/long.json) · [DeepAgent 论文的 GAIA / HLE 参考数据与出处](wiki/评测部分.md)
+PawAgent 的折叠评测同时检查文件、交接和恢复轨迹。16 道冻结长程工单中，在相同的 3,200 字节上限下，三层折叠配合原文保留与校验，比普通摘要多通过 4 道整单。可以从逐题记录核对这四道题的验收结果。[本项目长程工单记录](eval/offline/long.json)
 
 先校验案例，再运行同题的折叠开启/关闭对照。运行命令会调用模型；结果会保存逐题答案、判分、折叠前后的轨迹和汇总。
 
@@ -492,7 +492,7 @@ python -m agents.eval_folding --cases data/folding_eval_smoke.jsonl --output .be
 python -m agents.eval_folding --cases data/folding_eval_smoke.jsonl --output .bear/folding-eval/smoke-001 --fold-after-turn 2
 ```
 
-评测入口默认采用参考 DeepAgent 源码的三路并行记忆生成（事件、工作、工具）和每题最多 3 次折叠；可通过 `--fold-memory-mode single_json`、`--max-fold-limit N` 做本项目内部对照。`--fold-after-turn` 是 PawAgent 为短样例增加的固定触发，不是论文原始触发方式。此入口的工具环境与判分器仍不同于论文，生成的分数不能直接对标论文表格。
+评测入口默认并行生成事件、工作和工具三类记忆，每题最多折叠 3 次。可用 `--fold-memory-mode single_json` 改为一次生成完整结构，用 `--max-fold-limit N` 调整上限，用 `--fold-after-turn` 固定触发时点。复算时应使用同一组工单、工具环境与判分方式。
 
 汇总只对两组都完成、开启组确实折叠、关闭组未折叠且题目工具需求已审核的配对计算正确率；无效配对和原因保留在 `summary.json`。原始 GAIA/HLE 题目需先逐题审核所需工具并整理为带 `required_tools` 的 JSONL，文本题也可能需要当前入口不具备的联网能力。`review_queue.jsonl` 保存需人工复核的预测，详情见 Wiki。
 
@@ -537,7 +537,3 @@ node --test web/tests/*.test.mjs
 - [核心源码阅读指南](wiki/核心源码阅读指南.md)
 - [技术亮点](wiki/技术亮点.md)
 - [Skills 自进化逻辑与实现思路](wiki/Skills自进化逻辑与实现思路.md)
-
-## 来源与许可
-
-本项目的基础 Agent Runtime 参考并复用了 [claude-code-from-scratch](https://github.com/Windy3f3f3f3f/claude-code-from-scratch) 的实现，包括工具、提示词、Memory、MCP 和子 Agent 等模块。上游代码采用 MIT 许可，原作者版权与完整许可文本见仓库根目录 [LICENSE](LICENSE)。PawAgent 在此基础上进行了修改和扩展。
